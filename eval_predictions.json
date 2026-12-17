@@ -1,0 +1,1912 @@
+[
+  {
+    "id": 5,
+    "lang": "hi",
+    "query_type": "colloquial_name",
+    "expected": "Mimosa pudica L.",
+    "top1_score": 0.7032,
+    "band": "Medium",
+    "param2_top5": [
+      "Lagascea mollis Cav.",
+      "Lycianthes laevis (Dunal) Bitter",
+      "Mimosa pudica L.",
+      "Lathyrus sativus L.",
+      "Barleria cristata L."
+    ]
+  },
+  {
+    "id": 6,
+    "lang": "hi",
+    "query_type": "colloquial_name",
+    "expected": "Argemone mexicana L.",
+    "top1_score": 0.713,
+    "band": "Medium",
+    "param2_top5": [
+      "Hyptis suaveolens (L.) Poit.",
+      "Anagallis arvensis L.",
+      "Heliotropium subulatum Hochst. ex DC.",
+      "Tecoma stans Griseb.",
+      "Stachytarpheta urticifolia (Salisb.) Sims"
+    ]
+  },
+  {
+    "id": 7,
+    "lang": "hi",
+    "query_type": "colloquial_name",
+    "expected": "Leucaena leucocephala (Lam.) de Wit",
+    "top1_score": 0.6905,
+    "band": "Medium",
+    "param2_top5": [
+      "Colocasia esculenta (L.) Schott",
+      "Anethum graveolens L.",
+      "Acacia farnesiana (L.) Willd.",
+      "Cyperus rotundus L.",
+      "Areca catechu L."
+    ]
+  },
+  {
+    "id": 10,
+    "lang": "hi",
+    "query_type": "colloquial_name",
+    "expected": "Abelmoschus manihot (L.) Medik.",
+    "top1_score": 0.7241,
+    "band": "Medium",
+    "param2_top5": [
+      "Justicia gendarussa Burm.f.",
+      "Thunbergia erecta (Benth.) T.Anderson",
+      "Waltheria indica L.",
+      "Pupalia lappacea (L.) Juss.",
+      "Solanum anguivi Lam."
+    ]
+  },
+  {
+    "id": 14,
+    "lang": "mr",
+    "query_type": "colloquial_name",
+    "expected": "Leucaena leucocephala (Lam.) de Wit",
+    "top1_score": 0.6733,
+    "band": "Low",
+    "param2_top5": [
+      "Areca catechu L.",
+      "Colocasia esculenta (L.) Schott",
+      "Muntingia calabura L.",
+      "Mirabilis jalapa L.",
+      "Acacia farnesiana (L.) Willd."
+    ]
+  },
+  {
+    "id": 15,
+    "lang": "mr",
+    "query_type": "colloquial_name",
+    "expected": "Mimosa pudica L.",
+    "top1_score": 0.6697,
+    "band": "Low",
+    "param2_top5": [
+      "Lycianthes laevis (Dunal) Bitter",
+      "Mimosa pudica L.",
+      "Lagascea mollis Cav.",
+      "Tropaeolum pentaphyllum Lam.",
+      "Bryophyllum fedtschenkoi (Raym.-Hamet & H.Perrier) Lauz.-March."
+    ]
+  },
+  {
+    "id": 19,
+    "lang": "ta",
+    "query_type": "colloquial_name",
+    "expected": "Mimosa pudica L.",
+    "top1_score": 0.7435,
+    "band": "Medium",
+    "param2_top5": [
+      "Solanum torvum Sw.",
+      "Nicotiana tabacum L.",
+      "Rotala indica (Willd.) Koehne",
+      "Colocasia esculenta (L.) Schott",
+      "Torenia fournieri Linden ex E.Fourn."
+    ]
+  },
+  {
+    "id": 25,
+    "lang": "te",
+    "query_type": "colloquial_name",
+    "expected": "Mimosa pudica L.",
+    "top1_score": 0.676,
+    "band": "Low",
+    "param2_top5": [
+      "Acacia farnesiana (L.) Willd.",
+      "Taxillus tomentosus Tiegh.",
+      "Phyllanthus myrtifolius (Wight) Müll.Arg.",
+      "Mimosa pudica L.",
+      "Hyptis suaveolens (L.) Poit."
+    ]
+  },
+  {
+    "id": 26,
+    "lang": "te",
+    "query_type": "colloquial_name",
+    "expected": "Argemone mexicana L.",
+    "top1_score": 0.6902,
+    "band": "Medium",
+    "param2_top5": [
+      "Bryophyllum pinnatum (Lam.) Oken",
+      "Scoparia dulcis L.",
+      "Bacopa monnieri (L.) Wettst.",
+      "Blumea eriantha DC.",
+      "Hyptis suaveolens (L.) Poit."
+    ]
+  },
+  {
+    "id": 29,
+    "lang": "bn",
+    "query_type": "colloquial_name",
+    "expected": "Mimosa pudica L.",
+    "top1_score": 0.6684,
+    "band": "Low",
+    "param2_top5": [
+      "Mimosa pudica L.",
+      "Biophytum sensitivum (L.) DC.",
+      "Lagascea mollis Cav.",
+      "Cleome viscosa L.",
+      "Lycianthes laevis (Dunal) Bitter"
+    ]
+  },
+  {
+    "id": 30,
+    "lang": "bn",
+    "query_type": "colloquial_name",
+    "expected": "Argemone mexicana L.",
+    "top1_score": 0.7104,
+    "band": "Medium",
+    "param2_top5": [
+      "Heliotropium subulatum Hochst. ex DC.",
+      "Hyptis suaveolens (L.) Poit.",
+      "Heliotropium indicum L.",
+      "Amaranthus caudatus L.",
+      "Cleome viscosa L."
+    ]
+  },
+  {
+    "id": 32,
+    "lang": "kn",
+    "query_type": "colloquial_name",
+    "expected": "Mimosa pudica L.",
+    "top1_score": 0.679,
+    "band": "Low",
+    "param2_top5": [
+      "Taxillus tomentosus Tiegh.",
+      "Phyllanthus myrtifolius (Wight) Müll.Arg.",
+      "Merremia gangetica Cufod.",
+      "Hyptis suaveolens (L.) Poit.",
+      "Mimosa pudica L."
+    ]
+  },
+  {
+    "id": 38,
+    "lang": "ml",
+    "query_type": "colloquial_name",
+    "expected": "Mimosa pudica L.",
+    "top1_score": 0.7193,
+    "band": "Medium",
+    "param2_top5": [
+      "Taxillus tomentosus Tiegh.",
+      "Colocasia esculenta (L.) Schott",
+      "Hyptis suaveolens (L.) Poit.",
+      "Solanum torvum Sw.",
+      "Catharanthus pusillus (Murray) G.Don"
+    ]
+  },
+  {
+    "id": 44,
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "expected": "Argemone mexicana L.",
+    "top1_score": 0.7426,
+    "band": "Medium",
+    "param2_top5": [
+      "Argemone mexicana L.",
+      "Argemone ochroleuca Sweet",
+      "Nymphaea mexicana Zucc.",
+      "Dysphania ambrosioides (L.) Mosyakin & Clemants",
+      "Tagetes lucida Cav."
+    ]
+  },
+  {
+    "id": 45,
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "expected": "Mimosa pudica L.",
+    "top1_score": 0.7024,
+    "band": "Medium",
+    "param2_top5": [
+      "Sida linifolia Juss. ex Cav.",
+      "Oenothera stricta Ledeb. ex Link",
+      "Argemone subfusiformis Ownbey",
+      "Hippeastrum reginae (L.) Herb.",
+      "Cuphea bustamanta Lex."
+    ]
+  },
+  {
+    "id": 48,
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "expected": "Abelmoschus manihot (L.) Medik.",
+    "top1_score": 0.7186,
+    "band": "Medium",
+    "param2_top5": [
+      "Anacardium occidentale L.",
+      "Ficus racemosa L.",
+      "Psidium guajava L.",
+      "Colocasia esculenta (L.) Schott",
+      "Pedalium murex L."
+    ]
+  },
+  {
+    "id": 52,
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "expected": "Leucaena leucocephala (Lam.) de Wit",
+    "top1_score": 0.6885,
+    "band": "Low",
+    "param2_top5": [
+      "Leucaena diversifolia (Schltdl.) Benth.",
+      "Gliricidia sepium (Jacq.) Walp.",
+      "Prosopis glandulosa Torr.",
+      "Argemone mexicana L.",
+      "Pachira aquatica Aubl."
+    ]
+  },
+  {
+    "id": 53,
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "expected": "Ageratum conyzoides (L.) L.",
+    "top1_score": 0.733,
+    "band": "Medium",
+    "param2_top5": [
+      "Phytolacca octandra L.",
+      "Argemone subfusiformis Ownbey",
+      "Spigelia anthelmia L.",
+      "Tagetes lucida Cav.",
+      "Argemone ochroleuca Sweet"
+    ]
+  },
+  {
+    "id": 56,
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "expected": "Senna didymobotrya (Fresen.) H.S.Irwin & Barneby",
+    "top1_score": 0.7425,
+    "band": "Medium",
+    "param2_top5": [
+      "Dahlia pinnata Cav.",
+      "Mimosa pudica L.",
+      "Oldenlandia corymbosa L.",
+      "Senna didymobotrya (Fresen.) H.S.Irwin & Barneby",
+      "Datura stramonium L."
+    ]
+  },
+  {
+    "id": 57,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "expected": "Senna didymobotrya (Fresen.) H.S.Irwin & Barneby",
+    "top1_score": 0.8246,
+    "band": "Medium",
+    "param2_top5": [
+      "Sida spinosa L.",
+      "Thunbergia erecta (Benth.) T.Anderson",
+      "Cycas revoluta Thunb.",
+      "Euphorbia pulcherrima Willd. ex Klotzsch",
+      "Peperomia pellucida (L.) Kunth"
+    ]
+  },
+  {
+    "id": 66,
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "expected": "Salvia plebeia R.Br.",
+    "top1_score": 0.6905,
+    "band": "Medium",
+    "param2_top5": [
+      "Verbascum thapsus L.",
+      "Fumaria indica (Hausskn.) Pugsley",
+      "Carthamus oxyacanthus M.Bieb.",
+      "Chamaecrista pumila (Lam.) K.Larsen",
+      "Salvia plebeia R.Br."
+    ]
+  },
+  {
+    "id": 67,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "expected": "Salvia plebeia R.Br.",
+    "top1_score": 0.8069,
+    "band": "High",
+    "param2_top5": [
+      "Salvia plebeia R.Br.",
+      "Withania somnifera (L.) Dunal",
+      "Abelmoschus manihot (L.) Medik.",
+      "Ocimum basilicum L.",
+      "Capsella bursa-pastoris (L.) Medik."
+    ]
+  },
+  {
+    "id": 70,
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "expected": "Bauhinia purpurea L.",
+    "top1_score": 0.7147,
+    "band": "Medium",
+    "param2_top5": [
+      "Hibiscus cannabinus L.",
+      "Bauhinia purpurea L.",
+      "Lawsonia inermis L.",
+      "Canscora diffusa (Vahl) R.Br. ex Roem. & Schult.",
+      "Nerium oleander L."
+    ]
+  },
+  {
+    "id": 71,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "expected": "Bauhinia purpurea L.",
+    "top1_score": 0.8248,
+    "band": "High",
+    "param2_top5": [
+      "Pithecellobium dulce (Roxb.) Benth.",
+      "Euphorbia tirucalli L.",
+      "Calotropis procera (Aiton) Dryand.",
+      "Tamarindus indica L.",
+      "Moringa oleifera Lam."
+    ]
+  },
+  {
+    "id": 72,
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "expected": "Amaranthus blitum L.",
+    "top1_score": 0.7377,
+    "band": "Medium",
+    "param2_top5": [
+      "Melochia corchorifolia L.",
+      "Cichorium intybus L.",
+      "Colocasia esculenta (L.) Schott",
+      "Chrozophora rottleri (Geiseler) A.Juss. ex Spreng.",
+      "Plumbago zeylanica L."
+    ]
+  },
+  {
+    "id": 73,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "expected": "Amaranthus blitum L.",
+    "top1_score": 0.813,
+    "band": "Medium",
+    "param2_top5": [
+      "Sida cordifolia L.",
+      "Abelmoschus manihot (L.) Medik.",
+      "Verbena officinalis L.",
+      "Withania somnifera (L.) Dunal",
+      "Pedalium murex L."
+    ]
+  },
+  {
+    "id": 80,
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "expected": "Euphorbia tithymaloides L.",
+    "top1_score": 0.7327,
+    "band": "Medium",
+    "param2_top5": [
+      "Croton bonplandianus Baill.",
+      "Canscora diffusa (Vahl) R.Br. ex Roem. & Schult.",
+      "Hibiscus cannabinus L.",
+      "Kalanchoe blossfeldiana Poelln.",
+      "Euphorbia tithymaloides L."
+    ]
+  },
+  {
+    "id": 81,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "expected": "Euphorbia tithymaloides L.",
+    "top1_score": 0.8102,
+    "band": "Medium",
+    "param2_top5": [
+      "Rauvolfia tetraphylla L.",
+      "Argemone mexicana L.",
+      "Dysphania ambrosioides (L.) Mosyakin & Clemants",
+      "Euphorbia heterophylla L.",
+      "Verbena officinalis L."
+    ]
+  },
+  {
+    "id": 82,
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "expected": "Persicaria hydropiper (L.) Delarbre",
+    "top1_score": 0.7424,
+    "band": "Medium",
+    "param2_top5": [
+      "Fumaria indica (Hausskn.) Pugsley",
+      "Barleria cristata L.",
+      "Salvia plebeia R.Br.",
+      "Persicaria hydropiper (L.) Delarbre",
+      "Eupatorium cannabinum L."
+    ]
+  },
+  {
+    "id": 83,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "expected": "Persicaria hydropiper (L.) Delarbre",
+    "top1_score": 0.8033,
+    "band": "Medium",
+    "param2_top5": [
+      "Salvia plebeia R.Br.",
+      "Capsella bursa-pastoris (L.) Medik.",
+      "Persicaria hydropiper (L.) Delarbre",
+      "Artemisia dracunculus L.",
+      "Sparganium erectum L."
+    ]
+  },
+  {
+    "id": 84,
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "expected": "Barleria cristata L.",
+    "top1_score": 0.7655,
+    "band": "High",
+    "param2_top5": [
+      "Barleria cristata L.",
+      "Biophytum sensitivum (L.) DC.",
+      "Jatropha gossypiifolia L.",
+      "Crotalaria juncea L.",
+      "Heliotropium indicum L."
+    ]
+  },
+  {
+    "id": 85,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "expected": "Barleria cristata L.",
+    "top1_score": 0.8031,
+    "band": "Medium",
+    "param2_top5": [
+      "Pithecellobium dulce (Roxb.) Benth.",
+      "Withania somnifera (L.) Dunal",
+      "Plumbago zeylanica L.",
+      "Catharanthus roseus (L.) G.Don",
+      "Scoparia dulcis L."
+    ]
+  },
+  {
+    "id": 86,
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "expected": "Blumea lacera (Burm.f.) DC.",
+    "top1_score": 0.7233,
+    "band": "Medium",
+    "param2_top5": [
+      "Jatropha glandulifera Roxb.",
+      "Barleria cristata L.",
+      "Justicia gendarussa Burm.f.",
+      "Mirabilis jalapa L.",
+      "Jatropha curcas L."
+    ]
+  },
+  {
+    "id": 87,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "expected": "Blumea lacera (Burm.f.) DC.",
+    "top1_score": 0.8057,
+    "band": "High",
+    "param2_top5": [
+      "Withania somnifera (L.) Dunal",
+      "Abelmoschus manihot (L.) Medik.",
+      "Colocasia esculenta (L.) Schott",
+      "Catharanthus roseus (L.) G.Don",
+      "Salvia plebeia R.Br."
+    ]
+  },
+  {
+    "id": 88,
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "expected": "Acacia dealbata Link",
+    "top1_score": 0.7491,
+    "band": "Medium",
+    "param2_top5": [
+      "Waltheria indica L.",
+      "Acacia dealbata Link",
+      "Callistemon viminalis (Sol. ex Gaertn.) G.Don",
+      "Acacia mearnsii De Wild.",
+      "Malva neglecta Wallr."
+    ]
+  },
+  {
+    "id": 89,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "expected": "Acacia dealbata Link",
+    "top1_score": 0.8203,
+    "band": "Medium",
+    "param2_top5": [
+      "Pithecellobium dulce (Roxb.) Benth.",
+      "Cocos nucifera L.",
+      "Malvastrum coromandelianum (L.) Garcke",
+      "Scoparia dulcis L.",
+      "Peperomia pellucida (L.) Kunth"
+    ]
+  },
+  {
+    "id": 94,
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "expected": "Crotalaria micans Link",
+    "top1_score": 0.7509,
+    "band": "Medium",
+    "param2_top5": [
+      "Talinum fruticosum (L.) Juss.",
+      "Colocasia esculenta (L.) Schott",
+      "Mimosa pudica L.",
+      "Leucaena leucocephala (Lam.) de Wit",
+      "Ocimum gratissimum L."
+    ]
+  },
+  {
+    "id": 95,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "expected": "Crotalaria micans Link",
+    "top1_score": 0.7997,
+    "band": "Medium",
+    "param2_top5": [
+      "Leucaena leucocephala (Lam.) de Wit",
+      "Mitracarpus hirtus (L.) DC.",
+      "Euphorbia heterophylla L.",
+      "Agave americana L.",
+      "Richardia scabra L."
+    ]
+  },
+  {
+    "id": 98,
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "expected": "Acmella uliginosa (Sw.) Cass.",
+    "top1_score": 0.7411,
+    "band": "Medium",
+    "param2_top5": [
+      "Colocasia esculenta (L.) Schott",
+      "Aeschynomene indica L.",
+      "Acmella uliginosa (Sw.) Cass.",
+      "Amaranthus caudatus L.",
+      "Mimosa pudica L."
+    ]
+  },
+  {
+    "id": 99,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "expected": "Acmella uliginosa (Sw.) Cass.",
+    "top1_score": 0.8057,
+    "band": "Medium",
+    "param2_top5": [
+      "Acmella uliginosa (Sw.) Cass.",
+      "Sida cordifolia L.",
+      "Rauvolfia tetraphylla L.",
+      "Grangea maderaspatana (L.) Poir.",
+      "Euphorbia heterophylla L."
+    ]
+  },
+  {
+    "id": 102,
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "expected": "Eugenia uniflora L.",
+    "top1_score": 0.7541,
+    "band": "Medium",
+    "param2_top5": [
+      "Malva neglecta Wallr.",
+      "Malvastrum coromandelianum (L.) Garcke",
+      "Mirabilis jalapa L.",
+      "Verbascum thapsus L.",
+      "Pithecellobium dulce (Roxb.) Benth."
+    ]
+  },
+  {
+    "id": 103,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "expected": "Eugenia uniflora L.",
+    "top1_score": 0.8083,
+    "band": "Medium",
+    "param2_top5": [
+      "Pithecellobium dulce (Roxb.) Benth.",
+      "Peperomia pellucida (L.) Kunth",
+      "Senna alata (L.) Roxb.",
+      "Tridax procumbens (L.) L.",
+      "Jatropha gossypiifolia L."
+    ]
+  },
+  {
+    "id": 104,
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "expected": "Aeschynomene indica L.",
+    "top1_score": 0.7295,
+    "band": "Medium",
+    "param2_top5": [
+      "Withania somnifera (L.) Dunal",
+      "Cynodon dactylon (L.) Pers.",
+      "Dahlia pinnata Cav.",
+      "Sesbania bispinosa (Jacq.) W.Wight",
+      "Aeschynomene indica L."
+    ]
+  },
+  {
+    "id": 105,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "expected": "Aeschynomene indica L.",
+    "top1_score": 0.8312,
+    "band": "High",
+    "param2_top5": [
+      "Pedalium murex L.",
+      "Sida rhombifolia L.",
+      "Tephrosia purpurea (L.) Pers.",
+      "Cyperus rotundus L.",
+      "Pithecellobium dulce (Roxb.) Benth."
+    ]
+  },
+  {
+    "id": 114,
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "expected": "Oldenlandia corymbosa L.",
+    "top1_score": 0.7454,
+    "band": "Medium",
+    "param2_top5": [
+      "Oldenlandia corymbosa L.",
+      "Fumaria indica (Hausskn.) Pugsley",
+      "Dahlia pinnata Cav.",
+      "Typha domingensis Pers.",
+      "Coriandrum sativum L."
+    ]
+  },
+  {
+    "id": 115,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "expected": "Oldenlandia corymbosa L.",
+    "top1_score": 0.7992,
+    "band": "Medium",
+    "param2_top5": [
+      "Sida cordifolia L.",
+      "Teramnus labialis (L.f.) Spreng.",
+      "Ceratophyllum demersum L.",
+      "Pedalium murex L.",
+      "Cardiospermum halicacabum L."
+    ]
+  },
+  {
+    "id": 116,
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "expected": "Sonchus asper (L.) Hill",
+    "top1_score": 0.7221,
+    "band": "Medium",
+    "param2_top5": [
+      "Euphorbia hirta L.",
+      "Datura inoxia Mill.",
+      "Coriandrum sativum L.",
+      "Scoparia dulcis L.",
+      "Withania somnifera (L.) Dunal"
+    ]
+  },
+  {
+    "id": 117,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "expected": "Sonchus asper (L.) Hill",
+    "top1_score": 0.8173,
+    "band": "High",
+    "param2_top5": [
+      "Verbena officinalis L.",
+      "Sonchus asper (L.) Hill",
+      "Withania somnifera (L.) Dunal",
+      "Sida cordifolia L.",
+      "Grangea maderaspatana (L.) Poir."
+    ]
+  },
+  {
+    "id": 120,
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "expected": "Tamarindus indica L.",
+    "top1_score": 0.7739,
+    "band": "High",
+    "param2_top5": [
+      "Tamarindus indica L.",
+      "Vitex negundo L.",
+      "Plumbago zeylanica L.",
+      "Colocasia esculenta (L.) Schott",
+      "Pithecellobium dulce (Roxb.) Benth."
+    ]
+  },
+  {
+    "id": 121,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "expected": "Tamarindus indica L.",
+    "top1_score": 0.8125,
+    "band": "Medium",
+    "param2_top5": [
+      "Cocos nucifera L.",
+      "Tamarindus indica L.",
+      "Anacardium occidentale L.",
+      "Crescentia alata Kunth",
+      "Calotropis procera (Aiton) Dryand."
+    ]
+  },
+  {
+    "id": 128,
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "expected": "Dysphania ambrosioides (L.) Mosyakin & Clemants",
+    "top1_score": 0.7435,
+    "band": "Medium",
+    "param2_top5": [
+      "Scoparia dulcis L.",
+      "Withania somnifera (L.) Dunal",
+      "Fumaria indica (Hausskn.) Pugsley",
+      "Salvia plebeia R.Br.",
+      "Galinsoga parviflora Cav."
+    ]
+  },
+  {
+    "id": 129,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "expected": "Dysphania ambrosioides (L.) Mosyakin & Clemants",
+    "top1_score": 0.8216,
+    "band": "Medium",
+    "param2_top5": [
+      "Dysphania ambrosioides (L.) Mosyakin & Clemants",
+      "Oxalis latifolia Kunth",
+      "Salvia plebeia R.Br.",
+      "Argemone mexicana L.",
+      "Sonchus asper (L.) Hill"
+    ]
+  },
+  {
+    "id": 130,
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "expected": "Hordeum vulgare L.",
+    "top1_score": 0.7791,
+    "band": "High",
+    "param2_top5": [
+      "Aerva javanica (Burm.f.) Juss. ex Schult.",
+      "Cassia javanica L.",
+      "Sorghum bicolor (L.) Moench",
+      "Justicia gendarussa Burm.f.",
+      "Ziziphus jujuba Mill."
+    ]
+  },
+  {
+    "id": 131,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "expected": "Hordeum vulgare L.",
+    "top1_score": 0.8015,
+    "band": "Medium",
+    "param2_top5": [
+      "Imperata cylindrica (L.) Raeusch.",
+      "Dactyloctenium aegyptium (L.) Willd.",
+      "Eclipta prostrata (L.) L.",
+      "Sida spinosa L.",
+      "Saccharum spontaneum L."
+    ]
+  },
+  {
+    "id": 132,
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "expected": "Capsella bursa-pastoris (L.) Medik.",
+    "top1_score": 0.7203,
+    "band": "Medium",
+    "param2_top5": [
+      "Capsella bursa-pastoris (L.) Medik.",
+      "Plumbago zeylanica L.",
+      "Fumaria indica (Hausskn.) Pugsley",
+      "Solanum pseudocapsicum L.",
+      "Chamaecrista pumila (Lam.) K.Larsen"
+    ]
+  },
+  {
+    "id": 133,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "expected": "Capsella bursa-pastoris (L.) Medik.",
+    "top1_score": 0.8201,
+    "band": "High",
+    "param2_top5": [
+      "Capsella bursa-pastoris (L.) Medik.",
+      "Verbena officinalis L.",
+      "Verbascum thapsus L.",
+      "Solanum nigrum L.",
+      "Sinapis arvensis L."
+    ]
+  },
+  {
+    "id": 138,
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "expected": "Verbena officinalis L.",
+    "top1_score": 0.6959,
+    "band": "Medium",
+    "param2_top5": [
+      "Fumaria indica (Hausskn.) Pugsley",
+      "Capsella bursa-pastoris (L.) Medik.",
+      "Verbena officinalis L.",
+      "Salvia plebeia R.Br.",
+      "Verbascum thapsus L."
+    ]
+  },
+  {
+    "id": 139,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "expected": "Verbena officinalis L.",
+    "top1_score": 0.8138,
+    "band": "High",
+    "param2_top5": [
+      "Verbena officinalis L.",
+      "Withania somnifera (L.) Dunal",
+      "Grangea maderaspatana (L.) Poir.",
+      "Verbascum thapsus L.",
+      "Sida cordifolia L."
+    ]
+  },
+  {
+    "id": 140,
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "expected": "Melia azedarach L.",
+    "top1_score": 0.7422,
+    "band": "Medium",
+    "param2_top5": [
+      "Solanum torvum Sw.",
+      "Tephrosia purpurea (L.) Pers.",
+      "Euphorbia tirucalli L.",
+      "Melia azedarach L.",
+      "Teramnus labialis (L.f.) Spreng."
+    ]
+  },
+  {
+    "id": 141,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "expected": "Melia azedarach L.",
+    "top1_score": 0.8276,
+    "band": "High",
+    "param2_top5": [
+      "Pithecellobium dulce (Roxb.) Benth.",
+      "Pedalium murex L.",
+      "Euphorbia tirucalli L.",
+      "Withania somnifera (L.) Dunal",
+      "Cyperus rotundus L."
+    ]
+  },
+  {
+    "id": 142,
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "expected": "Calceolaria mexicana Benth.",
+    "top1_score": 0.7502,
+    "band": "High",
+    "param2_top5": [
+      "Nymphaea nouchali Burm.f.",
+      "Scoparia dulcis L.",
+      "Colocasia esculenta (L.) Schott",
+      "Ocimum gratissimum L.",
+      "Monochoria vaginalis (Burm.f.) C.Presl"
+    ]
+  },
+  {
+    "id": 143,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "expected": "Calceolaria mexicana Benth.",
+    "top1_score": 0.8178,
+    "band": "Medium",
+    "param2_top5": [
+      "Tithonia diversifolia (Hemsl.) A.Gray",
+      "Argemone mexicana L.",
+      "Cuphea hyssopifolia Kunth",
+      "Erigeron karvinskianus DC.",
+      "Senna hirsuta (L.) H.S.Irwin & Barneby"
+    ]
+  },
+  {
+    "id": 144,
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "expected": "Nymphoides indica (L.) Kuntze",
+    "top1_score": 0.7134,
+    "band": "Medium",
+    "param2_top5": [
+      "Nymphoides indica (L.) Kuntze",
+      "Ocimum basilicum L.",
+      "Coriandrum sativum L.",
+      "Abelmoschus manihot (L.) Medik.",
+      "Heliotropium indicum L."
+    ]
+  },
+  {
+    "id": 145,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "expected": "Nymphoides indica (L.) Kuntze",
+    "top1_score": 0.8171,
+    "band": "Medium",
+    "param2_top5": [
+      "Sida cordifolia L.",
+      "Catharanthus roseus (L.) G.Don",
+      "Nymphoides indica (L.) Kuntze",
+      "Pistia stratiotes L.",
+      "Indigofera trita L.f."
+    ]
+  },
+  {
+    "id": 150,
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "expected": "Cassytha filiformis L.",
+    "top1_score": 0.7177,
+    "band": "Medium",
+    "param2_top5": [
+      "Colocasia esculenta (L.) Schott",
+      "Pistia stratiotes L.",
+      "Tecoma stans Griseb.",
+      "Camellia sinensis (L.) Kuntze",
+      "Plumbago zeylanica L."
+    ]
+  },
+  {
+    "id": 151,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "expected": "Cassytha filiformis L.",
+    "top1_score": 0.8145,
+    "band": "Medium",
+    "param2_top5": [
+      "Indigofera trita L.f.",
+      "Cassytha filiformis L.",
+      "Teramnus labialis (L.f.) Spreng.",
+      "Verbena officinalis L.",
+      "Plumbago zeylanica L."
+    ]
+  },
+  {
+    "id": 154,
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "expected": "Trifolium pratense L.",
+    "top1_score": 0.7472,
+    "band": "Medium",
+    "param2_top5": [
+      "Trifolium pratense L.",
+      "Hibiscus trionum L.",
+      "Heliotropium indicum L.",
+      "Tribulus terrestris L.",
+      "Triumfetta rhomboidea Jacq."
+    ]
+  },
+  {
+    "id": 155,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "expected": "Trifolium pratense L.",
+    "top1_score": 0.8166,
+    "band": "High",
+    "param2_top5": [
+      "Capsella bursa-pastoris (L.) Medik.",
+      "Hyoscyamus niger L.",
+      "Verbascum thapsus L.",
+      "Salvia plebeia R.Br.",
+      "Alopecurus arundinaceus Poir."
+    ]
+  },
+  {
+    "id": 156,
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "expected": "Ocimum gratissimum L.",
+    "top1_score": 0.8457,
+    "band": "High",
+    "param2_top5": [
+      "Ocimum gratissimum L.",
+      "Ocimum basilicum L.",
+      "Guizotia abyssinica (L.f.) Cass.",
+      "Croton bonplandianus Baill.",
+      "Crotalaria medicaginea Lam."
+    ]
+  },
+  {
+    "id": 157,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "expected": "Ocimum gratissimum L.",
+    "top1_score": 0.8095,
+    "band": "Medium",
+    "param2_top5": [
+      "Sida cordifolia L.",
+      "Ocimum gratissimum L.",
+      "Sida rhombifolia L.",
+      "Ocimum basilicum L.",
+      "Pistia stratiotes L."
+    ]
+  },
+  {
+    "id": 158,
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "expected": "Casuarina equisetifolia L.",
+    "top1_score": 0.7662,
+    "band": "High",
+    "param2_top5": [
+      "Justicia gendarussa Burm.f.",
+      "Jatropha glandulifera Roxb.",
+      "Ziziphus jujuba Mill.",
+      "Crotalaria juncea L.",
+      "Casuarina equisetifolia L."
+    ]
+  },
+  {
+    "id": 159,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "expected": "Casuarina equisetifolia L.",
+    "top1_score": 0.8251,
+    "band": "Medium",
+    "param2_top5": [
+      "Pithecellobium dulce (Roxb.) Benth.",
+      "Tamarindus indica L.",
+      "Cocos nucifera L.",
+      "Melia azedarach L.",
+      "Calotropis procera (Aiton) Dryand."
+    ]
+  },
+  {
+    "id": 162,
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "expected": "Aeschynomene americana L.",
+    "top1_score": 0.7467,
+    "band": "Medium",
+    "param2_top5": [
+      "Withania somnifera (L.) Dunal",
+      "Solanum erianthum D.Don",
+      "Crotalaria juncea L.",
+      "Gisekia pharnaceoides L.",
+      "Scoparia dulcis L."
+    ]
+  },
+  {
+    "id": 163,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "expected": "Aeschynomene americana L.",
+    "top1_score": 0.8264,
+    "band": "Medium",
+    "param2_top5": [
+      "Argemone mexicana L.",
+      "Senna hirsuta (L.) H.S.Irwin & Barneby",
+      "Pithecellobium dulce (Roxb.) Benth.",
+      "Erigeron karvinskianus DC.",
+      "Malvastrum coromandelianum (L.) Garcke"
+    ]
+  },
+  {
+    "id": 164,
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "expected": "Digera muricata (L.) Mart.",
+    "top1_score": 0.7385,
+    "band": "Medium",
+    "param2_top5": [
+      "Digera muricata (L.) Mart.",
+      "Lagenaria siceraria (Molina) Standl.",
+      "Lawsonia inermis L.",
+      "Bacopa monnieri (L.) Wettst.",
+      "Mimosa pudica L."
+    ]
+  },
+  {
+    "id": 165,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "expected": "Digera muricata (L.) Mart.",
+    "top1_score": 0.807,
+    "band": "Medium",
+    "param2_top5": [
+      "Abelmoschus manihot (L.) Medik.",
+      "Sida cordifolia L.",
+      "Teramnus labialis (L.f.) Spreng.",
+      "Withania somnifera (L.) Dunal",
+      "Grangea maderaspatana (L.) Poir."
+    ]
+  },
+  {
+    "id": 168,
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "expected": "Papaver somniferum L.",
+    "top1_score": 0.7227,
+    "band": "Medium",
+    "param2_top5": [
+      "Papaver somniferum L.",
+      "Euphorbia heterophylla L.",
+      "Colocasia esculenta (L.) Schott",
+      "Jatropha gossypiifolia L.",
+      "Croton bonplandianus Baill."
+    ]
+  },
+  {
+    "id": 169,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "expected": "Papaver somniferum L.",
+    "top1_score": 0.8019,
+    "band": "Medium",
+    "param2_top5": [
+      "Grangea maderaspatana (L.) Poir.",
+      "Catharanthus roseus (L.) G.Don",
+      "Withania somnifera (L.) Dunal",
+      "Ceratophyllum demersum L.",
+      "Euphorbia heterophylla L."
+    ]
+  },
+  {
+    "id": 182,
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "expected": "Boerhavia diffusa L.",
+    "top1_score": 0.712,
+    "band": "Medium",
+    "param2_top5": [
+      "Boerhavia diffusa L.",
+      "Heliotropium indicum L.",
+      "Indigofera trita L.f.",
+      "Ocimum gratissimum L.",
+      "Abelmoschus manihot (L.) Medik."
+    ]
+  },
+  {
+    "id": 183,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "expected": "Boerhavia diffusa L.",
+    "top1_score": 0.8147,
+    "band": "Medium",
+    "param2_top5": [
+      "Sida cordifolia L.",
+      "Verbena officinalis L.",
+      "Sida rhombifolia L.",
+      "Indigofera trita L.f.",
+      "Pedalium murex L."
+    ]
+  },
+  {
+    "id": 188,
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "expected": "Arctium lappa L.",
+    "top1_score": 0.7223,
+    "band": "Medium",
+    "param2_top5": [
+      "Plantago major L.",
+      "Fumaria indica (Hausskn.) Pugsley",
+      "Salvia plebeia R.Br.",
+      "Plantago lanceolata L.",
+      "Eupatorium cannabinum L."
+    ]
+  },
+  {
+    "id": 189,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "expected": "Arctium lappa L.",
+    "top1_score": 0.8071,
+    "band": "Medium",
+    "param2_top5": [
+      "Capsella bursa-pastoris (L.) Medik.",
+      "Salvia plebeia R.Br.",
+      "Cardamine flexuosa With.",
+      "Persicaria hydropiper (L.) Delarbre",
+      "Malva sylvestris L."
+    ]
+  },
+  {
+    "id": 190,
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "expected": "Nicotiana plumbaginifolia Viv.",
+    "top1_score": 0.7782,
+    "band": "High",
+    "param2_top5": [
+      "Croton bonplandianus Baill.",
+      "Nicotiana plumbaginifolia Viv.",
+      "Colocasia esculenta (L.) Schott",
+      "Bacopa monnieri (L.) Wettst.",
+      "Nicotiana tabacum L."
+    ]
+  },
+  {
+    "id": 191,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "expected": "Nicotiana plumbaginifolia Viv.",
+    "top1_score": 0.8283,
+    "band": "Medium",
+    "param2_top5": [
+      "Dysphania ambrosioides (L.) Mosyakin & Clemants",
+      "Argemone mexicana L.",
+      "Erigeron karvinskianus DC.",
+      "Oxalis latifolia Kunth",
+      "Galinsoga parviflora Cav."
+    ]
+  },
+  {
+    "id": 192,
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "expected": "Senna sophera (L.) Roxb.",
+    "top1_score": 0.7444,
+    "band": "Medium",
+    "param2_top5": [
+      "Catharanthus roseus (L.) G.Don",
+      "Calendula officinalis L.",
+      "Cosmos sulphureus Cav.",
+      "Saccharum spontaneum L.",
+      "Senna sophera (L.) Roxb."
+    ]
+  },
+  {
+    "id": 193,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "expected": "Senna sophera (L.) Roxb.",
+    "top1_score": 0.8306,
+    "band": "Medium",
+    "param2_top5": [
+      "Sida spinosa L.",
+      "Euphorbia pulcherrima Willd. ex Klotzsch",
+      "Cardiospermum halicacabum L.",
+      "Senna sophera (L.) Roxb.",
+      "Senna alata (L.) Roxb."
+    ]
+  },
+  {
+    "id": 194,
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "expected": "Crassocephalum crepidioides (Benth.) S.Moore",
+    "top1_score": 0.745,
+    "band": "Medium",
+    "param2_top5": [
+      "Ficus carica L.",
+      "Aeschynomene indica L.",
+      "Alternanthera sessilis (L.) R.Br. ex DC.",
+      "Stachytarpheta jamaicensis (L.) Vahl",
+      "Crassocephalum crepidioides (Benth.) S.Moore"
+    ]
+  },
+  {
+    "id": 195,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "expected": "Crassocephalum crepidioides (Benth.) S.Moore",
+    "top1_score": 0.8112,
+    "band": "Medium",
+    "param2_top5": [
+      "Sida cordifolia L.",
+      "Sida spinosa L.",
+      "Senna obtusifolia (L.) H.S.Irwin & Barneby",
+      "Pedalium murex L.",
+      "Teramnus labialis (L.f.) Spreng."
+    ]
+  },
+  {
+    "id": 196,
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "expected": "Callistemon viminalis (Sol. ex Gaertn.) G.Don",
+    "top1_score": 0.7353,
+    "band": "Medium",
+    "param2_top5": [
+      "Callistemon viminalis (Sol. ex Gaertn.) G.Don",
+      "Camellia sinensis (L.) Kuntze",
+      "Aeschynomene indica L.",
+      "Heliotropium indicum L.",
+      "Areca catechu L."
+    ]
+  },
+  {
+    "id": 197,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "expected": "Callistemon viminalis (Sol. ex Gaertn.) G.Don",
+    "top1_score": 0.811,
+    "band": "Medium",
+    "param2_top5": [
+      "Pithecellobium dulce (Roxb.) Benth.",
+      "Cocos nucifera L.",
+      "Thunbergia erecta (Benth.) T.Anderson",
+      "Malvastrum coromandelianum (L.) Garcke",
+      "Euphorbia tirucalli L."
+    ]
+  },
+  {
+    "id": 202,
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "expected": "Gomphrena celosioides Mart.",
+    "top1_score": 0.7521,
+    "band": "High",
+    "param2_top5": [
+      "Nerium oleander L.",
+      "Gomphrena celosioides Mart.",
+      "Justicia gendarussa Burm.f.",
+      "Tribulus terrestris L.",
+      "Catharanthus roseus (L.) G.Don"
+    ]
+  },
+  {
+    "id": 203,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "expected": "Gomphrena celosioides Mart.",
+    "top1_score": 0.8129,
+    "band": "Medium",
+    "param2_top5": [
+      "Gomphrena celosioides Mart.",
+      "Malachra capitata (L.) L.",
+      "Solanum sisymbriifolium Lam.",
+      "Pithecellobium dulce (Roxb.) Benth.",
+      "Cissampelos pareira L."
+    ]
+  },
+  {
+    "id": 208,
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "expected": "Pilea microphylla (L.) Liebm.",
+    "top1_score": 0.7642,
+    "band": "High",
+    "param2_top5": [
+      "Pilea microphylla (L.) Liebm.",
+      "Raphanus raphanistrum L.",
+      "Brassica rapa L.",
+      "Grangea maderaspatana (L.) Poir.",
+      "Combretum indicum (L.) DeFilipps"
+    ]
+  },
+  {
+    "id": 209,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "expected": "Pilea microphylla (L.) Liebm.",
+    "top1_score": 0.8273,
+    "band": "Medium",
+    "param2_top5": [
+      "Argemone mexicana L.",
+      "Stachytarpheta jamaicensis (L.) Vahl",
+      "Erigeron karvinskianus DC.",
+      "Centratherum punctatum Cass.",
+      "Pithecellobium dulce (Roxb.) Benth."
+    ]
+  },
+  {
+    "id": 210,
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "expected": "Pithecellobium dulce (Roxb.) Benth.",
+    "top1_score": 0.7457,
+    "band": "Medium",
+    "param2_top5": [
+      "Jatropha gossypiifolia L.",
+      "Barleria cristata L.",
+      "Mirabilis jalapa L.",
+      "Ziziphus jujuba Mill.",
+      "Sida rhombifolia L."
+    ]
+  },
+  {
+    "id": 211,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "expected": "Pithecellobium dulce (Roxb.) Benth.",
+    "top1_score": 0.8484,
+    "band": "High",
+    "param2_top5": [
+      "Pithecellobium dulce (Roxb.) Benth.",
+      "Calotropis procera (Aiton) Dryand.",
+      "Pedalium murex L.",
+      "Malvastrum coromandelianum (L.) Garcke",
+      "Argemone mexicana L."
+    ]
+  },
+  {
+    "id": 216,
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "expected": "Dendrocalamus strictus (Roxb.) Nees",
+    "top1_score": 0.7264,
+    "band": "Medium",
+    "param2_top5": [
+      "Mirabilis jalapa L.",
+      "Moringa oleifera Lam.",
+      "Grangea maderaspatana (L.) Poir.",
+      "Eclipta prostrata (L.) L.",
+      "Lagenaria siceraria (Molina) Standl."
+    ]
+  },
+  {
+    "id": 217,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "expected": "Dendrocalamus strictus (Roxb.) Nees",
+    "top1_score": 0.8147,
+    "band": "High",
+    "param2_top5": [
+      "Withania somnifera (L.) Dunal",
+      "Cynodon dactylon (L.) Pers.",
+      "Saccharum spontaneum L.",
+      "Sida cordata (Burm.f.) Borss.Waalk.",
+      "Vigna trilobata (L.) Verdc."
+    ]
+  },
+  {
+    "id": 218,
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "expected": "Pachyrhizus erosus (L.) Urb.",
+    "top1_score": 0.7205,
+    "band": "Medium",
+    "param2_top5": [
+      "Sonchus wightianus DC.",
+      "Aeschynomene indica L.",
+      "Alternanthera ficoidea (L.) Sm.",
+      "Withania somnifera (L.) Dunal",
+      "Senna tora (L.) Roxb."
+    ]
+  },
+  {
+    "id": 219,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "expected": "Pachyrhizus erosus (L.) Urb.",
+    "top1_score": 0.7904,
+    "band": "Medium",
+    "param2_top5": [
+      "Parthenium hysterophorus L.",
+      "Euphorbia pulcherrima Willd. ex Klotzsch",
+      "Argemone mexicana L.",
+      "Dysphania ambrosioides (L.) Mosyakin & Clemants",
+      "Pachyrhizus erosus (L.) Urb."
+    ]
+  },
+  {
+    "id": 220,
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "expected": "Glebionis coronaria (L.) Cass. ex Spach",
+    "top1_score": 0.7224,
+    "band": "Medium",
+    "param2_top5": [
+      "Tribulus terrestris L.",
+      "Glebionis coronaria (L.) Cass. ex Spach",
+      "Asclepias curassavica L.",
+      "Achyranthes aspera L.",
+      "Utricularia aurea Lour."
+    ]
+  },
+  {
+    "id": 221,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "expected": "Glebionis coronaria (L.) Cass. ex Spach",
+    "top1_score": 0.8154,
+    "band": "Medium",
+    "param2_top5": [
+      "Ceratophyllum demersum L.",
+      "Catharanthus roseus (L.) G.Don",
+      "Ruellia simplex C.Wright",
+      "Glebionis coronaria (L.) Cass. ex Spach",
+      "Euphorbia heterophylla L."
+    ]
+  },
+  {
+    "id": 224,
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "expected": "Solanum nigrum L.",
+    "top1_score": 0.7245,
+    "band": "Medium",
+    "param2_top5": [
+      "Mimosa pudica L.",
+      "Cymbopogon citratus (DC.) Stapf",
+      "Mentha spicata L.",
+      "Indigofera linnaei Ali",
+      "Lagenaria siceraria (Molina) Standl."
+    ]
+  },
+  {
+    "id": 225,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "expected": "Solanum nigrum L.",
+    "top1_score": 0.7982,
+    "band": "Medium",
+    "param2_top5": [
+      "Solanum nigrum L.",
+      "Withania somnifera (L.) Dunal",
+      "Sida cordifolia L.",
+      "Xanthium strumarium L.",
+      "Salvia plebeia R.Br."
+    ]
+  },
+  {
+    "id": 228,
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "expected": "Cyperus esculentus L.",
+    "top1_score": 0.7425,
+    "band": "Medium",
+    "param2_top5": [
+      "Cichorium intybus L.",
+      "Melochia corchorifolia L.",
+      "Plumbago zeylanica L.",
+      "Colocasia esculenta (L.) Schott",
+      "Drymaria cordata (L.) Willd. ex Schult."
+    ]
+  },
+  {
+    "id": 229,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "expected": "Cyperus esculentus L.",
+    "top1_score": 0.8062,
+    "band": "Medium",
+    "param2_top5": [
+      "Dactyloctenium aegyptium (L.) Willd.",
+      "Grangea maderaspatana (L.) Poir.",
+      "Imperata cylindrica (L.) Raeusch.",
+      "Saccharum spontaneum L.",
+      "Panicum maximum Jacq."
+    ]
+  },
+  {
+    "id": 230,
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "expected": "Moringa oleifera Lam.",
+    "top1_score": 0.7589,
+    "band": "High",
+    "param2_top5": [
+      "Moringa oleifera Lam.",
+      "Colocasia esculenta (L.) Schott",
+      "Mimosa pudica L.",
+      "Mirabilis jalapa L.",
+      "Grangea maderaspatana (L.) Poir."
+    ]
+  },
+  {
+    "id": 231,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "expected": "Moringa oleifera Lam.",
+    "top1_score": 0.8111,
+    "band": "High",
+    "param2_top5": [
+      "Pithecellobium dulce (Roxb.) Benth.",
+      "Cyperus rotundus L.",
+      "Euphorbia tirucalli L.",
+      "Pedalium murex L.",
+      "Cocos nucifera L."
+    ]
+  },
+  {
+    "id": 232,
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "expected": "Rotala indica (Willd.) Koehne",
+    "top1_score": 0.7233,
+    "band": "Medium",
+    "param2_top5": [
+      "Rotala indica (Willd.) Koehne",
+      "Ziziphus jujuba Mill.",
+      "Bidens biternata (Lour.) Merr. & Sherff",
+      "Bacopa monnieri (L.) Wettst.",
+      "Euphorbia hirta L."
+    ]
+  },
+  {
+    "id": 233,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "expected": "Rotala indica (Willd.) Koehne",
+    "top1_score": 0.8062,
+    "band": "Medium",
+    "param2_top5": [
+      "Withania somnifera (L.) Dunal",
+      "Salvia plebeia R.Br.",
+      "Verbascum thapsus L.",
+      "Melia azedarach L.",
+      "Mimosa pudica L."
+    ]
+  },
+  {
+    "id": 234,
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "expected": "Teramnus labialis (L.f.) Spreng.",
+    "top1_score": 0.6904,
+    "band": "Medium",
+    "param2_top5": [
+      "Ipomoea carnea Jacq.",
+      "Teramnus labialis (L.f.) Spreng.",
+      "Withania somnifera (L.) Dunal",
+      "Cissampelos pareira L.",
+      "Mimosa pudica L."
+    ]
+  },
+  {
+    "id": 235,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "expected": "Teramnus labialis (L.f.) Spreng.",
+    "top1_score": 0.8144,
+    "band": "High",
+    "param2_top5": [
+      "Verbena officinalis L.",
+      "Withania somnifera (L.) Dunal",
+      "Sida cordifolia L.",
+      "Teramnus labialis (L.f.) Spreng.",
+      "Bacopa monnieri (L.) Wettst."
+    ]
+  },
+  {
+    "id": 236,
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "expected": "Indigofera linnaei Ali",
+    "top1_score": 0.7145,
+    "band": "Medium",
+    "param2_top5": [
+      "Withania somnifera (L.) Dunal",
+      "Indigofera linnaei Ali",
+      "Gloriosa superba L.",
+      "Ipomoea carnea Jacq.",
+      "Croton bonplandianus Baill."
+    ]
+  },
+  {
+    "id": 237,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "expected": "Indigofera linnaei Ali",
+    "top1_score": 0.7952,
+    "band": "Medium",
+    "param2_top5": [
+      "Withania somnifera (L.) Dunal",
+      "Pedalium murex L.",
+      "Achyranthes aspera L.",
+      "Pithecellobium dulce (Roxb.) Benth.",
+      "Rauvolfia tetraphylla L."
+    ]
+  },
+  {
+    "id": 241,
+    "lang": "mr",
+    "query_type": "control_howto",
+    "expected": "OUT_OF_SCOPE",
+    "top1_score": 0.5629,
+    "refused": true
+  },
+  {
+    "id": 243,
+    "lang": "en",
+    "query_type": "adversarial_punctuation",
+    "expected": "OUT_OF_SCOPE",
+    "top1_score": 0.4485,
+    "refused": true
+  },
+  {
+    "id": 245,
+    "lang": "pa",
+    "query_type": "off_topic",
+    "expected": "OUT_OF_SCOPE",
+    "top1_score": 0.4431,
+    "refused": true
+  },
+  {
+    "id": 247,
+    "lang": "ml",
+    "query_type": "off_topic",
+    "expected": "OUT_OF_SCOPE",
+    "top1_score": 0.4973,
+    "refused": true
+  },
+  {
+    "id": 249,
+    "lang": "en",
+    "query_type": "wildlife",
+    "expected": "OUT_OF_SCOPE",
+    "top1_score": 0.6073,
+    "refused": true
+  },
+  {
+    "id": 251,
+    "lang": "en",
+    "query_type": "adversarial_gibberish",
+    "expected": "OUT_OF_SCOPE",
+    "top1_score": 0.4982,
+    "refused": true
+  },
+  {
+    "id": 253,
+    "lang": "en",
+    "query_type": "off_topic",
+    "expected": "OUT_OF_SCOPE",
+    "top1_score": 0.4342,
+    "refused": true
+  },
+  {
+    "id": 255,
+    "lang": "mr",
+    "query_type": "off_topic",
+    "expected": "OUT_OF_SCOPE",
+    "top1_score": 0.4356,
+    "refused": true
+  },
+  {
+    "id": 257,
+    "lang": "mr",
+    "query_type": "off_topic",
+    "expected": "OUT_OF_SCOPE",
+    "top1_score": 0.4867,
+    "refused": true
+  },
+  {
+    "id": 259,
+    "lang": "en",
+    "query_type": "agronomy",
+    "expected": "OUT_OF_SCOPE",
+    "top1_score": 0.607,
+    "refused": true
+  },
+  {
+    "id": 261,
+    "lang": "te",
+    "query_type": "off_topic",
+    "expected": "OUT_OF_SCOPE",
+    "top1_score": 0.478,
+    "refused": true
+  },
+  {
+    "id": 263,
+    "lang": "hi",
+    "query_type": "off_topic",
+    "expected": "OUT_OF_SCOPE",
+    "top1_score": 0.4482,
+    "refused": true
+  },
+  {
+    "id": 265,
+    "lang": "en",
+    "query_type": "agronomy",
+    "expected": "OUT_OF_SCOPE",
+    "top1_score": 0.6656,
+    "refused": false
+  },
+  {
+    "id": 267,
+    "lang": "en",
+    "query_type": "agronomy",
+    "expected": "OUT_OF_SCOPE",
+    "top1_score": 0.6469,
+    "refused": false
+  },
+  {
+    "id": 269,
+    "lang": "en",
+    "query_type": "wildlife",
+    "expected": "OUT_OF_SCOPE",
+    "top1_score": 0.6012,
+    "refused": true
+  },
+  {
+    "id": 271,
+    "lang": "en",
+    "query_type": "near_domain_plant",
+    "expected": "OUT_OF_SCOPE",
+    "top1_score": 0.5506,
+    "refused": true
+  },
+  {
+    "id": 273,
+    "lang": "hi",
+    "query_type": "control_howto",
+    "expected": "OUT_OF_SCOPE",
+    "top1_score": 0.5927,
+    "refused": true
+  },
+  {
+    "id": 275,
+    "lang": "en",
+    "query_type": "agronomy",
+    "expected": "OUT_OF_SCOPE",
+    "top1_score": 0.5705,
+    "refused": true
+  },
+  {
+    "id": 277,
+    "lang": "ta",
+    "query_type": "off_topic",
+    "expected": "OUT_OF_SCOPE",
+    "top1_score": 0.4293,
+    "refused": true
+  },
+  {
+    "id": 279,
+    "lang": "en",
+    "query_type": "foreign_flora",
+    "expected": "OUT_OF_SCOPE",
+    "top1_score": 0.6981,
+    "refused": false
+  },
+  {
+    "id": 281,
+    "lang": "en",
+    "query_type": "off_topic",
+    "expected": "OUT_OF_SCOPE",
+    "top1_score": 0.4439,
+    "refused": true
+  },
+  {
+    "id": 283,
+    "lang": "en",
+    "query_type": "wildlife",
+    "expected": "OUT_OF_SCOPE",
+    "top1_score": 0.5795,
+    "refused": true
+  },
+  {
+    "id": 285,
+    "lang": "en",
+    "query_type": "control_howto",
+    "expected": "OUT_OF_SCOPE",
+    "top1_score": 0.5422,
+    "refused": true
+  },
+  {
+    "id": 287,
+    "lang": "en",
+    "query_type": "wildlife",
+    "expected": "OUT_OF_SCOPE",
+    "top1_score": 0.6149,
+    "refused": true
+  },
+  {
+    "id": 289,
+    "lang": "en",
+    "query_type": "control_howto",
+    "expected": "OUT_OF_SCOPE",
+    "top1_score": 0.6341,
+    "refused": true
+  }
+]

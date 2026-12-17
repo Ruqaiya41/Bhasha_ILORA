@@ -1,0 +1,1253 @@
+[
+  {
+    "lang": "hi",
+    "query_type": "colloquial_name",
+    "query": "छूने पर पत्तियां बंद होने वाला कांटेदार पौधा लाजवंती",
+    "expected_species": "Mimosa pudica L.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 5
+  },
+  {
+    "lang": "hi",
+    "query_type": "colloquial_name",
+    "query": "पीले फूलों वाला कांटेदार औषधीय खरपतवार सत्यानाशी",
+    "expected_species": "Argemone mexicana L.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 6
+  },
+  {
+    "lang": "hi",
+    "query_type": "colloquial_name",
+    "query": "चारा और हरी खाद के लिए लगाया जाने वाला सुबबूल का पेड़",
+    "expected_species": "Leucaena leucocephala (Lam.) de Wit",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 7
+  },
+  {
+    "lang": "hi",
+    "query_type": "colloquial_name",
+    "query": "जंगली भिंडी जो पश्चिमी घाट और कई राज्यों में पाई जाती है",
+    "expected_species": "Abelmoschus manihot (L.) Medik.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 10
+  },
+  {
+    "lang": "mr",
+    "query_type": "colloquial_name",
+    "query": "चारा आणि लाकडासाठी लावलेले सुबाभूळ झाड",
+    "expected_species": "Leucaena leucocephala (Lam.) de Wit",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 14
+  },
+  {
+    "lang": "mr",
+    "query_type": "colloquial_name",
+    "query": "लाजाळू वनस्पती जी स्पर्श केल्यावर पाने मिटते",
+    "expected_species": "Mimosa pudica L.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 15
+  },
+  {
+    "lang": "ta",
+    "query_type": "colloquial_name",
+    "query": "தொட்டால் வாடி செடி இந்தியாவில் பரவும் தாவரம்",
+    "expected_species": "Mimosa pudica L.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 19
+  },
+  {
+    "lang": "te",
+    "query_type": "colloquial_name",
+    "query": "ముట్టుకుంటే ముడుచుకునే అత్తిపత్తి మొక్క",
+    "expected_species": "Mimosa pudica L.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 25
+  },
+  {
+    "lang": "te",
+    "query_type": "colloquial_name",
+    "query": "పసుపు పూలు మరియు ముళ్ళు కలిగి ఉన్న బ్రహ్మదండి మొక్క",
+    "expected_species": "Argemone mexicana L.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 26
+  },
+  {
+    "lang": "bn",
+    "query_type": "colloquial_name",
+    "query": "স্পর্শ করলে পাতা বুজে যায় এমন লজ্জাবতী গাছ",
+    "expected_species": "Mimosa pudica L.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 29
+  },
+  {
+    "lang": "bn",
+    "query_type": "colloquial_name",
+    "query": "হলুদ ফুলওয়ালা কাঁটাযুক্ত ভেষজ আগাছা শিয়ালকাঁটা",
+    "expected_species": "Argemone mexicana L.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 30
+  },
+  {
+    "lang": "kn",
+    "query_type": "colloquial_name",
+    "query": "ಮುಟ್ಟಿದರೆ ಎಲೆ ಮುಚ್ಚುವ ಮುಳ್ಳಿನ ಸಸ್ಯ",
+    "expected_species": "Mimosa pudica L.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 32
+  },
+  {
+    "lang": "ml",
+    "query_type": "colloquial_name",
+    "query": "തൊട്ടാൽ വാടുന്ന മുള്ളുകളുള്ള തൊട്ടാവാടി ചെടി",
+    "expected_species": "Mimosa pudica L.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 38
+  },
+  {
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "query": "Prickly yellow-flowered weed from Mexico with medicinal oil across 21 states",
+    "expected_species": "Argemone mexicana L.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 44
+  },
+  {
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "query": "Sensitive perennial herb from South America whose leaves fold inward when touched",
+    "expected_species": "Mimosa pudica L.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 45
+  },
+  {
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "query": "Edible wild relative of okra native to Western Ghats used for gum and fibre",
+    "expected_species": "Abelmoschus manihot (L.) Medik.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 48
+  },
+  {
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "query": "Agroforestry tree from Mexico planted widely for fodder, green manure, and soil conservation",
+    "expected_species": "Leucaena leucocephala (Lam.) de Wit",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 52
+  },
+  {
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "query": "Aromatic annual weed from tropical America used in medicine and invertebrate poison",
+    "expected_species": "Ageratum conyzoides (L.) L.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 53
+  },
+  {
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "query": "Indian plant locally known as Dao patta (mni), a casual alien shrub found in Kerala, Gujarat, Tamil Nadu, Manipur",
+    "expected_species": "Senna didymobotrya (Fresen.) H.S.Irwin & Barneby",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 56
+  },
+  {
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Casual alien shrub from Northeast Tropical Africa, East Tropical Africa, West-Central Tropical Africa, South Tropical Africa occurring in South Western Ghats Moist Deciduous Forests, South Western Ghats Montane Rain Forests (Kerala, Gujarat, Tamil Nadu, Manipur), used for shade, ornamental use",
+    "expected_species": "Senna didymobotrya (Fresen.) H.S.Irwin & Barneby",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 57
+  },
+  {
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "query": "Indian plant locally known as Kamrkash, a native herb found in Maharashtra, Madhya Pradesh, Uttar Pradesh, Jammu and Kashmir",
+    "expected_species": "Salvia plebeia R.Br.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 66
+  },
+  {
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Native herb from Western Asia, Russian Far East , China, Eastern Asia, Indian Subcontinent, Indo-China, Malesia, Australia occurring in Malabar Coast Moist Forests, Eastern Highlands Moist Deciduous Forests (Maharashtra, Madhya Pradesh, Uttar Pradesh, Jammu and Kashmir), used for traditional medicine",
+    "expected_species": "Salvia plebeia R.Br.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 67
+  },
+  {
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "query": "Indian plant locally known as Kaniar (hin), a native shrub or tree found in Kerala, Maharashtra, Madhya Pradesh, Gujarat",
+    "expected_species": "Bauhinia purpurea L.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 70
+  },
+  {
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Native shrub or tree from Indian Subcontinent, Indo-China occurring in Malabar Coast Moist Forests, Deccan Thorn Scrub Forests (Kerala, Maharashtra, Madhya Pradesh, Gujarat), used for fodder, timber, dye, gum",
+    "expected_species": "Bauhinia purpurea L.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 71
+  },
+  {
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "query": "Indian plant locally known as Chirikoora (tel), a native herb found in Maharashtra, Tamil Nadu, Karnataka, Uttar Pradesh",
+    "expected_species": "Amaranthus blitum L.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 72
+  },
+  {
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Native herb from Northern Africa, East Tropical Africa, South Tropical Africa, Western Asia, Middle Asia, China, Eastern Asia, Indian Subcontinent, Indo-China, Malesia, Middle Europe, Southwestern Europe, Southeastern Europe occurring in Malabar Coast Moist Forests, Deccan Thorn Scrub Forests (Maharashtra, Tamil Nadu, Karnataka, Uttar Pradesh), used for food, traditional medicine",
+    "expected_species": "Amaranthus blitum L.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 73
+  },
+  {
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "query": "Indian plant locally known as Kannadikalli (tam), a naturalized herb found in Maharashtra, Gujarat, West Bengal, Assam",
+    "expected_species": "Euphorbia tithymaloides L.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 80
+  },
+  {
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Naturalized herb from Mexico, Caribbean, Central America, Northern South America, Brazil, Western South America occurring in North Western Ghats Moist Deciduous Forests, Chhota-Nagpur Dry Deciduous Forests (Maharashtra, Gujarat, West Bengal, Assam), used for vertebrate poison, traditional medicine, barrier, soil improver",
+    "expected_species": "Euphorbia tithymaloides L.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 81
+  },
+  {
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "query": "Indian plant locally known as patharua bihalagani (asm), a native herb found in Jammu and Kashmir, Manipur",
+    "expected_species": "Persicaria hydropiper (L.) Delarbre",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 82
+  },
+  {
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Native herb from Northern Africa, Western Asia, Caucasus, Siberia, Middle Asia, Russian Far East , China, Eastern Asia, Indian Subcontinent, Indo-China, Malesia, Australia, Northern Europe, Middle Europe, Southwestern Europe, Southeastern Europe, Eastern Europe occurring in Northwestern Thorn Scrub Forests, Mizoram-Manipur-Kachin Rain Forests (Jammu and Kashmir, Manipur), used for spices / herbs, traditional medicine",
+    "expected_species": "Persicaria hydropiper (L.) Delarbre",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 83
+  },
+  {
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "query": "Indian plant locally known as Jhinti (ben), a native herb or shrub found in Kerala, Maharashtra, Madhya Pradesh, Gujarat",
+    "expected_species": "Barleria cristata L.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 84
+  },
+  {
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Native herb or shrub from China, Indian Subcontinent, Indo-China occurring in Malabar Coast Moist Forests, Deccan Thorn Scrub Forests (Kerala, Maharashtra, Madhya Pradesh, Gujarat), used for traditional medicine, barrier, ornamental use",
+    "expected_species": "Barleria cristata L.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 85
+  },
+  {
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "query": "Indian plant locally known as Jangli Muli, a native herb found in Maharashtra, Madhya Pradesh, Gujarat, West Bengal",
+    "expected_species": "Blumea lacera (Burm.f.) DC.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 86
+  },
+  {
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Native herb from China, Eastern Asia, Indian Subcontinent, Indo-China, Malesia, Papuasia, Australia occurring in North Western Ghats Montane Rain Forests, Narmada Valley Dry Deciduous Forests (Maharashtra, Madhya Pradesh, Gujarat, West Bengal), used for food, traditional medicine",
+    "expected_species": "Blumea lacera (Burm.f.) DC.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 87
+  },
+  {
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "query": "Indian plant locally known as Wattle (mal), a invasive shrub or tree found in Kerala, Madhya Pradesh, Gujarat, Tamil Nadu",
+    "expected_species": "Acacia dealbata Link",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 88
+  },
+  {
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Invasive shrub or tree from Australia occurring in Malabar Coast Moist Forests, South Western Ghats Moist Deciduous Forests (Kerala, Madhya Pradesh, Gujarat, Tamil Nadu), used for honey, timber, essential oil, dye",
+    "expected_species": "Acacia dealbata Link",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 89
+  },
+  {
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "query": "Indian plant locally known as Tumthang-suak (lus), a naturalized shrub found in Tamil Nadu",
+    "expected_species": "Crotalaria micans Link",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 94
+  },
+  {
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Naturalized shrub from Mexico, Caribbean, Central America, Northern South America, Brazil, Western South America, Southern South America occurring in South Western Ghats Moist Deciduous Forests, South Deccan Plateau Dry Deciduous Forests (Tamil Nadu), used for forage, soil improver, ornamental use",
+    "expected_species": "Crotalaria micans Link",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 95
+  },
+  {
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "query": "Indian plant locally known as An'sa-te-chi-khat (lus), a naturalized herb found in Tamil Nadu, Mizoram",
+    "expected_species": "Acmella uliginosa (Sw.) Cass.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 98
+  },
+  {
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Naturalized herb from East Tropical Africa, West-Central Tropical Africa, West Tropical Africa, Indian Subcontinent, Papuasia, Indo-China, Malesia, Southwestern Pacific, Caribbean, Central America, Northern South America, Brazil, Western South America occurring in South Western Ghats Moist Deciduous Forests, Mizoram-Manipur-Kachin Rain Forests (Tamil Nadu, Mizoram), used for traditional medicine",
+    "expected_species": "Acmella uliginosa (Sw.) Cass.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 99
+  },
+  {
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "query": "Indian plant locally known as Mulakunelli (mal), a invasive shrub or tree found in Punjab, Telangana",
+    "expected_species": "Eugenia uniflora L.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 102
+  },
+  {
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Invasive shrub or tree from Brazil, Western South America, Southern South America occurring in Central Deccan Plateau Dry Deciduous Forests, Northwestern Thorn Scrub Forests (Punjab, Telangana), used for food, essential oil, dye, alcohol",
+    "expected_species": "Eugenia uniflora L.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 103
+  },
+  {
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "query": "Indian plant locally known as Didhen, a native shrub found in Maharashtra, Gujarat, Rajasthan, West Bengal",
+    "expected_species": "Aeschynomene indica L.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 104
+  },
+  {
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Native shrub from Northeast Tropical Africa, East Tropical Africa, West-Central Tropical Africa, West Tropical Africa, South Tropical Africa, Southern Africa, Western Indian Ocean, China, Eastern Asia, Indian Subcontinent, Papuasia, Indo-China, Malesia, Australia, Northeastern U.S.A., South-Central U.S.A., Mexico occurring in Malabar Coast Moist Forests, Deccan Thorn Scrub Forests (Maharashtra, Gujarat, Rajasthan, West Bengal), used for forage, fodder, vertebrate poison",
+    "expected_species": "Aeschynomene indica L.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 105
+  },
+  {
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "query": "Indian plant locally known as Daman pappar, a casual alien herb found in Kerala, Maharashtra, Madhya Pradesh, Rajasthan",
+    "expected_species": "Oldenlandia corymbosa L.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 114
+  },
+  {
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Casual alien herb from Northeast Tropical Africa, East Tropical Africa, West-Central Tropical Africa, West Tropical Africa, South Tropical Africa, Southern Africa, Western Indian Ocean, Indian Subcontinent occurring in Malabar Coast Moist Forests, Deccan Thorn Scrub Forests (Kerala, Maharashtra, Madhya Pradesh, Rajasthan), used for traditional medicine",
+    "expected_species": "Oldenlandia corymbosa L.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 115
+  },
+  {
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "query": "Indian plant locally known as Dudhi (hin), a naturalized herb found in Maharashtra, Madhya Pradesh, Karnataka, Chhattisgarh",
+    "expected_species": "Sonchus asper (L.) Hill",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 116
+  },
+  {
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Naturalized herb from Macaronesia, Northern Africa, Northeast Tropical Africa, East Tropical Africa, West-Central Tropical Africa, West Tropical Africa, South Tropical Africa, Southern Africa, Western Indian Ocean, Arabian Peninsula, Western Asia, Caucasus, Siberia, Middle Asia, Russian Far East , Indian Subcontinent, Northern Europe, Middle Europe, Southwestern Europe, Southeastern Europe, Eastern Europe occurring in Deccan Thorn Scrub Forests, South Deccan Plateau Dry Deciduous Forests (Maharashtra, Madhya Pradesh, Karnataka, Chhattisgarh), used for food, traditional medicine",
+    "expected_species": "Sonchus asper (L.) Hill",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 117
+  },
+  {
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "query": "Indian plant locally known as Chintha chettu (tel), a casual alien tree found in Kerala, Maharashtra, Madhya Pradesh, Gujarat",
+    "expected_species": "Tamarindus indica L.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 120
+  },
+  {
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Casual alien tree from Macaronesia, Northeast Tropical Africa, East Tropical Africa, West-Central Tropical Africa, West Tropical Africa, South Tropical Africa, Western Indian Ocean, Arabian Peninsula occurring in Malabar Coast Moist Forests, Deccan Thorn Scrub Forests (Kerala, Maharashtra, Madhya Pradesh, Gujarat), used for food, food additives, traditional medicine, shade",
+    "expected_species": "Tamarindus indica L.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 121
+  },
+  {
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "query": "Indian plant locally known as Sugandha vastuka (hin), a invasive herb found in Madhya Pradesh, West Bengal, Jammu and Kashmir, Uttaranchal",
+    "expected_species": "Dysphania ambrosioides (L.) Mosyakin & Clemants",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 128
+  },
+  {
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Invasive herb from Northeastern U.S.A., North-Central U.S.A., Southeastern U.S.A., South-Central U.S.A., Southwestern U.S.A., Mexico, Central America, Northern South America, Western South America, Southern South America occurring in Khathiar-Gir Dry Deciduous Forests, Northwestern Thorn Scrub Forests (Madhya Pradesh, West Bengal, Jammu and Kashmir, Uttaranchal), used for food additives, spices / herbs, essential oil, dye",
+    "expected_species": "Dysphania ambrosioides (L.) Mosyakin & Clemants",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 129
+  },
+  {
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "query": "Indian plant locally known as jav, a casual alien graminoid found in Madhya Pradesh, West Bengal, Tamil Nadu, Assam",
+    "expected_species": "Hordeum vulgare L.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 130
+  },
+  {
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Casual alien graminoid from Northern Africa, Western Asia, Caucasus, Middle Asia, China, Eastern Asia, Indian Subcontinent, Southeastern Europe occurring in South Western Ghats Montane Rain Forests, Eastern Highlands Moist Deciduous Forests (Madhya Pradesh, West Bengal, Tamil Nadu, Assam), used for food, fodder, dye, vertebrate poison",
+    "expected_species": "Hordeum vulgare L.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 131
+  },
+  {
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "query": "Indian plant locally known as Chamure Jhaar, a naturalized herb found in West Bengal, Tamil Nadu, Uttar Pradesh, Jammu and Kashmir",
+    "expected_species": "Capsella bursa-pastoris (L.) Medik.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 132
+  },
+  {
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Naturalized herb from Macaronesia, Northern Africa, Arabian Peninsula, Western Asia, Caucasus, Middle Asia, Indian Subcontinent, Northern Europe, Middle Europe, Southwestern Europe, Southeastern Europe, Eastern Europe occurring in South Western Ghats Montane Rain Forests, Northwestern Thorn Scrub Forests (West Bengal, Tamil Nadu, Uttar Pradesh, Jammu and Kashmir), used for vertebrate poison, traditional medicine",
+    "expected_species": "Capsella bursa-pastoris (L.) Medik.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 133
+  },
+  {
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "query": "Indian plant locally known as Bhek Paadee, a native herb found in Maharashtra, Gujarat, Uttar Pradesh, Jammu and Kashmir",
+    "expected_species": "Verbena officinalis L.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 138
+  },
+  {
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Native herb from Macaronesia, Northern Africa, Northeast Tropical Africa, East Tropical Africa, West-Central Tropical Africa, South Tropical Africa, Southern Africa, Arabian Peninsula, Western Asia, Caucasus, Middle Asia, China, Eastern Asia, Indian Subcontinent, Indo-China, Malesia, Australia, Northern Europe, Middle Europe, Southwestern Europe, Southeastern Europe, Eastern Europe, Northeastern U.S.A., North-Central U.S.A., Northwestern U.S.A., Southeastern U.S.A., South-Central U.S.A., Southwestern U.S.A., Mexico, Caribbean occurring in Deccan Thorn Scrub Forests, Central Deccan Plateau Dry Deciduous Forests (Maharashtra, Gujarat, Uttar Pradesh, Jammu and Kashmir), used for traditional medicine",
+    "expected_species": "Verbena officinalis L.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 139
+  },
+  {
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "query": "Indian plant locally known as Turakavepa (tel), a native shrub or tree found in Kerala, Maharashtra, Madhya Pradesh, Gujarat",
+    "expected_species": "Melia azedarach L.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 140
+  },
+  {
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Native shrub or tree from China, Indian Subcontinent, Indo-China, Malesia, Papuasia, Australia occurring in Malabar Coast Moist Forests, Deccan Thorn Scrub Forests (Kerala, Maharashtra, Madhya Pradesh, Gujarat), used for spices / herbs, fodder, honey, timber",
+    "expected_species": "Melia azedarach L.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 141
+  },
+  {
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "query": "Indian plant locally known as Nettipottuchedi (mal), a invasive herb found in Tamil Nadu",
+    "expected_species": "Calceolaria mexicana Benth.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 142
+  },
+  {
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Invasive herb from Mexico, Central America, Northern South America, Western South America occurring in South Western Ghats Montane Rain Forests (Tamil Nadu), used for ornamental use",
+    "expected_species": "Calceolaria mexicana Benth.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 143
+  },
+  {
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "query": "Indian plant locally known as Kumudini (hin), a native herb found in Kerala, Maharashtra, West Bengal, Karnataka",
+    "expected_species": "Nymphoides indica (L.) Kuntze",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 144
+  },
+  {
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Native herb from Northeast Tropical Africa, East Tropical Africa, West Tropical Africa, South Tropical Africa, Southern Africa, Western Indian Ocean, China, Eastern Asia, Indian Subcontinent, Indo-China, Malesia, Australia, Mexico, Central America, Caribbean, Northern South America, Western South America, Brazil, Southern South America occurring in Malabar Coast Moist Forests, South Western Ghats Montane Rain Forests (Kerala, Maharashtra, West Bengal, Karnataka), used for ornamental use",
+    "expected_species": "Nymphoides indica (L.) Kuntze",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 145
+  },
+  {
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "query": "Indian plant locally known as Paachi teega (tel), a native herb or vine found in Kerala, Maharashtra, Madhya Pradesh, Karnataka",
+    "expected_species": "Cassytha filiformis L.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 150
+  },
+  {
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Native herb or vine from Northeast Tropical Africa, East Tropical Africa, West-Central Tropical Africa, West Tropical Africa, South Tropical Africa, Western Indian Ocean, China, Eastern Asia, Indian Subcontinent, Indo-China, Malesia, Australia, Southeastern U.S.A., Mexico, Caribbean, Central America, Northern South America, Brazil occurring in Malabar Coast Moist Forests, Northern Dry Deciduous Forests (Kerala, Maharashtra, Madhya Pradesh, Karnataka), used for dye",
+    "expected_species": "Cassytha filiformis L.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 151
+  },
+  {
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "query": "Indian plant locally known as Tripatra (hin), a native herb found in Uttar Pradesh, Jammu and Kashmir, Uttaranchal, Himachal Pradesh",
+    "expected_species": "Trifolium pratense L.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 154
+  },
+  {
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Native herb from Northern Africa, Western Asia, Caucasus, Siberia, Middle Asia, Indian Subcontinent, Northern Europe, Middle Europe, Southwestern Europe, Southeastern Europe, Eastern Europe occurring in Northwestern Thorn Scrub Forests, Upper Gangetic Plains Moist Deciduous Forests (Uttar Pradesh, Jammu and Kashmir, Uttaranchal, Himachal Pradesh), used for forage, fodder, vertebrate poison, traditional medicine",
+    "expected_species": "Trifolium pratense L.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 155
+  },
+  {
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "query": "Indian plant locally known as Ram tulsi, a native herb found in Kerala, Madhya Pradesh, Gujarat, Tamil Nadu",
+    "expected_species": "Ocimum gratissimum L.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 156
+  },
+  {
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Native herb from Northeast Tropical Africa, East Tropical Africa, West-Central Tropical Africa, West Tropical Africa, South Tropical Africa, Southern Africa, Western Indian Ocean, Arabian Peninsula, Indian Subcontinent, Indo-China, Malesia occurring in South Western Ghats Moist Deciduous Forests, South Western Ghats Montane Rain Forests (Kerala, Madhya Pradesh, Gujarat, Tamil Nadu), used for food, spices / herbs, essential oil, social use",
+    "expected_species": "Ocimum gratissimum L.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 157
+  },
+  {
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "query": "Indian plant locally known as Junglisaru (hin), a invasive tree found in Maharashtra, Gujarat, West Bengal, Tamil Nadu",
+    "expected_species": "Casuarina equisetifolia L.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 158
+  },
+  {
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Invasive tree from Indo-China, Malesia, Australia, Northwestern Pacific, South-Central Pacific, Southwestern Pacific occurring in Malabar Coast Moist Forests, South Deccan Plateau Dry Deciduous Forests (Maharashtra, Gujarat, West Bengal, Tamil Nadu), used for timber, dye, fibre, carved material",
+    "expected_species": "Casuarina equisetifolia L.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 159
+  },
+  {
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "query": "Indian plant locally known as sol ghas, a invasive herb or shrub found in Maharashtra, Tamil Nadu, Karnataka, Telangana",
+    "expected_species": "Aeschynomene americana L.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 162
+  },
+  {
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Invasive herb or shrub from Southeastern U.S.A., Mexico, Caribbean, Central America, Northern South America, Brazil, Western South America, Southern South America occurring in Malabar Coast Moist Forests, Deccan Thorn Scrub Forests (Maharashtra, Tamil Nadu, Karnataka, Telangana), used for forage, fodder, agroforestry, green manure",
+    "expected_species": "Aeschynomene americana L.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 163
+  },
+  {
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "query": "Indian plant locally known as Lata mouri (ben), a native herb found in Maharashtra, Gujarat, Tamil Nadu",
+    "expected_species": "Digera muricata (L.) Mart.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 164
+  },
+  {
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Native herb from Northeast Tropical Africa, East Tropical Africa, Western Indian Ocean, Arabian Peninsula, Western Asia, Indian Subcontinent, Malesia occurring in South Western Ghats Moist Deciduous Forests, East Deccan Dry-Evergreen Forests (Maharashtra, Gujarat, Tamil Nadu), used for food, traditional medicine",
+    "expected_species": "Digera muricata (L.) Mart.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 165
+  },
+  {
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "query": "Indian plant locally known as Posto (ben), a naturalized herb found in Madhya Pradesh, Rajasthan, West Bengal, Tamil Nadu",
+    "expected_species": "Papaver somniferum L.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 168
+  },
+  {
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Naturalized herb from Macaronesia, Northern Africa, Western Asia, Southwestern Europe, Southeastern Europe occurring in South Western Ghats Moist Deciduous Forests, South Deccan Plateau Dry Deciduous Forests (Madhya Pradesh, Rajasthan, West Bengal, Tamil Nadu), used for traditional medicine, ornamental use",
+    "expected_species": "Papaver somniferum L.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 169
+  },
+  {
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "query": "Indian plant locally known as Atikamamidi (tel), a native herb found in Kerala, Maharashtra, Madhya Pradesh, Gujarat",
+    "expected_species": "Boerhavia diffusa L.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 182
+  },
+  {
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Native herb from Northern Africa, Northeast Tropical Africa, East Tropical Africa, West-Central Tropical Africa, West Tropical Africa, South Tropical Africa, Southern Africa, Arabian Peninsula, China, Eastern Asia, Indian Subcontinent, Indo-China, Malesia, Southeastern U.S.A., Southwestern Pacific, Caribbean, Central America, Northern South America, Western South America, Southern South America, Mexico occurring in Malabar Coast Moist Forests, Deccan Thorn Scrub Forests (Kerala, Maharashtra, Madhya Pradesh, Gujarat), used for forage, fodder, traditional medicine",
+    "expected_species": "Boerhavia diffusa L.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 183
+  },
+  {
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "query": "Indian plant locally known as Pichawag (Lahaul), a native herb found in Madhya Pradesh, Jammu and Kashmir, Himachal Pradesh",
+    "expected_species": "Arctium lappa L.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 188
+  },
+  {
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Native herb from Western Asia, Caucasus, China, Indian Subcontinent, Northern Europe, Middle Europe, Southwestern Europe, Southeastern Europe, Eastern Europe occurring in Eastern Highlands Moist Deciduous Forests, Western Himalayan Broadleaf Forests (Madhya Pradesh, Jammu and Kashmir, Himachal Pradesh), used for food, vertebrate poison, traditional medicine",
+    "expected_species": "Arctium lappa L.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 189
+  },
+  {
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "query": "Indian plant locally known as Ban tamaku, a invasive herb found in Madhya Pradesh, West Bengal, Uttaranchal, Sikkim",
+    "expected_species": "Nicotiana plumbaginifolia Viv.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 190
+  },
+  {
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Invasive herb from Mexico, Caribbean, Central America, Western South America, Southern South America occurring in Khathiar-Gir Dry Deciduous Forests, Lower Gangetic Plains Moist Deciduous Forests (Madhya Pradesh, West Bengal, Uttaranchal, Sikkim), used for medicine, traditional medicine, soil improver",
+    "expected_species": "Nicotiana plumbaginifolia Viv.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 191
+  },
+  {
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "query": "Indian plant locally known as Kasaunda, a casual alien shrub found in Madhya Pradesh, Gujarat, West Bengal, Tamil Nadu",
+    "expected_species": "Senna sophera (L.) Roxb.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 192
+  },
+  {
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Casual alien shrub from Indian Subcontinent, Mexico, Caribbean, Central America, Northern South America, Brazil, Western South America occurring in South Deccan Plateau Dry Deciduous Forests, Eastern Highlands Moist Deciduous Forests (Madhya Pradesh, Gujarat, West Bengal, Tamil Nadu), used for traditional medicine, ornamental use",
+    "expected_species": "Senna sophera (L.) Roxb.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 193
+  },
+  {
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "query": "Indian plant locally known as Anikale jhar (npi), a invasive herb found in Kerala, Maharashtra, Tamil Nadu, Karnataka",
+    "expected_species": "Crassocephalum crepidioides (Benth.) S.Moore",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 194
+  },
+  {
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Invasive herb from Northeast Tropical Africa, East Tropical Africa, West-Central Tropical Africa, West Tropical Africa, South Tropical Africa, Southern Africa, Western Indian Ocean, Arabian Peninsula occurring in Nicobar Islands Rain Forests, Malabar Coast Moist Forests (Kerala, Maharashtra, Tamil Nadu, Karnataka), used for food, fodder, traditional medicine",
+    "expected_species": "Crassocephalum crepidioides (Benth.) S.Moore",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 195
+  },
+  {
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "query": "Indian plant locally known as Cheel (hin), a casual alien shrub or tree found in Kerala, Gujarat, Tamil Nadu, Karnataka",
+    "expected_species": "Callistemon viminalis (Sol. ex Gaertn.) G.Don",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 196
+  },
+  {
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Casual alien shrub or tree from Australia occurring in Malabar Coast Moist Forests, Deccan Thorn Scrub Forests (Kerala, Gujarat, Tamil Nadu, Karnataka), used for ornamental use",
+    "expected_species": "Callistemon viminalis (Sol. ex Gaertn.) G.Don",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 197
+  },
+  {
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "query": "Indian plant locally known as Nelarudrakshihu (kan), a invasive herb found in Maharashtra, Gujarat, Rajasthan, West Bengal",
+    "expected_species": "Gomphrena celosioides Mart.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 202
+  },
+  {
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Invasive herb from Brazil, Western South America, Southern South America occurring in Malabar Coast Moist Forests, Deccan Thorn Scrub Forests (Maharashtra, Gujarat, Rajasthan, West Bengal), used for vertebrate poison",
+    "expected_species": "Gomphrena celosioides Mart.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 203
+  },
+  {
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "query": "Indian plant locally known as Rip (mar), a invasive herb found in Kerala, Maharashtra, Madhya Pradesh, Gujarat",
+    "expected_species": "Pilea microphylla (L.) Liebm.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 208
+  },
+  {
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Invasive herb from Southeastern U.S.A., Caribbean, Central America, Northern South America, Brazil, Western South America, Southern South America, Mexico occurring in Malabar Coast Moist Forests, Deccan Thorn Scrub Forests (Kerala, Maharashtra, Madhya Pradesh, Gujarat), used for ornamental use",
+    "expected_species": "Pilea microphylla (L.) Liebm.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 209
+  },
+  {
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "query": "Indian plant locally known as Jangal Jalebi (hin), a invasive shrub or tree found in Kerala, Maharashtra, Madhya Pradesh, Gujarat",
+    "expected_species": "Pithecellobium dulce (Roxb.) Benth.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 210
+  },
+  {
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Invasive shrub or tree from Mexico, Central America, Northern South America, Western South America occurring in Malabar Coast Moist Forests, Deccan Thorn Scrub Forests (Kerala, Maharashtra, Madhya Pradesh, Gujarat), used for timber, traditional medicine, agroforestry, shade",
+    "expected_species": "Pithecellobium dulce (Roxb.) Benth.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 211
+  },
+  {
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "query": "Indian plant locally known as Munglakarra (tel), a native graminoid found in Maharashtra, Madhya Pradesh, Gujarat, West Bengal",
+    "expected_species": "Dendrocalamus strictus (Roxb.) Nees",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 216
+  },
+  {
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Native graminoid from Indian Subcontinent, Indo-China occurring in Deccan Thorn Scrub Forests, South Western Ghats Moist Deciduous Forests (Maharashtra, Madhya Pradesh, Gujarat, West Bengal), used for food, fibre, traditional medicine, revegetator",
+    "expected_species": "Dendrocalamus strictus (Roxb.) Nees",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 217
+  },
+  {
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "query": "Indian plant locally known as Sankula (hin), a casual alien herb or vine found in Madhya Pradesh, West Bengal",
+    "expected_species": "Pachyrhizus erosus (L.) Urb.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 218
+  },
+  {
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Casual alien herb or vine from Mexico, Caribbean, Central America occurring in Lower Gangetic Plains Moist Deciduous Forests, Upper Gangetic Plains Moist Deciduous Forests (Madhya Pradesh, West Bengal), used for forage, vertebrate poison",
+    "expected_species": "Pachyrhizus erosus (L.) Urb.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 219
+  },
+  {
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "query": "Indian plant locally known as akurkurra, a casual alien herb found in Kerala, Maharashtra, Madhya Pradesh, Rajasthan",
+    "expected_species": "Glebionis coronaria (L.) Cass. ex Spach",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 220
+  },
+  {
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Casual alien herb from Northern Africa, Western Asia, Indian Subcontinent, Southwestern Europe, Southeastern Europe occurring in South Western Ghats Montane Rain Forests, South Deccan Plateau Dry Deciduous Forests (Kerala, Maharashtra, Madhya Pradesh, Rajasthan), used for ornamental use",
+    "expected_species": "Glebionis coronaria (L.) Cass. ex Spach",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 221
+  },
+  {
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "query": "Indian plant locally known as Leipungkhangga (mni), a native herb found in Kerala, Maharashtra, Madhya Pradesh, Gujarat",
+    "expected_species": "Solanum nigrum L.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 224
+  },
+  {
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Native herb from Northern Africa, Western Asia, Caucasus, Siberia, Middle Asia, China, Indian Subcontinent, Northern Europe, Middle Europe, Eastern Europe, Southeastern Europe, Southwestern Europe occurring in Malabar Coast Moist Forests, Deccan Thorn Scrub Forests (Kerala, Maharashtra, Madhya Pradesh, Gujarat), used for food, vertebrate poison, medicine",
+    "expected_species": "Solanum nigrum L.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 225
+  },
+  {
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "query": "Indian plant locally known as Chichoda, a native graminoid found in Kerala, Maharashtra, Madhya Pradesh, Gujarat",
+    "expected_species": "Cyperus esculentus L.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 228
+  },
+  {
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Native graminoid from Macaronesia, Northern Africa, Northeast Tropical Africa, East Tropical Africa, West-Central Tropical Africa, West Tropical Africa, South Tropical Africa, Southern Africa, Western Indian Ocean, Arabian Peninsula, Western Asia, Caucasus, Indian Subcontinent, Indo-China, Malesia, Southwestern Europe, Southeastern Europe, Eastern Canada, Western Canada, Northeastern U.S.A., North-Central U.S.A., Northwestern U.S.A., Southeastern U.S.A., South-Central U.S.A., Southwestern U.S.A., Mexico, Central America, Caribbean, Northern South America, Western South America, Brazil, Southern South America occurring in Malabar Coast Moist Forests, East Deccan Dry-Evergreen Forests (Kerala, Maharashtra, Madhya Pradesh, Gujarat), used for food, forage, traditional medicine, ornamental use",
+    "expected_species": "Cyperus esculentus L.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 229
+  },
+  {
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "query": "Indian plant locally known as Munaga chettu (tel), a native shrub or tree found in Kerala, Maharashtra, Madhya Pradesh, Gujarat",
+    "expected_species": "Moringa oleifera Lam.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 230
+  },
+  {
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Native shrub or tree from Indian Subcontinent occurring in Malabar Coast Moist Forests, Deccan Thorn Scrub Forests (Kerala, Maharashtra, Madhya Pradesh, Gujarat), used for food, food additives, honey, invertebrate food",
+    "expected_species": "Moringa oleifera Lam.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 231
+  },
+  {
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "query": "Indian plant locally known as Badbadi (ori), a native herb found in Maharashtra, Jammu and Kashmir",
+    "expected_species": "Rotala indica (Willd.) Koehne",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 232
+  },
+  {
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Native herb from Middle Asia, China, Eastern Asia, Indian Subcontinent, Indo-China, Malesia occurring in Central Deccan Plateau Dry Deciduous Forests, Northwestern Thorn Scrub Forests (Maharashtra, Jammu and Kashmir), used for ornamental use",
+    "expected_species": "Rotala indica (Willd.) Koehne",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 233
+  },
+  {
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "query": "Indian plant locally known as Moosha parna, a native herb or vine found in Maharashtra, Madhya Pradesh, Gujarat, West Bengal",
+    "expected_species": "Teramnus labialis (L.f.) Spreng.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 234
+  },
+  {
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Native herb or vine from Northeast Tropical Africa, East Tropical Africa, West-Central Tropical Africa, West Tropical Africa, South Tropical Africa, Southern Africa, Western Indian Ocean, Arabian Peninsula, Eastern Asia, Indian Subcontinent, Indo-China, Malesia, Papuasia, Northwestern Pacific, Caribbean, Central America occurring in Malabar Coast Moist Forests, Deccan Thorn Scrub Forests (Maharashtra, Madhya Pradesh, Gujarat, West Bengal), used for traditional medicine",
+    "expected_species": "Teramnus labialis (L.f.) Spreng.",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 235
+  },
+  {
+    "lang": "en",
+    "query_type": "colloquial_name",
+    "query": "Indian plant locally known as Bhonyagali, a native herb or shrub found in Maharashtra, Madhya Pradesh, Gujarat, Rajasthan",
+    "expected_species": "Indigofera linnaei Ali",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 236
+  },
+  {
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Native herb or shrub from China, Indian Subcontinent, Indo-China, Malesia, Papuasia, Australia occurring in Malabar Coast Moist Forests, Deccan Thorn Scrub Forests (Maharashtra, Madhya Pradesh, Gujarat, Rajasthan), used for vertebrate poison",
+    "expected_species": "Indigofera linnaei Ali",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 237
+  },
+  {
+    "lang": "mr",
+    "query_type": "control_howto",
+    "query": "घाणेरी तण कसे नष्ट करावे याचे उपाय सांगा",
+    "expected_species": "OUT_OF_SCOPE",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 241
+  },
+  {
+    "lang": "en",
+    "query_type": "adversarial_punctuation",
+    "query": "!!! ??? --- ...",
+    "expected_species": "OUT_OF_SCOPE",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 243
+  },
+  {
+    "lang": "pa",
+    "query_type": "off_topic",
+    "query": "ਅੰਮ੍ਰਿਤਸਰ ਤੋਂ ਦਿੱਲੀ ਲਈ ਰੇਲ ਗੱਡੀ ਦਾ ਸਮਾਂ",
+    "expected_species": "OUT_OF_SCOPE",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 245
+  },
+  {
+    "lang": "ml",
+    "query_type": "off_topic",
+    "query": "കേരളത്തിലെ സ്വർണ്ണവില ഇന്ന് എത്രയാണ്",
+    "expected_species": "OUT_OF_SCOPE",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 247
+  },
+  {
+    "lang": "en",
+    "query_type": "wildlife",
+    "query": "Snow leopard conservation status in Ladakh",
+    "expected_species": "OUT_OF_SCOPE",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 249
+  },
+  {
+    "lang": "en",
+    "query_type": "adversarial_gibberish",
+    "query": "asdfghjkl qwerty zxcvbnm 1234567890",
+    "expected_species": "OUT_OF_SCOPE",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 251
+  },
+  {
+    "lang": "en",
+    "query_type": "off_topic",
+    "query": "Best laptop under 50000 rupees for engineering students",
+    "expected_species": "OUT_OF_SCOPE",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 253
+  },
+  {
+    "lang": "mr",
+    "query_type": "off_topic",
+    "query": "सोन्याचा आजचा भाव मुंबई बाजारपेठेत किती आहे",
+    "expected_species": "OUT_OF_SCOPE",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 255
+  },
+  {
+    "lang": "mr",
+    "query_type": "off_topic",
+    "query": "पुणे आणि मुंबई दरम्यान पावसाचा अंदाज काय आहे",
+    "expected_species": "OUT_OF_SCOPE",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 257
+  },
+  {
+    "lang": "en",
+    "query_type": "agronomy",
+    "query": "Tea estate shade tree pruning schedule in Darjeeling",
+    "expected_species": "OUT_OF_SCOPE",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 259
+  },
+  {
+    "lang": "te",
+    "query_type": "off_topic",
+    "query": "హైదరాబాద్ నుండి విజయవాడకు బస్సు టికెట్ ధర ఎంత",
+    "expected_species": "OUT_OF_SCOPE",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 261
+  },
+  {
+    "lang": "hi",
+    "query_type": "off_topic",
+    "query": "किसान सम्मान निधि योजना का पैसा कैसे चेक करें",
+    "expected_species": "OUT_OF_SCOPE",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 263
+  },
+  {
+    "lang": "en",
+    "query_type": "agronomy",
+    "query": "Cardamom mosaic virus transmission in Idukki",
+    "expected_species": "OUT_OF_SCOPE",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 265
+  },
+  {
+    "lang": "en",
+    "query_type": "agronomy",
+    "query": "Saffron cultivation soil requirements in Pampore Kashmir",
+    "expected_species": "OUT_OF_SCOPE",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 267
+  },
+  {
+    "lang": "en",
+    "query_type": "wildlife",
+    "query": "Indian elephant migration corridors in Nilgiris",
+    "expected_species": "OUT_OF_SCOPE",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 269
+  },
+  {
+    "lang": "en",
+    "query_type": "near_domain_plant",
+    "query": "Rose pruning and grafting tips for home gardens",
+    "expected_species": "OUT_OF_SCOPE",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 271
+  },
+  {
+    "lang": "hi",
+    "query_type": "control_howto",
+    "query": "गाजर घास को नष्ट करने के लिए कौन सा खरपतवारनाशी छिड़कें",
+    "expected_species": "OUT_OF_SCOPE",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 273
+  },
+  {
+    "lang": "en",
+    "query_type": "agronomy",
+    "query": "Wheat rust fungal disease symptoms in Haryana",
+    "expected_species": "OUT_OF_SCOPE",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 275
+  },
+  {
+    "lang": "ta",
+    "query_type": "off_topic",
+    "query": "தமிழ்நாடு மின்சார வாரியம் ஆன்லைன் கட்டணம் செலுத்துவது எப்படி",
+    "expected_species": "OUT_OF_SCOPE",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 277
+  },
+  {
+    "lang": "en",
+    "query_type": "foreign_flora",
+    "query": "Kudzu vine invasion across southeastern United States",
+    "expected_species": "OUT_OF_SCOPE",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 279
+  },
+  {
+    "lang": "en",
+    "query_type": "off_topic",
+    "query": "What is the current share price of Reliance Industries",
+    "expected_species": "OUT_OF_SCOPE",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 281
+  },
+  {
+    "lang": "en",
+    "query_type": "wildlife",
+    "query": "Olive ridley sea turtle nesting beaches in Odisha",
+    "expected_species": "OUT_OF_SCOPE",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 283
+  },
+  {
+    "lang": "en",
+    "query_type": "control_howto",
+    "query": "How can I remove Water Hyacinth mechanically from a pond",
+    "expected_species": "OUT_OF_SCOPE",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 285
+  },
+  {
+    "lang": "en",
+    "query_type": "wildlife",
+    "query": "Great Indian bustard habitat in Thar desert",
+    "expected_species": "OUT_OF_SCOPE",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 287
+  },
+  {
+    "lang": "en",
+    "query_type": "control_howto",
+    "query": "How to control Parthenium using glyphosate herbicide",
+    "expected_species": "OUT_OF_SCOPE",
+    "state_filter": "All India",
+    "split": "test",
+    "id": 289
+  }
+]

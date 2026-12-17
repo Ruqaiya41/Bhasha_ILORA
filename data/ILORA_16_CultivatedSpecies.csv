@@ -1,0 +1,757 @@
+acc_species_id,Acc_Species_Name,Family,Genus,Species,Authority
+1,Abelmoschus esculentus (L.) Moench,Malvaceae,Abelmoschus,esculentus,(L.) Moench
+4,Abutilon megapotamicum (A.Spreng.) A.St.-Hil. & Naudin,Malvaceae,Abutilon,megapotamicum,(A.Spreng.) A.St.-Hil. & Naudin
+42,Acacia willdenowiana Wendl.,Fabaceae,Acacia,willdenowiana,Wendl.
+6,Acacia baileyana F.Muell.,Fabaceae,Acacia,baileyana,F.Muell.
+9,Acacia confusa Merr.,Fabaceae,Acacia,confusa,Merr.
+14,Acacia decurrens Willd.,Fabaceae,Acacia,decurrens,Willd.
+15,Acacia elata Benth.,Fabaceae,Acacia,elata,Benth.
+18,Acacia karroo Hayne,Fabaceae,Acacia,karroo,Hayne
+21,Acacia maidenii F.Muell.,Fabaceae,Acacia,maidenii,F.Muell.
+22,Acacia mangium Willd.,Fabaceae,Acacia,mangium,Willd.
+30,Acacia podalyriifolia G.Don,Fabaceae,Acacia,podalyriifolia,G.Don
+35,Acacia robusta Burch.,Fabaceae,Acacia,robusta,Burch.
+39,Acacia tortilis (Forssk.) Hayne,Fabaceae,Acacia,tortilis,(Forssk.) Hayne
+43,Acalypha amentacea Roxb.,Euphorbiaceae,Acalypha,amentacea,Roxb.
+44,Acalypha australis L.,Euphorbiaceae,Acalypha,australis,L.
+45,Acalypha chamaedrifolia (Lam.) Müll.Arg.,Euphorbiaceae,Acalypha,chamaedrifolia,(Lam.) Müll.Arg.
+47,Acalypha hispida Burm.f.,Euphorbiaceae,Acalypha,hispida,Burm.f.
+48,Acalypha wilkesiana Müll.Arg.,Euphorbiaceae,Acalypha,wilkesiana,Müll.Arg.
+52,Acca sellowiana (O.Berg) Burret,Myrtaceae,Acca,sellowiana,(O.Berg) Burret
+56,Achimenes grandiflora (Schiede) DC.,Gesneriaceae,Achimenes,grandiflora,(Schiede) DC.
+62,Acokanthera oblongifolia (Hochst.) Benth. & Hook.f. ex B.D.Jacks.,Apocynaceae,Acokanthera,oblongifolia,(Hochst.) Benth. & Hook.f. ex B.D.Jacks.
+63,Adansonia digitata L.,Malvaceae,Adansonia,digitata,L.
+64,Adenanthera microsperma Teijsm. & Binn.,Fabaceae,Adenanthera,microsperma,Teijsm. & Binn.
+65,Adenium obesum (Forssk.) Roem. & Schult.,Apocynaceae,Adenium,obesum,(Forssk.) Roem. & Schult.
+77,Afzelia martabanica (Prain) J.Leonard,Fabaceae,Afzelia,martabanica,(Prain) J.Leonard
+80,Agathis macrophylla (Lindl.) Mast.,Araucariaceae,Agathis,macrophylla,(Lindl.) Mast.
+81,Agathis robusta (C.Moore ex F.Muell.) F.M.Bailey,Araucariaceae,Agathis,robusta,(C.Moore ex F.Muell.) F.M.Bailey
+84,Agave decipiens Baker,Asparagaceae,Agave,decipiens,Baker
+86,Agave sisalana Perrine,Asparagaceae,Agave,sisalana,Perrine
+88,Agave victoriae-reginae T.Moore,Asparagaceae,Agave,victoriae-reginae,T.Moore
+95,Aglaia odorata Lour.,Meliaceae,Aglaia,odorata,Lour.
+104,Albizia saman (Jacq.) Merr.,Fabaceae,Albizia,saman,(Jacq.) Merr.
+2442,Vernicia fordii (Hemsl.) Airy Shaw,Euphorbiaceae,Vernicia,fordii,(Hemsl.) Airy Shaw
+106,Aleurites moluccanus (L.) Willd.,Euphorbiaceae,Aleurites,moluccanus,(L.) Willd.
+110,Allamanda blanchetii A.DC.,Apocynaceae,Allamanda,blanchetii,A.DC.
+112,Allamanda schottii Pohl,Apocynaceae,Allamanda,schottii,Pohl
+115,Allium cepa L.,Amaryllidaceae,Allium,cepa,L.
+116,Allium sativum L.,Amaryllidaceae,Allium,sativum,L.
+122,Alocasia macrorrhizos (L.) G.Don,Araceae,Alocasia,macrorrhizos,(L.) G.Don
+123,Alocasia sanderiana W.Bull,Araceae,Alocasia,sanderiana,W.Bull
+124,Aloe variegata L.,Asphodelaceae,Aloe,variegata,L.
+130,Alpinia nutans (L.) Roscoe,Zingiberaceae,Alpinia,nutans,(L.) Roscoe
+134,Alstonia macrophylla Wall. ex G.Don,Apocynaceae,Alstonia,macrophylla,Wall. ex G.Don
+164,Amherstia nobilis Wall.,Fabaceae,Amherstia,nobilis,Wall.
+165,Ammi majus L.,Apiaceae,Ammi,majus,L.
+170,Ananas comosus (L.) Merr.,Bromeliaceae,Ananas,comosus,(L.) Merr.
+171,Anchusa capensis Thunb.,Boraginaceae,Anchusa,capensis,Thunb.
+172,Andira inermis (Wright) DC.,Fabaceae,Andira,inermis,(Wright) DC.
+178,Angelonia salicariifolia Bonpl.,Plantaginaceae,Angelonia,salicariifolia,Bonpl.
+182,Annona cherimola Mill.,Annonaceae,Annona,cherimola,Mill.
+184,Annona muricata L.,Annonaceae,Annona,muricata,L.
+185,Annona purpurea Moc. & Sessé ex Dunal,Annonaceae,Annona,purpurea,Moc. & Sessé ex Dunal
+186,Annona reticulata L.,Annonaceae,Annona,reticulata,L.
+187,Annona squamosa L.,Annonaceae,Annona,squamosa,L.
+200,Aphelandra pulcherrima (Jacq.) Kunth,Acanthaceae,Aphelandra,pulcherrima,(Jacq.) Kunth
+208,Arachis hypogaea L.,Fabaceae,Arachis,hypogaea,L.
+210,Araucaria angustifolia (Bertol.) Kuntze,Araucariaceae,Araucaria,angustifolia,(Bertol.) Kuntze
+211,Araucaria bidwillii Hook.,Araucariaceae,Araucaria,bidwillii,Hook.
+212,Araucaria columnaris (G.Forst.) Hook.,Araucariaceae,Araucaria,columnaris,(G.Forst.) Hook.
+213,Araucaria cunninghamii Mudie,Araucariaceae,Araucaria,cunninghamii,Mudie
+220,Arctotis stoechadifolia P.J.Bergius,Asteraceae,Arctotis,stoechadifolia,P.J.Bergius
+225,Arenga pinnata (Wurmb) Merr.,Arecaceae,Arenga,pinnata,(Wurmb) Merr.
+226,Arfeuillea arborescens Pierre ex Radlk.,Sapindaceae,Arfeuillea,arborescens,Pierre ex Radlk.
+230,Argyranthemum frutescens (L.) Sch.Bip.,Asteraceae,Argyranthemum,frutescens,(L.) Sch.Bip.
+235,Aristolochia fimbriata Cham.,Aristolochiaceae,Aristolochia,fimbriata,Cham.
+239,Aristolochia littoralis Parodi,Aristolochiaceae,Aristolochia,littoralis,Parodi
+236,Aristolochia grandiflora Sw.,Aristolochiaceae,Aristolochia,grandiflora,Sw.
+238,Aristolochia labiata Willd.,Aristolochiaceae,Aristolochia,labiata,Willd.
+234,Aristolochia cymbifera Mart.,Aristolochiaceae,Aristolochia,cymbifera,Mart.
+240,Aristolochia macroura Ortega,Aristolochiaceae,Aristolochia,macroura,Ortega
+241,Aristolochia ridicula N.E.Br.,Aristolochiaceae,Aristolochia,ridicula,N.E.Br.
+242,Aristolochia ringens Vahl,Aristolochiaceae,Aristolochia,ringens,Vahl
+243,Aristolochia tomentosa Sims,Aristolochiaceae,Aristolochia,tomentosa,Sims
+245,Artabotrys hexapetalus (L.f.) Bhandari,Annonaceae,Artabotrys,hexapetalus,(L.f.) Bhandari
+248,Artocarpus altilis (Parkinson ex F.A.Zorn) Fosberg,Moraceae,Artocarpus,altilis,(Parkinson ex F.A.Zorn) Fosberg
+254,Asparagus setaceus (Kunth) Jessop,Asparagaceae,Asparagus,setaceus,(Kunth) Jessop
+257,Ateleia herbert-smithii Pittier,Fabaceae,Ateleia,herbert-smithii,Pittier
+263,Averrhoa bilimbi L.,Oxalidaceae,Averrhoa,bilimbi,L.
+264,Averrhoa carambola L.,Oxalidaceae,Averrhoa,carambola,L.
+2081,Sannantha virgata (J.R.Forst. & G.Forst.) Peter G.Wilson,Myrtaceae,Sannantha,virgata,(J.R.Forst. & G.Forst.) Peter G.Wilson
+274,Bambusa multiplex (Lour.) Raeusch. ex Schult.,Poaceae,Bambusa,multiplex,(Lour.) Raeusch. ex Schult.
+273,Bambusa longispiculata Gamble,Poaceae,Bambusa,longispiculata,Gamble
+275,Bambusa tuldoides Munro,Poaceae,Bambusa,tuldoides,Munro
+277,Banisteriopsis laevifolia (A.Juss.) B.Gates,Malpighiaceae,Banisteriopsis,laevifolia,(A.Juss.) B.Gates
+279,Baphia massaiensis Taub.,Fabaceae,Baphia,massaiensis,Taub.
+280,Baphia nitida Lodd.,Fabaceae,Baphia,nitida,Lodd.
+284,Barleria lupulina Lindl.,Acanthaceae,Barleria,lupulina,Lindl.
+285,Barringtonia asiatica (L.) Kurz,Lecythidaceae,Barringtonia,asiatica,(L.) Kurz
+287,Bauhinia blakeana Dunn,Fabaceae,Bauhinia,blakeana,Dunn
+288,Bauhinia carronii F.Muell.,Fabaceae,Bauhinia,carronii,F.Muell.
+289,Bauhinia corymbosa Roxb. ex DC.,Fabaceae,Bauhinia,corymbosa,Roxb. ex DC.
+290,Bauhinia galpinii N.E.Br.,Fabaceae,Bauhinia,galpinii,N.E.Br.
+291,Bauhinia hookeri F.Muell.,Fabaceae,Bauhinia,hookeri,F.Muell.
+292,Bauhinia monandra Kurz,Fabaceae,Bauhinia,monandra,Kurz
+293,Bauhinia picta (Kunth) DC.,Fabaceae,Bauhinia,picta,(Kunth) DC.
+296,Bauhinia tomentosa L.,Fabaceae,Bauhinia,tomentosa,L.
+297,Bauhinia variegata L.,Fabaceae,Bauhinia,variegata,L.
+299,Beaucarnea stricta Lem.,Asparagaceae,Beaucarnea,stricta,Lem.
+1355,Justicia brandegeeana Wassh. & L.B.Sm.,Acanthaceae,Justicia,brandegeeana,Wassh. & L.B.Sm.
+305,Benincasa hispida (Thunb.) Cogn.,Cucurbitaceae,Benincasa,hispida,(Thunb.) Cogn.
+306,Berrya javanica (Turcz.) Burret,Malvaceae,Berrya,javanica,(Turcz.) Burret
+307,Beta vulgaris L.,Amaranthaceae,Beta,vulgaris,L.
+315,Bignonia capreolata L.,Bignoniaceae,Bignonia,capreolata,L.
+302,Begonia manicata Brongn.,Begoniaceae,Begonia,manicata,Brongn.
+319,Bixa orellana L.,Bixaceae,Bixa,orellana,L.
+321,Blighia sapida K.D.Koenig,Sapindaceae,Blighia,sapida,K.D.Koenig
+325,Boehmeria nivea (L.) Gaudich.,Urticaceae,Boehmeria,nivea,(L.) Gaudich.
+329,Bolusanthus speciosus (Bolus) Harms,Fabaceae,Bolusanthus,speciosus,(Bolus) Harms
+340,Brachychiton acerifolius (A.Cunn. ex G.Don) F.Muell.,Malvaceae,Brachychiton,acerifolius,(A.Cunn. ex G.Don) F.Muell.
+342,Brachychiton populneus (Schott & Endl.) R.Br.,Malvaceae,Brachychiton,populneus,(Schott & Endl.) R.Br.
+344,Brachyscome iberidifolia Benth.,Asteraceae,Brachyscome,iberidifolia,Benth.
+346,Brassica napus L.,Brassicaceae,Brassica,napus,L.
+347,Brassica nigra (L.) K.Koch,Brassicaceae,Brassica,nigra,(L.) K.Koch
+348,Brassica oleracea L.,Brassicaceae,Brassica,oleracea,L.
+362,Browallia americana L.,Solanaceae,Browallia,americana,L.
+364,Brownea ariza Benth.,Fabaceae,Brownea,ariza,Benth.
+365,Brownea coccinea Jacq.,Fabaceae,Brownea,coccinea,Jacq.
+366,Brownea grandiceps Jacq.,Fabaceae,Brownea,grandiceps,Jacq.
+367,Brugmansia arborea (L.) Sweet,Solanaceae,Brugmansia,arborea,(L.) Sweet
+368,Brugmansia sanguinea (Ruiz & Pav.) D.Don,Solanaceae,Brugmansia,sanguinea,(Ruiz & Pav.) D.Don
+372,Brunfelsia densifolia Krug & Urb.,Solanaceae,Brunfelsia,densifolia,Krug & Urb.
+374,Brunfelsia latifolia (Pohl) Benth.,Solanaceae,Brunfelsia,latifolia,(Pohl) Benth.
+375,Brunfelsia pauciflora (Cham. & Schltdl.) Benth.,Solanaceae,Brunfelsia,pauciflora,(Cham. & Schltdl.) Benth.
+377,Brunfelsia uniflora (Pohl) D.Don,Solanaceae,Brunfelsia,uniflora,(Pohl) D.Don
+382,Buddleja asiatica Lour.,Scrophulariaceae,Buddleja,asiatica,Lour.
+385,Buddleja madagascariensis Lam.,Scrophulariaceae,Buddleja,madagascariensis,Lam.
+386,Bursera penicillata (Sessé & Moc. ex DC.) Engl.,Burseraceae,Bursera,penicillata,(Sessé & Moc. ex DC.) Engl.
+393,Caesalpinia coriaria (Jacq.) Willd.,Fabaceae,Caesalpinia,coriaria,(Jacq.) Willd.
+394,Caesalpinia ferrea Mart.,Fabaceae,Caesalpinia,ferrea,Mart.
+396,Caesalpinia pulcherrima (L.) Sw.,Fabaceae,Caesalpinia,pulcherrima,(L.) Sw.
+397,Caesalpinia punctata Willd.,Fabaceae,Caesalpinia,punctata,Willd.
+398,Caesalpinia sappan L.,Fabaceae,Caesalpinia,sappan,L.
+399,Caesalpinia violacea (Mill.) Standl.,Fabaceae,Caesalpinia,violacea,(Mill.) Standl.
+400,Cajanus cajan (L.) Millsp.,Fabaceae,Cajanus,cajan,(L.) Millsp.
+410,Calliandra brevipes Benth.,Fabaceae,Calliandra,brevipes,Benth.
+411,Calliandra haematocephala Hassk.,Fabaceae,Calliandra,haematocephala,Hassk.
+412,Calliandra houstoniana (Mill.) Standl.,Fabaceae,Calliandra,houstoniana,(Mill.) Standl.
+2500,Zapoteca portoricensis (Jacq.) H.M.Hern.,Fabaceae,Zapoteca,portoricensis,(Jacq.) H.M.Hern.
+416,Calliandra tweedii Benth.,Fabaceae,Calliandra,tweedii,Benth.
+418,Callistemon brachyandrus Lindl.,Myrtaceae,Callistemon,brachyandrus,Lindl.
+420,Callistemon coccineus F.Muell.,Myrtaceae,Callistemon,coccineus,F.Muell.
+421,Callistemon lanceolatus DC.,Myrtaceae,Callistemon,lanceolatus,DC.
+422,Callistemon linearis (Schrad. & J.C.Wendl.) Colv. ex Sweet,Myrtaceae,Callistemon,linearis,(Schrad. & J.C.Wendl.) Colv. ex Sweet
+423,Callistemon polandii F.M.Bailey,Myrtaceae,Callistemon,polandii,F.M.Bailey
+426,Callistephus chinensis (L.) Nees,Asteraceae,Callistephus,chinensis,(L.) Nees
+427,Callitris columellaris F.Muell.,Cupressaceae,Callitris,columellaris,F.Muell.
+430,Calophyllum inophyllum L.,Calophyllaceae,Calophyllum,inophyllum,L.
+434,Calycophyllum spruceanum (Benth.) Hook.f. ex K.Schum.,Rubiaceae,Calycophyllum,spruceanum,(Benth.) Hook.f. ex K.Schum.
+436,Camellia japonica L.,Theaceae,Camellia,japonica,L.
+441,Campsis grandiflora (Thunb.) K.Schum.,Bignoniaceae,Campsis,grandiflora,(Thunb.) K.Schum.
+442,Campsis radicans (L.) Seem.,Bignoniaceae,Campsis,radicans,(L.) Seem.
+443,Cananga odorata (Lam.) Hook.f. & Thomson,Annonaceae,Cananga,odorata,(Lam.) Hook.f. & Thomson
+446,Canavalia ensiformis (L.) DC.,Fabaceae,Canavalia,ensiformis,(L.) DC.
+447,Canavalia gladiata (Jacq.) DC.,Fabaceae,Canavalia,gladiata,(Jacq.) DC.
+449,Canna indica L.,Cannaceae,Canna,indica,L.
+448,Canna flaccida Salisb.,Cannaceae,Canna,flaccida,Salisb.
+453,Capsicum annuum L.,Solanaceae,Capsicum,annuum,L.
+454,Capsicum frutescens L.,Solanaceae,Capsicum,frutescens,L.
+455,Carapichea ipecacuanha (Brot.) L.Andersson,Rubiaceae,Carapichea,ipecacuanha,(Brot.) L.Andersson
+2432,Vasconcellea pubescens A.DC.,Caricaceae,Vasconcellea,pubescens,A.DC.
+465,Carica papaya L.,Caricaceae,Carica,papaya,L.
+466,Carissa bispinosa (L.) Desf. ex Brenan,Apocynaceae,Carissa,bispinosa,(L.) Desf. ex Brenan
+467,Carissa carandas L.,Apocynaceae,Carissa,carandas,L.
+468,Carissa macrocarpa (Eckl.) A.DC.,Apocynaceae,Carissa,macrocarpa,(Eckl.) A.DC.
+469,Carpentaria acuminata (H.Wendl. & Drude) Becc.,Arecaceae,Carpentaria,acuminata,(H.Wendl. & Drude) Becc.
+474,Carthamus tinctorius L.,Asteraceae,Carthamus,tinctorius,L.
+475,Caryota urens L.,Arecaceae,Caryota,urens,L.
+477,Casimiroa edulis La Llave,Rutaceae,Casimiroa,edulis,La Llave
+479,Cassia grandis L.f.,Fabaceae,Cassia,grandis,L.f.
+481,Cassia phyllodinea R.Br.,Fabaceae,Cassia,phyllodinea,R.Br.
+485,Castanea sativa Mill.,Fagaceae,Castanea,sativa,Mill.
+487,Casuarina cunninghamiana Miq.,Casuarinaceae,Casuarina,cunninghamiana,Miq.
+491,Catesbaea spinosa L.,Rubiaceae,Catesbaea,spinosa,L.
+495,Ceiba insignis (Kunth) P.E.Gibbs & Semir,Malvaceae,Ceiba,insignis,(Kunth) P.E.Gibbs & Semir
+496,Ceiba pentandra (L.) Gaertn.,Malvaceae,Ceiba,pentandra,(L.) Gaertn.
+161,Amberboa moschata (L.) DC.,Asteraceae,Amberboa,moschata,(L.) DC.
+508,Centrolobium paraense Tul.,Fabaceae,Centrolobium,paraense,Tul.
+510,Centrosema plumieri (Pers.) Benth.,Fabaceae,Centrosema,plumieri,(Pers.) Benth.
+514,Cephalotaxus harringtonii (Knight ex J.Forbes) K.Koch,Taxaceae,Cephalotaxus,harringtonii,(Knight ex J.Forbes) K.Koch
+518,Ceratonia siliqua L.,Fabaceae,Ceratonia,siliqua,L.
+532,Cestrum parqui L'Hér.,Solanaceae,Cestrum,parqui,L'Hér.
+533,Chaenomeles speciosa (Sweet) Nakai,Rosaceae,Chaenomeles,speciosa,(Sweet) Nakai
+537,Chamaerops humilis L.,Arecaceae,Chamaerops,humilis,L.
+949,Erysimum ×cheiri (L.) Crantz,Brassicaceae,Erysimum,cheiri,(L.) Crantz
+542,Chimonanthus praecox (L.) Link,Calycanthaceae,Chimonanthus,praecox,(L.) Link
+543,Chiococca alba (L.) Hitchc.,Rubiaceae,Chiococca,alba,(L.) Hitchc.
+548,Chlorophytum comosum (Thunb.) Jacques,Asparagaceae,Chlorophytum,comosum,(Thunb.) Jacques
+549,Choisya ternata Kunth,Rutaceae,Choisya,ternata,Kunth
+550,Chonemorpha fragrans (Moon) Alston,Apocynaceae,Chonemorpha,fragrans,(Moon) Alston
+497,Ceiba speciosa (A.St.-Hil.) Ravenna,Malvaceae,Ceiba,speciosa,(A.St.-Hil.) Ravenna
+498,Ceiba ventricosa (Nees & Mart.) Ravenna,Malvaceae,Ceiba,ventricosa,(Nees & Mart.) Ravenna
+551,Chorizema ilicifolium Labill.,Fabaceae,Chorizema,ilicifolium,Labill.
+553,Christia vespertilionis (L.f.) Bakh.f.,Fabaceae,Christia,vespertilionis,(L.f.) Bakh.f.
+559,Chrysanthemum indicum L.,Asteraceae,Chrysanthemum,indicum,L.
+561,Chrysophyllum cainito L.,Sapotaceae,Chrysophyllum,cainito,L.
+562,Chrysophyllum oliviforme L.,Sapotaceae,Chrysophyllum,oliviforme,L.
+564,Cicer arietinum L.,Fabaceae,Cicer,arietinum,L.
+567,Cinchona calisaya Wedd.,Rubiaceae,Cinchona,calisaya,Wedd.
+568,Cinchona officinalis L.,Rubiaceae,Cinchona,officinalis,L.
+569,Cinchona pubescens Vahl,Rubiaceae,Cinchona,pubescens,Vahl
+570,Cinnamomum burmanni (Nees & T.Nees) Blume,Lauraceae,Cinnamomum,burmanni,(Nees & T.Nees) Blume
+573,Cinnamomum verum J.Presl,Lauraceae,Cinnamomum,verum,J.Presl
+580,Citrus aurantiifolia (Christm.) Swingle,Rutaceae,Citrus,aurantiifolia,(Christm.) Swingle
+581,Citrus maxima (Burm.) Merr.,Rutaceae,Citrus,maxima,(Burm.) Merr.
+582,Citrus paradisi Macfad.,Rutaceae,Citrus,paradisi,Macfad.
+583,Citrus reticulata Blanco,Rutaceae,Citrus,reticulata,Blanco
+584,Citrus sinensis (L.) Osbeck,Rutaceae,Citrus,sinensis,(L.) Osbeck
+587,Clarkia pulchella Pursh,Onagraceae,Clarkia,pulchella,Pursh
+589,Clausena lansium (Lour.) Skeels,Rutaceae,Clausena,lansium,(Lour.) Skeels
+602,Clerodendrum calamitosum L.,Lamiaceae,Clerodendrum,calamitosum,L.
+605,Clerodendrum japonicum (Thunb.) Sweet,Lamiaceae,Clerodendrum,japonicum,(Thunb.) Sweet
+607,Clerodendrum speciosissimum Drapiez,Lamiaceae,Clerodendrum,speciosissimum,Drapiez
+608,Clerodendrum splendens G.Don,Lamiaceae,Clerodendrum,splendens,G.Don
+616,Clusia rosea Jacq.,Clusiaceae,Clusia,rosea,Jacq.
+618,Coccoloba uvifera (L.) L.,Polygonaceae,Coccoloba,uvifera,(L.) L.
+621,Codiaeum variegatum (L.) Rumph. ex A.Juss.,Euphorbiaceae,Codiaeum,variegatum,(L.) Rumph. ex A.Juss.
+622,Coffea arabica L.,Rubiaceae,Coffea,arabica,L.
+623,Coffea canephora Pierre ex A.Froehner,Rubiaceae,Coffea,canephora,Pierre ex A.Froehner
+624,Coffea liberica Hiern,Rubiaceae,Coffea,liberica,Hiern
+625,Coffea stenophylla G.Don,Rubiaceae,Coffea,stenophylla,G.Don
+627,Cola acuminata (P.Beauv.) Schott & Endl.,Malvaceae,Cola,acuminata,(P.Beauv.) Schott & Endl.
+628,Cola nitida (Vent.) Schott & Endl.,Malvaceae,Cola,nitida,(Vent.) Schott & Endl.
+631,Colletia paradoxa (Spreng.) Escal.,Rhamnaceae,Colletia,paradoxa,(Spreng.) Escal.
+634,Colubrina asiatica (L.) Brongn.,Rhamnaceae,Colubrina,asiatica,(L.) Brongn.
+635,Colvillea racemosa Bojer,Fabaceae,Colvillea,racemosa,Bojer
+636,Combretum coccineum (Sonn.) Lam.,Combretaceae,Combretum,coccineum,(Sonn.) Lam.
+637,Combretum comosum G.Don,Combretaceae,Combretum,comosum,G.Don
+638,Combretum grandiflorum G.Don,Combretaceae,Combretum,grandiflorum,G.Don
+642,Congea tomentosa Roxb.,Lamiaceae,Congea,tomentosa,Roxb.
+644,Consolida ajacis (L.) Schur,Ranunculaceae,Consolida,ajacis,(L.) Schur
+654,Cordia africana Lam.,Boraginaceae,Cordia,africana,Lam.
+655,Cordia alba (Jacq.) Roem. & Schult.,Boraginaceae,Cordia,alba,(Jacq.) Roem. & Schult.
+657,Cordia sebestena L.,Boraginaceae,Cordia,sebestena,L.
+658,Cordia subcordata Lam.,Boraginaceae,Cordia,subcordata,Lam.
+663,Coreopsis lanceolata L.,Asteraceae,Coreopsis,lanceolata,L.
+664,Coreopsis stillmanii (A.Gray) S.F.Blake,Asteraceae,Coreopsis,stillmanii,(A.Gray) S.F.Blake
+665,Coreopsis tinctoria Nutt.,Asteraceae,Coreopsis,tinctoria,Nutt.
+668,Corymbia calophylla (R.Br. ex Lindl.) K.D.Hill & L.A.S.Johnson,Myrtaceae,Corymbia,calophylla,(R.Br. ex Lindl.) K.D.Hill & L.A.S.Johnson
+670,Corymbia dichromophloia (F.Muell.) K.D.Hill & L.A.S.Johnson,Myrtaceae,Corymbia,dichromophloia,(F.Muell.) K.D.Hill & L.A.S.Johnson
+673,Corymbia torelliana (F.Muell.) K.D.Hill & L.A.S.Johnson,Myrtaceae,Corymbia,torelliana,(F.Muell.) K.D.Hill & L.A.S.Johnson
+674,Corypha umbraculifera L.,Arecaceae,Corypha,umbraculifera,L.
+681,Couroupita guianensis Aubl.,Lecythidaceae,Couroupita,guianensis,Aubl.
+690,Crescentia cujete L.,Bignoniaceae,Crescentia,cujete,L.
+693,Crocus sativus L.,Iridaceae,Crocus,sativus,L.
+695,Crotalaria agatiflora Schweinf.,Fabaceae,Crotalaria,agatiflora,Schweinf.
+702,Crotalaria spectabilis Roth,Fabaceae,Crotalaria,spectabilis,Roth
+706,Croton tiglium L.,Euphorbiaceae,Croton,tiglium,L.
+709,Cryptomeria japonica (Thunb. ex L.f.) D.Don,Cupressaceae,Cryptomeria,japonica,(Thunb. ex L.f.) D.Don
+712,Cucurbita maxima Duchesne,Cucurbitaceae,Cucurbita,maxima,Duchesne
+713,Cucurbita moschata Duchesne,Cucurbitaceae,Cucurbita,moschata,Duchesne
+714,Cucurbita pepo L.,Cucurbitaceae,Cucurbita,pepo,L.
+715,Cuminum cyminum L.,Apiaceae,Cuminum,cyminum,L.
+716,Cunninghamia lanceolata (Lamb.) Hook.,Cupressaceae,Cunninghamia,lanceolata,(Lamb.) Hook.
+717,Cupaniopsis anacardioides (A.Rich.) Radlk.,Sapindaceae,Cupaniopsis,anacardioides,(A.Rich.) Radlk.
+725,Cuphea procumbens Ortega,Lythraceae,Cuphea,procumbens,Ortega
+727,Cupressus funebris Endl.,Cupressaceae,Cupressus,funebris,Endl.
+729,Cupressus lusitanica Mill.,Cupressaceae,Cupressus,lusitanica,Mill.
+730,Cupressus sempervirens L.,Cupressaceae,Cupressus,sempervirens,L.
+736,Cyamopsis tetragonoloba (L.) Taub.,Fabaceae,Cyamopsis,tetragonoloba,(L.) Taub.
+739,Cyclanthera pedata (L.) Schrad.,Cucurbitaceae,Cyclanthera,pedata,(L.) Schrad.
+745,Cymbopogon schoenanthus (L.) Spreng.,Poaceae,Cymbopogon,schoenanthus,(L.) Spreng.
+750,Cynoglossum amabile Stapf & J.R.Drumm.,Boraginaceae,Cynoglossum,amabile,Stapf & J.R.Drumm.
+785,Dalbergia cultrata Benth.,Fabaceae,Dalbergia,cultrata,Benth.
+797,Delonix elata (L.) Gamble,Fabaceae,Delonix,elata,(L.) Gamble
+801,Dendrocalamus longispathus (Kurz) Kurz,Poaceae,Dendrocalamus,longispathus,(Kurz) Kurz
+802,Dendrocalamus membranaceus Munro,Poaceae,Dendrocalamus,membranaceus,Munro
+812,Desmos chinensis Lour.,Annonaceae,Desmos,chinensis,Lour.
+813,Deutzia gracilis Siebold & Zucc.,Hydrangeaceae,Deutzia,gracilis,Siebold & Zucc.
+814,Deutzia scabra Thunb.,Hydrangeaceae,Deutzia,scabra,Thunb.
+1358,Justicia secunda Vahl,Acanthaceae,Justicia,secunda,Vahl
+835,Dillenia bracteata Wight,Dilleniaceae,Dillenia,bracteata,Wight
+836,Dillenia pentagyna Roxb.,Dilleniaceae,Dillenia,pentagyna,Roxb.
+840,Dimorphotheca sinuata DC.,Asteraceae,Dimorphotheca,sinuata,DC.
+844,Diospyros discolor Willd.,Ebenaceae,Diospyros,discolor,Willd.
+847,Dipterocarpus tuberculatus Roxb.,Dipterocarpaceae,Dipterocarpus,tuberculatus,Roxb.
+1207,Heterotis rotundifolia (Sm.) Jacq.-Fél.,Melastomataceae,Heterotis,rotundifolia,(Sm.) Jacq.-Fél.
+1529,Markhamia lutea (Benth.) K.Schum.,Bignoniaceae,Markhamia,lutea,(Benth.) K.Schum.
+851,Dombeya acutangula Cav.,Malvaceae,Dombeya,acutangula,Cav.
+852,Dombeya burgessiae Gerrard ex Harv.,Malvaceae,Dombeya,burgessiae,Gerrard ex Harv.
+857,Dombeya wallichii (Lindl.) K.Schum.,Malvaceae,Dombeya,wallichii,(Lindl.) K.Schum.
+858,Dorotheanthus apetalus (L.f.) N.E.Br.,Aizoaceae,Dorotheanthus,apetalus,(L.f.) N.E.Br.
+862,Dracaena fragrans (L.) Ker Gawl.,Asparagaceae,Dracaena,fragrans,(L.) Ker Gawl.
+863,Dracaena reflexa Lam.,Asparagaceae,Dracaena,reflexa,Lam.
+864,Dracaena surculosa Lindl.,Asparagaceae,Dracaena,surculosa,Lindl.
+867,Duabanga grandiflora (DC.) Walp.,Lythraceae,Duabanga,grandiflora,(DC.) Walp.
+868,Duboisia myoporoides R.Br.,Solanaceae,Duboisia,myoporoides,R.Br.
+870,Durio zibethinus L.,Malvaceae,Durio,zibethinus,L.
+884,Echites umbellatus Jacq.,Apocynaceae,Echites,umbellatus,Jacq.
+891,Elaeis guineensis Jacq.,Arecaceae,Elaeis,guineensis,Jacq.
+898,Eleusine coracana (L.) Gaertn.,Poaceae,Eleusine,coracana,(L.) Gaertn.
+909,Enterolobium contortisiliquum (Vell.) Morong,Fabaceae,Enterolobium,contortisiliquum,(Vell.) Morong
+910,Enterolobium cyclocarpum (Jacq.) Griseb.,Fabaceae,Enterolobium,cyclocarpum,(Jacq.) Griseb.
+915,Epipremnum aureum (Linden & André) G.S.Bunting,Araceae,Epipremnum,aureum,(Linden & André) G.S.Bunting
+927,Eranthemum pulchellum Andrews,Acanthaceae,Eranthemum,pulchellum,Andrews
+933,Erica vagans L.,Ericaceae,Erica,vagans,L.
+941,Eriobotrya japonica (Thunb.) Lindl.,Rosaceae,Eriobotrya,japonica,(Thunb.) Lindl.
+950,Erythrina crista-galli L.,Fabaceae,Erythrina,crista-galli,L.
+952,Erythroxylum coca Lam.,Erythroxylaceae,Erythroxylum,coca,Lam.
+954,Escallonia macrantha Wedd.,Escalloniaceae,Escallonia,macrantha,Wedd.
+962,Eucalyptus bigalerita F.Muell.,Myrtaceae,Eucalyptus,bigalerita,F.Muell.
+965,Eucalyptus botryoides Sm.,Myrtaceae,Eucalyptus,botryoides,Sm.
+967,Eucalyptus brownii Maiden & Cambage,Myrtaceae,Eucalyptus,brownii,Maiden & Cambage
+973,Eucalyptus deglupta Blume,Myrtaceae,Eucalyptus,deglupta,Blume
+975,Eucalyptus drepanophylla F.Muell. ex Benth.,Myrtaceae,Eucalyptus,drepanophylla,F.Muell. ex Benth.
+671,Corymbia ficifolia (F.Muell.) K.D.Hill & L.A.S.Johnson,Myrtaceae,Corymbia,ficifolia,(F.Muell.) K.D.Hill & L.A.S.Johnson
+979,Eucalyptus grandis W.Hill,Myrtaceae,Eucalyptus,grandis,W.Hill
+981,Eucalyptus longifolia Link,Myrtaceae,Eucalyptus,longifolia,Link
+985,Eucalyptus microcorys F.Muell.,Myrtaceae,Eucalyptus,microcorys,F.Muell.
+986,Eucalyptus microtheca F.Muell.,Myrtaceae,Eucalyptus,microtheca,F.Muell.
+988,Eucalyptus nova-anglica H.Deane & Maiden,Myrtaceae,Eucalyptus,nova-anglica,H.Deane & Maiden
+990,Eucalyptus paniculata Sm.,Myrtaceae,Eucalyptus,paniculata,Sm.
+995,Eucalyptus propinqua H.Deane & Maiden,Myrtaceae,Eucalyptus,propinqua,H.Deane & Maiden
+996,Eucalyptus punctata A.Cunn. ex DC.,Myrtaceae,Eucalyptus,punctata,A.Cunn. ex DC.
+998,Eucalyptus regnans F.Muell.,Myrtaceae,Eucalyptus,regnans,F.Muell.
+999,Eucalyptus resinifera Sm.,Myrtaceae,Eucalyptus,resinifera,Sm.
+1000,Eucalyptus robusta Sm.,Myrtaceae,Eucalyptus,robusta,Sm.
+1001,Eucalyptus rudis Endl.,Myrtaceae,Eucalyptus,rudis,Endl.
+1005,Eucalyptus sideroxylon A.Cunn. ex Woolls,Myrtaceae,Eucalyptus,sideroxylon,A.Cunn. ex Woolls
+1006,Eucalyptus sieberi L.A.S.Johnson,Myrtaceae,Eucalyptus,sieberi,L.A.S.Johnson
+1008,Eucalyptus tereticornis Sm.,Myrtaceae,Eucalyptus,tereticornis,Sm.
+1009,Eucalyptus viminalis Labill.,Myrtaceae,Eucalyptus,viminalis,Labill.
+1030,Euphorbia leucocephala Lotsy,Euphorbiaceae,Euphorbia,leucocephala,Lotsy
+1033,Euphorbia milii Des Moul.,Euphorbiaceae,Euphorbia,milii,Des Moul.
+1046,Excoecaria cochinchinensis Lour.,Euphorbiaceae,Excoecaria,cochinchinensis,Lour.
+1054,Felicia bergeriana (Spreng.) O.Hoffm.,Asteraceae,Felicia,bergeriana,(Spreng.) O.Hoffm.
+1057,Festuca ovina L.,Poaceae,Festuca,ovina,L.
+1061,Ficus lyrata Warb.,Moraceae,Ficus,lyrata,Warb.
+1065,Filicium decipiens (Wight & Arn.) Thwaites,Sapindaceae,Filicium,decipiens,(Wight & Arn.) Thwaites
+1068,Flacourtia indica (Burm.f.) Merr.,Salicaceae,Flacourtia,indica,(Burm.f.) Merr.
+1072,Flindersia australis R.Br.,Rutaceae,Flindersia,australis,R.Br.
+1073,Foeniculum vulgare Mill.,Apiaceae,Foeniculum,vulgare,Mill.
+1075,Fraxinus uhdei (Wenz.) Lingelsh.,Oleaceae,Fraxinus,uhdei,(Wenz.) Lingelsh.
+1087,Furcraea selloa K.Koch,Asparagaceae,Furcraea,selloa,K.Koch
+1089,Gaillardia picta Sweet,Asteraceae,Gaillardia,picta,Sweet
+1090,Gaillardia pulchella Foug.,Asteraceae,Gaillardia,pulchella,Foug.
+1094,Galphimia glauca Cav.,Malpighiaceae,Galphimia,glauca,Cav.
+1095,Galphimia gracilis Bartl.,Malpighiaceae,Galphimia,gracilis,Bartl.
+2282,Steirodiscus tagetes (L.) Schltr.,Asteraceae,Steirodiscus,tagetes,(L.) Schltr.
+1096,Garcinia livingstonei T.Anderson,Clusiaceae,Garcinia,livingstonei,T.Anderson
+1098,Garcinia ×mangostana L.,Clusiaceae,Garcinia,mangostana,L.
+1099,Gardenia jasminoides J.Ellis,Rubiaceae,Gardenia,jasminoides,J.Ellis
+1103,Gazania rigens Moench,Asteraceae,Gazania,rigens,Moench
+1104,Geijera parviflora Lindl.,Rutaceae,Geijera,parviflora,Lindl.
+1108,Gerbera jamesonii Bolus ex Hook.f.,Asteraceae,Gerbera,jamesonii,Bolus ex Hook.f.
+1110,Gigantochloa atter (Hassk.) Kurz,Poaceae,Gigantochloa,atter,(Hassk.) Kurz
+1111,Gigantochloa verticillata (Willd.) Munro,Poaceae,Gigantochloa,verticillata,(Willd.) Munro
+1112,Ginkgo biloba L.,Ginkgoaceae,Ginkgo,biloba,L.
+1123,Gleditsia sinensis Lam.,Fabaceae,Gleditsia,sinensis,Lam.
+1124,Gleditsia triacanthos L.,Fabaceae,Gleditsia,triacanthos,L.
+1130,Glycine max (L.) Merr.,Fabaceae,Glycine,max,(L.) Merr.
+1132,Gmelina philippensis Cham.,Lamiaceae,Gmelina,philippensis,Cham.
+586,Clarkia amoena (Lehm.) A.Nelson & J.F.Macbr.,Onagraceae,Clarkia,amoena,(Lehm.) A.Nelson & J.F.Macbr.
+1143,Gossypium barbadense L.,Malvaceae,Gossypium,barbadense,L.
+1144,Gossypium herbaceum L.,Malvaceae,Gossypium,herbaceum,L.
+1145,Gossypium hirsutum L.,Malvaceae,Gossypium,hirsutum,L.
+1148,Graptophyllum pictum (L.) Griff.,Acanthaceae,Graptophyllum,pictum,(L.) Griff.
+1152,Grevillea robusta A.Cunn. ex R.Br.,Proteaceae,Grevillea,robusta,A.Cunn. ex R.Br.
+1154,Guadua angustifolia Kunth,Poaceae,Guadua,angustifolia,Kunth
+1155,Guaiacum officinale L.,Zygophyllaceae,Guaiacum,officinale,L.
+1156,Guazuma ulmifolia Lam.,Malvaceae,Guazuma,ulmifolia,Lam.
+1158,Gustavia augusta L.,Lecythidaceae,Gustavia,augusta,L.
+1160,Gustavia superba (Kunth) O.Berg,Lecythidaceae,Gustavia,superba,(Kunth) O.Berg
+1161,Gymnocladus dioica (L.) K.Koch,Fabaceae,Gymnocladus,dioica,(L.) K.Koch
+1164,Gypsophila elegans M.Bieb.,Caryophyllaceae,Gypsophila,elegans,M.Bieb.
+1171,Haemanthus coccineus L.,Amaryllidaceae,Haemanthus,coccineus,L.
+1172,Haematoxylum campechianum L.,Fabaceae,Haematoxylum,campechianum,L.
+1177,Hamelia patens Jacq.,Rubiaceae,Hamelia,patens,Jacq.
+1179,Handroanthus chrysotrichus (Mart. ex DC.) Mattos,Bignoniaceae,Handroanthus,chrysotrichus,(Mart. ex DC.) Mattos
+1180,Handroanthus impetiginosus (Mart. ex DC.) Mattos,Bignoniaceae,Handroanthus,impetiginosus,(Mart. ex DC.) Mattos
+1185,Haworthia coarctata Haw.,Asphodelaceae,Haworthia,coarctata,Haw.
+1187,Hedychium coronarium J.Koenig,Zingiberaceae,Hedychium,coronarium,J.Koenig
+1191,Helianthus tuberosus L.,Asteraceae,Helianthus,tuberosus,L.
+1197,Heliotropium arborescens L.,Boraginaceae,Heliotropium,arborescens,L.
+1203,Hemigraphis alternata (Burm.f.) T.Anderson,Acanthaceae,Hemigraphis,alternata,(Burm.f.) T.Anderson
+1208,Hevea brasiliensis (Willd. ex A.Juss.) Müll.Arg.,Euphorbiaceae,Hevea,brasiliensis,(Willd. ex A.Juss.) Müll.Arg.
+1209,Hibiscus arnottianus A.Gray,Malvaceae,Hibiscus,arnottianus,A.Gray
+1210,Hibiscus brackenridgei A.Gray,Malvaceae,Hibiscus,brackenridgei,A.Gray
+1218,Hibiscus sabdariffa L.,Malvaceae,Hibiscus,sabdariffa,L.
+1212,Hibiscus elatus Sw.,Malvaceae,Hibiscus,elatus,Sw.
+1213,Hibiscus liliiflorus Cav.,Malvaceae,Hibiscus,liliiflorus,Cav.
+1215,Hibiscus mutabilis L.,Malvaceae,Hibiscus,mutabilis,L.
+1217,Hibiscus rosa-sinensis L.,Malvaceae,Hibiscus,rosa-sinensis,L.
+1219,Hibiscus schizopetalus (Dyer) Hook.f.,Malvaceae,Hibiscus,schizopetalus,(Dyer) Hook.f.
+1220,Hibiscus syriacus L.,Malvaceae,Hibiscus,syriacus,L.
+1224,Hippeastrum puniceum (Lam.) Voss,Amaryllidaceae,Hippeastrum,puniceum,(Lam.) Voss
+1226,Hippeastrum striatum (Lam.) H.E.Moore,Amaryllidaceae,Hippeastrum,striatum,(Lam.) H.E.Moore
+1227,Hippeastrum vittatum (L'Hér.) Herb.,Amaryllidaceae,Hippeastrum,vittatum,(L'Hér.) Herb.
+1230,Holarrhena floribunda (G.Don) T.Durand & Schinz,Apocynaceae,Holarrhena,floribunda,(G.Don) T.Durand & Schinz
+1231,Holmskioldia sanguinea Retz.,Lamiaceae,Holmskioldia,sanguinea,Retz.
+1232,Homalium bhamoense Cubitt & W.W.Sm.,Salicaceae,Homalium,bhamoense,Cubitt & W.W.Sm.
+1234,Homalocladium platycladum (F.Muell.) L.H.Bailey,Polygonaceae,Homalocladium,platycladum,(F.Muell.) L.H.Bailey
+1240,Hura crepitans L.,Euphorbiaceae,Hura,crepitans,L.
+1263,Ilex opaca Aiton,Aquifoliaceae,Ilex,opaca,Aiton
+1274,Ipomoea alba L.,Convolvulaceae,Ipomoea,alba,L.
+1276,Ipomoea arborescens (Humb. & Bonpl. ex Willd.) G.Don,Convolvulaceae,Ipomoea,arborescens,(Humb. & Bonpl. ex Willd.) G.Don
+1278,Ipomoea batatas (L.) Lam.,Convolvulaceae,Ipomoea,batatas,(L.) Lam.
+1288,Ipomoea lobata (Cerv.) Thell.,Convolvulaceae,Ipomoea,lobata,(Cerv.) Thell.
+1302,Ipomoea violacea L.,Convolvulaceae,Ipomoea,violacea,L.
+1304,Iresine herbstii Hook.,Amaranthaceae,Iresine,herbstii,Hook.
+1309,Iris pseudacorus L.,Iridaceae,Iris,pseudacorus,L.
+1316,Ixora chinensis Lam.,Rubiaceae,Ixora,chinensis,Lam.
+1319,Ixora macrothyrsa (Teijsm. & Binn.) T.Moore,Rubiaceae,Ixora,macrothyrsa,(Teijsm. & Binn.) T.Moore
+1320,Jacaranda acutifolia Bonpl.,Bignoniaceae,Jacaranda,acutifolia,Bonpl.
+1321,Jacaranda mimosifolia D.Don,Bignoniaceae,Jacaranda,mimosifolia,D.Don
+1325,Jacquemontia pentantha G.Don,Convolvulaceae,Jacquemontia,pentantha,G.Don
+1326,Jacquinia aculeata Mez,Primulaceae,Jacquinia,aculeata,Mez
+1327,Jacquinia arborea Vahl,Primulaceae,Jacquinia,arborea,Vahl
+1329,Jacquinia ruscifolia Jacq.,Primulaceae,Jacquinia,ruscifolia,Jacq.
+1330,Jasminum azoricum L.,Oleaceae,Jasminum,azoricum,L.
+1332,Jasminum grandiflorum L.,Oleaceae,Jasminum,grandiflorum,L.
+1334,Jasminum mesnyi Hance,Oleaceae,Jasminum,mesnyi,Hance
+1341,Jatropha integerrima Jacq.,Euphorbiaceae,Jatropha,integerrima,Jacq.
+1342,Jatropha multifida L.,Euphorbiaceae,Jatropha,multifida,L.
+1343,Jatropha podagrica Hook.,Euphorbiaceae,Jatropha,podagrica,Hook.
+1344,Joannesia princeps Vell.,Euphorbiaceae,Joannesia,princeps,Vell.
+1347,Juniperus bermudiana L.,Cupressaceae,Juniperus,bermudiana,L.
+1348,Juniperus chinensis L.,Cupressaceae,Juniperus,chinensis,L.
+1349,Juniperus communis L.,Cupressaceae,Juniperus,communis,L.
+1350,Juniperus deppeana Steud.,Cupressaceae,Juniperus,deppeana,Steud.
+1351,Juniperus oxycedrus L.,Cupressaceae,Juniperus,oxycedrus,L.
+1352,Juniperus phoenicea L.,Cupressaceae,Juniperus,phoenicea,L.
+1353,Juniperus procera Hochst. ex Endl.,Cupressaceae,Juniperus,procera,Hochst. ex Endl.
+1354,Juniperus scopulorum Sarg.,Cupressaceae,Juniperus,scopulorum,Sarg.
+1356,Justicia carnea Lindl.,Acanthaceae,Justicia,carnea,Lindl.
+1361,Kalanchoe daigremontiana Raym.-Hamet & H.Perrier,Crassulaceae,Kalanchoe,daigremontiana,Raym.-Hamet & H.Perrier
+379,Bryophyllum delagoense (Eckl. & Zeyh.) Druce,Crassulaceae,Bryophyllum,delagoense,(Eckl. & Zeyh.) Druce
+1363,Kalanchoe laciniata (L.) DC.,Crassulaceae,Kalanchoe,laciniata,(L.) DC.
+1369,Khaya senegalensis (Desv.) A.Juss.,Meliaceae,Khaya,senegalensis,(Desv.) A.Juss.
+1370,Kigelia africana (Lam.) Benth.,Bignoniaceae,Kigelia,africana,(Lam.) Benth.
+1371,Kleinhovia hospita L.,Malvaceae,Kleinhovia,hospita,L.
+1374,Koelreuteria elegans (Seem.) A.C.Sm.,Sapindaceae,Koelreuteria,elegans,(Seem.) A.C.Sm.
+1375,Koelreuteria paniculata Laxm.,Sapindaceae,Koelreuteria,paniculata,Laxm.
+1376,Kopsia fruticosa (Roxb.) A.DC.,Apocynaceae,Kopsia,fruticosa,(Roxb.) A.DC.
+1378,Lablab purpureus (L.) Sweet,Fabaceae,Lablab,purpureus,(L.) Sweet
+1379,Laburnum anagyroides Medik.,Fabaceae,Laburnum,anagyroides,Medik.
+1384,Lagerstroemia floribunda Jack,Lythraceae,Lagerstroemia,floribunda,Jack
+1386,Lagerstroemia speciosa (L.) Pers.,Lythraceae,Lagerstroemia,speciosa,(L.) Pers.
+1385,Lagerstroemia indica L.,Lythraceae,Lagerstroemia,indica,L.
+1387,Lagerstroemia thorelii Gagnep.,Lythraceae,Lagerstroemia,thorelii,Gagnep.
+1388,Lagerstroemia tomentosa C.Presl,Lythraceae,Lagerstroemia,tomentosa,C.Presl
+1389,Lagerstroemia turbinata Koehne,Lythraceae,Lagerstroemia,turbinata,Koehne
+1415,Lens culinaris Medik.,Fabaceae,Lens,culinaris,Medik.
+1422,Lepisanthes fruticosa (Roxb.) Leenh.,Sapindaceae,Lepisanthes,fruticosa,(Roxb.) Leenh.
+1424,Leptospermum scoparium J.R.Forst. & G.Forst.,Myrtaceae,Leptospermum,scoparium,J.R.Forst. & G.Forst.
+1435,Licania platypus (Hemsl.) Fritsch,Chrysobalanaceae,Licania,platypus,(Hemsl.) Fritsch
+1436,Licuala grandis H.Wendl.,Arecaceae,Licuala,grandis,H.Wendl.
+1438,Ligustrum lucidum W.T.Aiton,Oleaceae,Ligustrum,lucidum,W.T.Aiton
+1442,Limonium sinuatum (L.) Mill.,Plumbaginaceae,Limonium,sinuatum,(L.) Mill.
+1443,Linaria incarnata (Vent.) Spreng.,Plantaginaceae,Linaria,incarnata,(Vent.) Spreng.
+1445,Linum grandiflorum Desf.,Linaceae,Linum,grandiflorum,Desf.
+1448,Liquidambar formosana Hance,Altingiaceae,Liquidambar,formosana,Hance
+1449,Liquidambar styraciflua L.,Altingiaceae,Liquidambar,styraciflua,L.
+1450,Liriodendron tulipifera L.,Magnoliaceae,Liriodendron,tulipifera,L.
+1451,Litchi chinensis Sonn.,Sapindaceae,Litchi,chinensis,Sonn.
+1452,Livistona australis (R.Br.) Mart.,Arecaceae,Livistona,australis,(R.Br.) Mart.
+1453,Livistona chinensis (Jacq.) R.Br. ex Mart.,Arecaceae,Livistona,chinensis,(Jacq.) R.Br. ex Mart.
+2092,Saribus rotundifolius (Lam.) Blume,Arecaceae,Saribus,rotundifolius,(Lam.) Blume
+1455,Lobelia erinus L.,Campanulaceae,Lobelia,erinus,L.
+1456,Lobularia maritima (L.) Desv.,Brassicaceae,Lobularia,maritima,(L.) Desv.
+1457,Lodoicea maldivica (J.F.Gmel.) Pers.,Arecaceae,Lodoicea,maldivica,(J.F.Gmel.) Pers.
+1462,Lonchocarpus cultratus (Vell.) A.M.G.Azevedo & H.C.Lima,Fabaceae,Lonchocarpus,cultratus,(Vell.) A.M.G.Azevedo & H.C.Lima
+1470,Lonicera sempervirens L.,Caprifoliaceae,Lonicera,sempervirens,L.
+1473,Lophostemon confertus (R.Br.) Peter G.Wilson & J.T.Waterh.,Myrtaceae,Lophostemon,confertus,(R.Br.) Peter G.Wilson & J.T.Waterh.
+1479,Luehea candida (Moc. & Sessé ex DC.) Mart.,Malvaceae,Luehea,candida,(Moc. & Sessé ex DC.) Mart.
+1480,Lupinus albus L.,Fabaceae,Lupinus,albus,L.
+2179,Silene coeli-rosa (L.) Godr.,Caryophyllaceae,Silene,coeli-rosa,(L.) Godr.
+2220,Solanum lycopersicum L.,Solanaceae,Solanum,lycopersicum,L.
+1491,Maclura pomifera (Raf.) C.K.Schneid.,Moraceae,Maclura,pomifera,(Raf.) C.K.Schneid.
+1494,Macrotyloma uniflorum (Lam.) Verdc.,Fabaceae,Macrotyloma,uniflorum,(Lam.) Verdc.
+1498,Magnolia grandiflora L.,Magnoliaceae,Magnolia,grandiflora,L.
+1499,Magnolia liliifera (L.) Baill.,Magnoliaceae,Magnolia,liliifera,(L.) Baill.
+1501,Magnolia soulangeana Soul.-Bod.,Magnoliaceae,Magnolia,soulangeana,Soul.-Bod.
+1503,Malpighia coccigera L.,Malpighiaceae,Malpighia,coccigera,L.
+1504,Malpighia emarginata DC.,Malpighiaceae,Malpighia,emarginata,DC.
+1505,Malpighia glabra L.,Malpighiaceae,Malpighia,glabra,L.
+1506,Malus pumila Mill.,Rosaceae,Malus,pumila,Mill.
+1507,Malus sylvestris (L.) Mill.,Rosaceae,Malus,sylvestris,(L.) Mill.
+1513,Malvaviscus arboreus Cav.,Malvaceae,Malvaviscus,arboreus,Cav.
+1516,Mammea americana L.,Calophyllaceae,Mammea,americana,L.
+1521,Manihot dichotoma Ule,Euphorbiaceae,Manihot,dichotoma,Ule
+1522,Manihot esculenta Crantz,Euphorbiaceae,Manihot,esculenta,Crantz
+1523,Manihot grahamii Hook.,Euphorbiaceae,Manihot,grahamii,Hook.
+1524,Manilkara kauki (L.) Dubard,Sapotaceae,Manilkara,kauki,(L.) Dubard
+1525,Manilkara zapota (L.) P.Royen,Sapotaceae,Manilkara,zapota,(L.) P.Royen
+1526,Mansoa alliacea (Lam.) A.H.Gentry,Bignoniaceae,Mansoa,alliacea,(Lam.) A.H.Gentry
+1528,Maranta cristata Nees & Mart.,Marantaceae,Maranta,cristata,Nees & Mart.
+1533,Mascarenhasia arborescens A.DC.,Apocynaceae,Mascarenhasia,arborescens,A.DC.
+1534,Matthiola incana (L.) R.Br.,Brassicaceae,Matthiola,incana,(L.) R.Br.
+1543,Melaleuca bracteata F.Muell.,Myrtaceae,Melaleuca,bracteata,F.Muell.
+1545,Melaleuca leucadendra (L.) L.,Myrtaceae,Melaleuca,leucadendra,(L.) L.
+1548,Melaleuca styphelioides Sm.,Myrtaceae,Melaleuca,styphelioides,Sm.
+1559,Melocalamus compactiflorus (Kurz) Benth.,Poaceae,Melocalamus,compactiflorus,(Kurz) Benth.
+1581,Millettia brandisiana Kurz,Fabaceae,Millettia,brandisiana,Kurz
+1582,Millettia peguensis Ali,Fabaceae,Millettia,peguensis,Ali
+1583,Millingtonia hortensis L.f.,Bignoniaceae,Millingtonia,hortensis,L.f.
+1589,Mimulus luteus L.,Phrymaceae,Mimulus,luteus,L.
+1597,Moltkia suffruticosa (L.) Hegi,Boraginaceae,Moltkia,suffruticosa,(L.) Hegi
+1601,Monstera deliciosa Liebm.,Araceae,Monstera,deliciosa,Liebm.
+1603,Montanoa grandiflora Alamán ex DC.,Asteraceae,Montanoa,grandiflora,Alamán ex DC.
+1606,Morus nigra L.,Moraceae,Morus,nigra,L.
+1607,Muehlenbeckia platyclados (F.Muell.) Meisn.,Polygonaceae,Muehlenbeckia,platyclados,(F.Muell.) Meisn.
+1611,Musa textilis Née,Musaceae,Musa,textilis,Née
+1951,Pseudomussaenda flava Verdc.,Rubiaceae,Pseudomussaenda,flava,Verdc.
+1613,Mussaenda frondosa L.,Rubiaceae,Mussaenda,frondosa,L.
+1614,Mussaenda glabrata (Hook.f.) Hutch. ex Gamble,Rubiaceae,Mussaenda,glabrata,(Hook.f.) Hutch. ex Gamble
+1792,Pentas lanceolata (Forssk.) Deflers,Rubiaceae,Pentas,lanceolata,(Forssk.) Deflers
+1612,Mussaenda erythrophylla Schumach. & Thonn.,Rubiaceae,Mussaenda,erythrophylla,Schumach. & Thonn.
+1615,Mussaenda philippica A.Rich.,Rubiaceae,Mussaenda,philippica,A.Rich.
+1619,Myristica fragrans Houtt.,Myristicaceae,Myristica,fragrans,Houtt.
+1620,Myroxylon balsamum (L.) Harms,Fabaceae,Myroxylon,balsamum,(L.) Harms
+1621,Myrtus communis L.,Myrtaceae,Myrtus,communis,L.
+1623,Nandina domestica Thunb.,Berberidaceae,Nandina,domestica,Thunb.
+1627,Nauclea orientalis (L.) L.,Rubiaceae,Nauclea,orientalis,(L.) L.
+1628,Nemesia strumosa Benth.,Scrophulariaceae,Nemesia,strumosa,Benth.
+1629,Nemesia versicolor E.Mey. ex Benth.,Scrophulariaceae,Nemesia,versicolor,E.Mey. ex Benth.
+1630,Neolamarckia cadamba (Roxb.) Bosser,Rubiaceae,Neolamarckia,cadamba,(Roxb.) Bosser
+1632,Nephelium lappaceum L.,Sapindaceae,Nephelium,lappaceum,L.
+1637,Nicotiana alata Link & Otto,Solanaceae,Nicotiana,alata,Link & Otto
+1640,Nicotiana rustica L.,Solanaceae,Nicotiana,rustica,L.
+1643,Nigella damascena L.,Ranunculaceae,Nigella,damascena,L.
+1644,Nigella sativa L.,Ranunculaceae,Nigella,sativa,L.
+1649,Nyctanthes arbor-tristis L.,Oleaceae,Nyctanthes,arbor-tristis,L.
+848,Disocactus flagelliformis (L.) Barthlott,Cactaceae,Disocactus,flagelliformis,(L.) Barthlott
+1656,Ochna atropurpurea DC.,Ochnaceae,Ochna,atropurpurea,DC.
+1659,Ochna thomasiana Engl. & Gilg,Ochnaceae,Ochna,thomasiana,Engl. & Gilg
+1660,Ochroma pyramidale (Cav. ex Lam.) Urb.,Malvaceae,Ochroma,pyramidale,(Cav. ex Lam.) Urb.
+1661,Ochrosia elliptica Labill.,Apocynaceae,Ochrosia,elliptica,Labill.
+1665,Ocimum kilimandscharicum Gürke,Lamiaceae,Ocimum,kilimandscharicum,Gürke
+1666,Odontadenia macrantha (Roem. & Schult.) Markgr.,Apocynaceae,Odontadenia,macrantha,(Roem. & Schult.) Markgr.
+1680,Oncoba spinosa Forssk.,Salicaceae,Oncoba,spinosa,Forssk.
+1692,Ormocarpum trachycarpum (Taub.) Harms,Fabaceae,Ormocarpum,trachycarpum,(Taub.) Harms
+1716,Oxytenanthera abyssinica (A.Rich.) Munro,Poaceae,Oxytenanthera,abyssinica,(A.Rich.) Munro
+1109,Gigantochloa albociliata (Munro) Kurz,Poaceae,Gigantochloa,albociliata,(Munro) Kurz
+1719,Pachystachys coccinea (Aubl.) Nees,Acanthaceae,Pachystachys,coccinea,(Aubl.) Nees
+1909,Polyscias obtusifolia Frodin,Araliaceae,Polyscias,obtusifolia,Frodin
+1721,Pandanus utilis Bory,Pandanaceae,Pandanus,utilis,Bory
+1734,Parkia biglandulosa Wight & Arn.,Fabaceae,Parkia,biglandulosa,Wight & Arn.
+1736,Parmentiera cereifera Seem.,Bignoniaceae,Parmentiera,cereifera,Seem.
+1746,Passiflora antioquiensis H.Karst.,Passifloraceae,Passiflora,antioquiensis,H.Karst.
+1748,Passiflora caerulea L.,Passifloraceae,Passiflora,caerulea,L.
+1761,Passiflora quadrangularis L.,Passifloraceae,Passiflora,quadrangularis,L.
+1768,Pavonia hastata Cav.,Malvaceae,Pavonia,hastata,Cav.
+1779,Peltophorum africanum Sond.,Fabaceae,Peltophorum,africanum,Sond.
+1781,Peltophorum pterocarpum (DC.) K.Heyne,Fabaceae,Peltophorum,pterocarpum,(DC.) K.Heyne
+1780,Peltophorum dubium (Spreng.) Taub.,Fabaceae,Peltophorum,dubium,(Spreng.) Taub.
+1796,Pereskia aculeata Mill.,Cactaceae,Pereskia,aculeata,Mill.
+1798,Pereskia grandiflora Pfeiff.,Cactaceae,Pereskia,grandiflora,Pfeiff.
+1801,Persea americana Mill.,Lauraceae,Persea,americana,Mill.
+1807,Petrea volubilis L.,Verbenaceae,Petrea,volubilis,L.
+1809,Petunia hybrida E.Vilm.,Solanaceae,Petunia,hybrida,E.Vilm.
+1808,"Petunia axillaris (Lam.) Britton, Sterns & Poggenb.",Solanaceae,Petunia,axillaris,"(Lam.) Britton, Sterns & Poggenb."
+1810,Petunia inflata R.E.Fr.,Solanaceae,Petunia,inflata,R.E.Fr.
+1816,Phaseolus lunatus L.,Fabaceae,Phaseolus,lunatus,L.
+1817,Phaseolus vulgaris L.,Fabaceae,Phaseolus,vulgaris,L.
+1818,Philadelphus coronarius L.,Hydrangeaceae,Philadelphus,coronarius,L.
+1819,Philenoptera violacea (Klotzsch) Schrire,Fabaceae,Philenoptera,violacea,(Klotzsch) Schrire
+1820,Phlox drummondii Hook.,Polemoniaceae,Phlox,drummondii,Hook.
+1821,Phoenix canariensis Chabaud,Arecaceae,Phoenix,canariensis,Chabaud
+1822,Phoenix dactylifera L.,Arecaceae,Phoenix,dactylifera,L.
+1824,Phoenix roebelenii O'Brien,Arecaceae,Phoenix,roebelenii,O'Brien
+1827,Phyllanthus acidus (L.) Skeels,Phyllanthaceae,Phyllanthus,acidus,(L.) Skeels
+1846,Pilea trianthemoides (Sw.) Lindl.,Urticaceae,Pilea,trianthemoides,(Sw.) Lindl.
+1847,Pimenta dioica (L.) Merr.,Myrtaceae,Pimenta,dioica,(L.) Merr.
+1848,Pimenta racemosa (Mill.) J.W.Moore,Myrtaceae,Pimenta,racemosa,(Mill.) J.W.Moore
+1849,Pinus canariensis C.Sm.,Pinaceae,Pinus,canariensis,C.Sm.
+1850,Pinus caribaea Morelet,Pinaceae,Pinus,caribaea,Morelet
+1851,Pinus densiflora Siebold & Zucc.,Pinaceae,Pinus,densiflora,Siebold & Zucc.
+1852,Pinus elliottii Engelm.,Pinaceae,Pinus,elliottii,Engelm.
+1853,Pinus halepensis Mill.,Pinaceae,Pinus,halepensis,Mill.
+1854,Pinus hartwegii Lindl.,Pinaceae,Pinus,hartwegii,Lindl.
+1855,Pinus merkusii Jungh. & de Vriese,Pinaceae,Pinus,merkusii,Jungh. & de Vriese
+1856,Pinus oocarpa Schiede,Pinaceae,Pinus,oocarpa,Schiede
+1857,Pinus patula Schiede ex Schltdl. & Cham.,Pinaceae,Pinus,patula,Schiede ex Schltdl. & Cham.
+1861,Piper nigrum L.,Piperaceae,Piper,nigrum,L.
+1731,Parapiptadenia rigida (Benth.) Brenan,Fabaceae,Parapiptadenia,rigida,(Benth.) Brenan
+1864,Pisum sativum L.,Fabaceae,Pisum,sativum,L.
+1876,Platanus occidentalis L.,Platanaceae,Platanus,occidentalis,L.
+1877,Platanus orientalis L.,Platanaceae,Platanus,orientalis,L.
+1879,Platycladus orientalis (L.) Franco,Cupressaceae,Platycladus,orientalis,(L.) Franco
+1882,Plumbago auriculata Lam.,Plumbaginaceae,Plumbago,auriculata,Lam.
+1884,Plumeria alba L.,Apocynaceae,Plumeria,alba,L.
+1885,Plumeria obtusa L.,Apocynaceae,Plumeria,obtusa,L.
+76,Afrocarpus gracilior (Pilg.) C.N.Page,Podocarpaceae,Afrocarpus,gracilior,(Pilg.) C.N.Page
+1622,Nageia wallichiana (C.Presl) Kuntze,Podocarpaceae,Nageia,wallichiana,(C.Presl) Kuntze
+1891,Podocarpus macrophyllus (Thunb.) Sweet,Podocarpaceae,Podocarpus,macrophyllus,(Thunb.) Sweet
+1892,Podocarpus neriifolius D.Don,Podocarpaceae,Podocarpus,neriifolius,D.Don
+1894,Polianthes tuberosa L.,Asparagaceae,Polianthes,tuberosa,L.
+1804,Persicaria chinensis (L.) H.Gross,Polygonaceae,Persicaria,chinensis,(L.) H.Gross
+1903,Polyscias australiana (F.Muell.) Philipson,Araliaceae,Polyscias,australiana,(F.Muell.) Philipson
+1904,Polyscias balfouriana (André) L.H.Bailey,Araliaceae,Polyscias,balfouriana,(André) L.H.Bailey
+1906,Polyscias filicifolia (C.Moore ex E.Fourn.) L.H.Bailey,Araliaceae,Polyscias,filicifolia,(C.Moore ex E.Fourn.) L.H.Bailey
+1907,Polyscias fruticosa (L.) Harms,Araliaceae,Polyscias,fruticosa,(L.) Harms
+1908,Polyscias guilfoylei (W.Bull) L.H.Bailey,Araliaceae,Polyscias,guilfoylei,(W.Bull) L.H.Bailey
+1910,Polyscias scutellaria (Burm.f.) Fosberg,Araliaceae,Polyscias,scutellaria,(Burm.f.) Fosberg
+1913,Pomaderris lanigera Sims,Rhamnaceae,Pomaderris,lanigera,Sims
+1916,Populus deltoides Marshall,Salicaceae,Populus,deltoides,Marshall
+1917,Porana volubilis Burm.f.,Convolvulaceae,Porana,volubilis,Burm.f.
+1918,Portlandia grandiflora L.,Rubiaceae,Portlandia,grandiflora,L.
+1922,Portulacaria afra Jacq.,Didiereaceae,Portulacaria,afra,Jacq.
+1927,Pouteria campechiana (Kunth) Baehni,Sapotaceae,Pouteria,campechiana,(Kunth) Baehni
+1937,Proustia pyrifolia Lag.,Asteraceae,Proustia,pyrifolia,Lag.
+1941,Prunus domestica L.,Rosaceae,Prunus,domestica,L.
+1944,Prunus persica (L.) Batsch,Rosaceae,Prunus,persica,(L.) Batsch
+1945,Prunus salicina Lindl.,Rosaceae,Prunus,salicina,Lindl.
+516,Cerasus yedoensis (Matsum.) A.N.Vassiljeva,Rosaceae,Cerasus,yedoensis,(Matsum.) A.N.Vassiljeva
+1949,Pseudobombax ellipticum (Kunth) Dugand,Malvaceae,Pseudobombax,ellipticum,(Kunth) Dugand
+1952,Psidium cattleianum Afzel. ex Sabine,Myrtaceae,Psidium,cattleianum,Afzel. ex Sabine
+1953,Psidium friedrichsthalianum (O.Berg) Nied.,Myrtaceae,Psidium,friedrichsthalianum,(O.Berg) Nied.
+1955,Psidium guineense Sw.,Myrtaceae,Psidium,guineense,Sw.
+1957,Psophocarpus tetragonolobus (L.) DC.,Fabaceae,Psophocarpus,tetragonolobus,(L.) DC.
+1959,Pterocarpus indicus Willd.,Fabaceae,Pterocarpus,indicus,Willd.
+1960,Pterocarpus rotundifolius (Sond.) Druce,Fabaceae,Pterocarpus,rotundifolius,(Sond.) Druce
+1961,Pterocarya stenoptera C.DC.,Juglandaceae,Pterocarya,stenoptera,C.DC.
+1963,Pterospermum acerifolium (L.) Willd.,Malvaceae,Pterospermum,acerifolium,(L.) Willd.
+1964,Pterospermum semisagittatum Blanco,Malvaceae,Pterospermum,semisagittatum,Blanco
+1966,Ptychosperma macarthurii (H.Wendl. ex H.J.Veitch) H.Wendl. ex Hook.f.,Arecaceae,Ptychosperma,macarthurii,(H.Wendl. ex H.J.Veitch) H.Wendl. ex Hook.f.
+1973,Pyrostegia venusta (Ker Gawl.) Miers,Bignoniaceae,Pyrostegia,venusta,(Ker Gawl.) Miers
+1974,Pyrus communis L.,Rosaceae,Pyrus,communis,L.
+1975,Pyrus pyrifolia (Burm.f.) Nakai,Rosaceae,Pyrus,pyrifolia,(Burm.f.) Nakai
+1976,Quassia amara L.,Simaroubaceae,Quassia,amara,L.
+1986,Ravenala madagascariensis Sonn.,Strelitziaceae,Ravenala,madagascariensis,Sonn.
+1987,Ravenia spectabilis Engl.,Rutaceae,Ravenia,spectabilis,Engl.
+1988,Reseda alba L.,Resedaceae,Reseda,alba,L.
+1990,Reseda odorata L.,Resedaceae,Reseda,odorata,L.
+1994,Rhapis excelsa (Thunb.) Henry,Arecaceae,Rhapis,excelsa,(Thunb.) Henry
+1998,Rhododendron indicum (L.) Sweet,Ericaceae,Rhododendron,indicum,(L.) Sweet
+1999,Rhododendron mucronatum (Blume) G.Don,Ericaceae,Rhododendron,mucronatum,(Blume) G.Don
+2000,Rhododendron ponticum L.,Ericaceae,Rhododendron,ponticum,L.
+2001,Rhododendron simsii Planch.,Ericaceae,Rhododendron,simsii,Planch.
+2009,Rondeletia odorata Jacq.,Rubiaceae,Rondeletia,odorata,Jacq.
+2012,Rosa banksiae R.Br.,Rosaceae,Rosa,banksiae,R.Br.
+2015,Rosa centifolia L.,Rosaceae,Rosa,centifolia,L.
+2025,Rotheca incisa (Klotzsch) Steane & Mabb.,Lamiaceae,Rotheca,incisa,(Klotzsch) Steane & Mabb.
+2026,Rotheca myricoides (Hochst.) Steane & Mabb.,Lamiaceae,Rotheca,myricoides,(Hochst.) Steane & Mabb.
+2027,Roystonea regia (Kunth) O.F.Cook,Arecaceae,Roystonea,regia,(Kunth) O.F.Cook
+2042,Ruscus aculeatus L.,Asparagaceae,Ruscus,aculeatus,L.
+2043,Russelia equisetiformis Schltdl. & Cham.,Plantaginaceae,Russelia,equisetiformis,Schltdl. & Cham.
+2045,Russelia rotundifolia Cav.,Plantaginaceae,Russelia,rotundifolia,Cav.
+2046,Russelia sarmentosa Jacq.,Plantaginaceae,Russelia,sarmentosa,Jacq.
+2047,Ruta graveolens L.,Rutaceae,Ruta,graveolens,L.
+2048,Ruttya fruticosa Lindau,Acanthaceae,Ruttya,fruticosa,Lindau
+2049,Sabal mauritiiformis (H.Karst.) Griseb. & H.Wendl.,Arecaceae,Sabal,mauritiiformis,(H.Karst.) Griseb. & H.Wendl.
+2051,Sabal palmetto (Walter) Lodd. ex Schult. & Schult.f.,Arecaceae,Sabal,palmetto,(Walter) Lodd. ex Schult. & Schult.f.
+2052,Saccharum officinarum L.,Poaceae,Saccharum,officinarum,L.
+2061,Salvia coccinea Buc'hoz ex Etl.,Lamiaceae,Salvia,coccinea,Buc'hoz ex Etl.
+2063,Salvia farinacea Benth.,Lamiaceae,Salvia,farinacea,Benth.
+2066,Salvia leucantha Cav.,Lamiaceae,Salvia,leucantha,Cav.
+2068,Salvia officinalis L.,Lamiaceae,Salvia,officinalis,L.
+2072,Salvia splendens Sellow ex Schult.,Lamiaceae,Salvia,splendens,Sellow ex Schult.
+2078,Sanchezia nobilis Hook.f.,Acanthaceae,Sanchezia,nobilis,Hook.f.
+2082,Sansevieria cylindrica Bojer,Asparagaceae,Sansevieria,cylindrica,Bojer
+2084,Sansevieria trifasciata Prain,Asparagaceae,Sansevieria,trifasciata,Prain
+2087,Sapindus mukorossi Gaertn.,Sapindaceae,Sapindus,mukorossi,Gaertn.
+2090,Saraca declinata Miq.,Fabaceae,Saraca,declinata,Miq.
+2091,Saraca thaipingensis Prain,Fabaceae,Saraca,thaipingensis,Prain
+316,Bignonia magnifica W.Bull,Bignoniaceae,Bignonia,magnifica,W.Bull
+2095,Scadoxus multiflorus (Martyn) Raf.,Amaryllidaceae,Scadoxus,multiflorus,(Martyn) Raf.
+2100,Schefflera actinophylla (Endl.) Harms,Araliaceae,Schefflera,actinophylla,(Endl.) Harms
+2103,Schinus molle L.,Anacardiaceae,Schinus,molle,L.
+2104,Schinus terebinthifolia Raddi,Anacardiaceae,Schinus,terebinthifolia,Raddi
+2106,Schizolobium parahyba (Vell.) S.F.Blake,Fabaceae,Schizolobium,parahyba,(Vell.) S.F.Blake
+2116,Sechium edule (Jacq.) Sw.,Cucurbitaceae,Sechium,edule,(Jacq.) Sw.
+2118,Sedum japonicum Siebold ex Miq.,Crassulaceae,Sedum,japonicum,Siebold ex Miq.
+2122,Selenicereus grandiflorus (L.) Britton & Rose,Cactaceae,Selenicereus,grandiflorus,(L.) Britton & Rose
+2125,Senecio cruentus Roth,Asteraceae,Senecio,cruentus,Roth
+2131,Senna alexandrina Mill.,Fabaceae,Senna,alexandrina,Mill.
+2132,Senna artemisioides Isely,Fabaceae,Senna,artemisioides,Isely
+2134,Senna corymbosa (Lam.) H.S.Irwin & Barneby,Fabaceae,Senna,corymbosa,(Lam.) H.S.Irwin & Barneby
+2140,Senna multijuga (Rich.) H.S.Irwin & Barneby,Fabaceae,Senna,multijuga,(Rich.) H.S.Irwin & Barneby
+2143,Senna pallida (Vahl) H.S.Irwin & Barneby,Fabaceae,Senna,pallida,(Vahl) H.S.Irwin & Barneby
+2147,Senna siamea (Lam.) H.S.Irwin & Barneby,Fabaceae,Senna,siamea,(Lam.) H.S.Irwin & Barneby
+2150,Senna splendida (Vogel) H.S.Irwin & Barneby,Fabaceae,Senna,splendida,(Vogel) H.S.Irwin & Barneby
+2151,Senna surattensis (Burm.f.) H.S.Irwin & Barneby,Fabaceae,Senna,surattensis,(Burm.f.) H.S.Irwin & Barneby
+2152,Senna timoriensis (DC.) H.S.Irwin & Barneby,Fabaceae,Senna,timoriensis,(DC.) H.S.Irwin & Barneby
+2155,Serissa japonica (Thunb.) Thunb.,Rubiaceae,Serissa,japonica,(Thunb.) Thunb.
+2156,Sesamum indicum L.,Pedaliaceae,Sesamum,indicum,L.
+2160,Sesbania grandiflora (L.) Pers.,Fabaceae,Sesbania,grandiflora,(L.) Pers.
+2164,Setaria italica (L.) P.Beauv.,Poaceae,Setaria,italica,(L.) P.Beauv.
+2384,Tradescantia pallida (Rose) D.R.Hunt,Commelinaceae,Tradescantia,pallida,(Rose) D.R.Hunt
+2187,Simarouba amara Aubl.,Simaroubaceae,Simarouba,amara,Aubl.
+2188,Sinapis alba L.,Brassicaceae,Sinapis,alba,L.
+2210,Solanum betaceum Cav.,Solanaceae,Solanum,betaceum,Cav.
+2218,Solanum grandiflorum Ruiz & Pav.,Solanaceae,Solanum,grandiflorum,Ruiz & Pav.
+2224,Solanum melongena L.,Solanaceae,Solanum,melongena,L.
+2234,Solanum wendlandii Hook.f.,Solanaceae,Solanum,wendlandii,Hook.f.
+2235,Solanum wrightii Benth.,Solanaceae,Solanum,wrightii,Benth.
+2254,Spartium junceum L.,Fabaceae,Spartium,junceum,L.
+2255,Spathodea campanulata P.Beauv.,Bignoniaceae,Spathodea,campanulata,P.Beauv.
+2267,Spinacia oleracea L.,Amaranthaceae,Spinacia,oleracea,L.
+2271,Spiraea prunifolia Siebold & Zucc.,Rosaceae,Spiraea,prunifolia,Siebold & Zucc.
+2272,Spondias dulcis Parkinson,Anacardiaceae,Spondias,dulcis,Parkinson
+2287,Sterculia apetala (Jacq.) H.Karst.,Malvaceae,Sterculia,apetala,(Jacq.) H.Karst.
+343,Brachychiton rupestris (T.Mitch. ex Lindl.) K.Schum.,Malvaceae,Brachychiton,rupestris,(T.Mitch. ex Lindl.) K.Schum.
+2300,Strophanthus hispidus DC.,Apocynaceae,Strophanthus,hispidus,DC.
+2310,Swainsona formosa (G.Don) J.Thompson,Fabaceae,Swainsona,formosa,(G.Don) J.Thompson
+2311,Swietenia macrophylla King,Meliaceae,Swietenia,macrophylla,King
+2317,Syncarpia glomulifera (Sm.) Nied.,Myrtaceae,Syncarpia,glomulifera,(Sm.) Nied.
+2319,Syzygium aqueum (Burm.f.) Alston,Myrtaceae,Syzygium,aqueum,(Burm.f.) Alston
+2320,Syzygium aromaticum (L.) Merr. & L.M.Perry,Myrtaceae,Syzygium,aromaticum,(L.) Merr. & L.M.Perry
+2322,Syzygium malaccense (L.) Merr. & L.M.Perry,Myrtaceae,Syzygium,malaccense,(L.) Merr. & L.M.Perry
+2323,Syzygium samarangense (Blume) Merr. & L.M.Perry,Myrtaceae,Syzygium,samarangense,(Blume) Merr. & L.M.Perry
+2324,Tabebuia aurea (Silva Manso) Benth. & Hook.f. ex S.Moore,Bignoniaceae,Tabebuia,aurea,(Silva Manso) Benth. & Hook.f. ex S.Moore
+1178,Handroanthus chrysanthus (Jacq.) S.O.Grose,Bignoniaceae,Handroanthus,chrysanthus,(Jacq.) S.O.Grose
+2326,Tabebuia pallida (Lindl.) Miers,Bignoniaceae,Tabebuia,pallida,(Lindl.) Miers
+2325,Tabebuia heterophylla (DC.) Britton,Bignoniaceae,Tabebuia,heterophylla,(DC.) Britton
+2327,Tabebuia rosea (Bertol.) Bertero ex A.DC.,Bignoniaceae,Tabebuia,rosea,(Bertol.) Bertero ex A.DC.
+2328,Tabernaemontana africana Hook.,Apocynaceae,Tabernaemontana,africana,Hook.
+1496,Magnolia angatensis Blanco,Magnoliaceae,Magnolia,angatensis,Blanco
+2334,Talinum calycinum Engelm.,Talinaceae,Talinum,calycinum,Engelm.
+2337,Talipariti tiliaceum (L.) Fryxell,Malvaceae,Talipariti,tiliaceum,(L.) Fryxell
+2344,Taxodium distichum (L.) Rich.,Cupressaceae,Taxodium,distichum,(L.) Rich.
+2345,Taxodium huegelii C.Lawson,Cupressaceae,Taxodium,huegelii,C.Lawson
+2347,Tecoma castanifolia (D.Don) Melch.,Bignoniaceae,Tecoma,castanifolia,(D.Don) Melch.
+2350,Tephrosia vogelii Hook.f.,Fabaceae,Tephrosia,vogelii,Hook.f.
+2352,Terminalia calamansanay Rolfe,Combretaceae,Terminalia,calamansanay,Rolfe
+2353,Terminalia catappa L.,Combretaceae,Terminalia,catappa,L.
+2354,Terminalia oliveri Brandis,Combretaceae,Terminalia,oliveri,Brandis
+2355,Terminalia sericea Burch. ex DC.,Combretaceae,Terminalia,sericea,Burch. ex DC.
+2356,Tetraclinis articulata (Vahl) Mast.,Cupressaceae,Tetraclinis,articulata,(Vahl) Mast.
+2359,Tetrapanax papyrifer (Hook.) K.Koch,Araliaceae,Tetrapanax,papyrifer,(Hook.) K.Koch
+2362,Theobroma cacao L.,Malvaceae,Theobroma,cacao,L.
+476,Cascabela thevetia (L.) Lippold,Apocynaceae,Cascabela,thevetia,(L.) Lippold
+2364,Thuja occidentalis L.,Cupressaceae,Thuja,occidentalis,L.
+2370,Thyrsostachys oliveri Gamble,Poaceae,Thyrsostachys,oliveri,Gamble
+2371,Thyrsostachys siamensis Gamble,Poaceae,Thyrsostachys,siamensis,Gamble
+2372,Tibouchina semidecandra (Mart. & Schrank ex DC.) Cogn.,Melastomataceae,Tibouchina,semidecandra,(Mart. & Schrank ex DC.) Cogn.
+2374,Tipuana tipu (Benth.) Kuntze,Fabaceae,Tipuana,tipu,(Benth.) Kuntze
+2380,Trachelospermum jasminoides (Lindl.) Lem.,Apocynaceae,Trachelospermum,jasminoides,(Lindl.) Lem.
+2381,Trachycarpus fortunei (Hook.) H.Wendl.,Arecaceae,Trachycarpus,fortunei,(Hook.) H.Wendl.
+2382,Trachyspermum ammi (L.) Sprague,Apiaceae,Trachyspermum,ammi,(L.) Sprague
+2385,Tradescantia spathacea Sw.,Commelinaceae,Tradescantia,spathacea,Sw.
+2404,Trigonella foenum-graecum L.,Fabaceae,Trigonella,foenum-graecum,L.
+2405,Triphasia trifolia (Burm.f.) P.Wilson,Rutaceae,Triphasia,trifolia,(Burm.f.) P.Wilson
+2408,Tristellateia australasiae A.Rich.,Malpighiaceae,Tristellateia,australasiae,A.Rich.
+2410,Tropaeolum majus L.,Tropaeolaceae,Tropaeolum,majus,L.
+219,Arctotis fastuosa Jacq.,Asteraceae,Arctotis,fastuosa,Jacq.
+2436,Verbena bipinnatifida Nutt.,Verbenaceae,Verbena,bipinnatifida,Nutt.
+1119,Glandularia peruviana (L.) Small,Verbenaceae,Glandularia,peruviana,(L.) Small
+2441,Vernicia cordata (Thunb.) Airy Shaw,Euphorbiaceae,Vernicia,cordata,(Thunb.) Airy Shaw
+2450,Vicia faba L.,Fabaceae,Vicia,faba,L.
+2454,Victoria amazonica (Poepp.) J.C.Sowerby,Nymphaeaceae,Victoria,amazonica,(Poepp.) J.C.Sowerby
+2455,Victoria cruziana A.D.Orb.,Nymphaeaceae,Victoria,cruziana,A.D.Orb.
+2460,Vigna unguiculata (L.) Walp.,Fabaceae,Vigna,unguiculata,(L.) Walp.
+2470,Vitis heyneana Roem. & Schult.,Vitaceae,Vitis,heyneana,Roem. & Schult.
+2474,Vittadinia triloba (Gaudich.) DC.,Asteraceae,Vittadinia,triloba,(Gaudich.) DC.
+2475,Voacanga grandifolia (Miq.) Rolfe,Apocynaceae,Voacanga,grandifolia,(Miq.) Rolfe
+2481,Washingtonia filifera (Linden ex André) H.Wendl. ex de Bary,Arecaceae,Washingtonia,filifera,(Linden ex André) H.Wendl. ex de Bary
+2491,Wrightia antidysenterica (L.) R.Br.,Apocynaceae,Wrightia,antidysenterica,(L.) R.Br.
+402,Caladium lindenii (André) Madison,Araceae,Caladium,lindenii,(André) Madison
+2496,Yucca gloriosa L.,Asparagaceae,Yucca,gloriosa,L.
+2501,Zea mays L.,Poaceae,Zea,mays,L.
+1168,"Habranthus longifolius (Hemsl.) Flagg, G.Lom.Sm. & Meerow",Amaryllidaceae,Habranthus,longifolius,"(Hemsl.) Flagg, G.Lom.Sm. & Meerow"
+2503,Zephyranthes candida (Lindl.) Herb.,Amaryllidaceae,Zephyranthes,candida,(Lindl.) Herb.
+2505,Zephyranthes citrina Baker,Amaryllidaceae,Zephyranthes,citrina,Baker
+2506,Zephyranthes minuta (Kunth) D.Dietr.,Amaryllidaceae,Zephyranthes,minuta,(Kunth) D.Dietr.
+2511,Ziziphus joazeiro Mart.,Rhamnaceae,Ziziphus,joazeiro,Mart.

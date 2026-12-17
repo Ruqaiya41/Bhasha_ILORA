@@ -1,0 +1,182 @@
+[
+  {
+    "id": 105,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Native shrub from Northeast Tropical Africa, East Tropical Africa, West-Central Tropical Africa, West Tropical Africa, South Tropical Africa, Southern Africa, Western Indian Ocean, China, Eastern Asia, Indian Subcontinent, Papuasia, Indo-China, Malesia, Australia, Northeastern U.S.A., South-Central U.S.A., Mexico occurring in Malabar Coast Moist Forests, Deccan Thorn Scrub Forests (Maharashtra, Gujarat, Rajasthan, West Bengal), used for forage, fodder, vertebrate poison",
+    "expected": "Aeschynomene indica L.",
+    "top1_pred": "Pedalium murex L.",
+    "top1_score": 0.8312
+  },
+  {
+    "id": 191,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Invasive herb from Mexico, Caribbean, Central America, Western South America, Southern South America occurring in Khathiar-Gir Dry Deciduous Forests, Lower Gangetic Plains Moist Deciduous Forests (Madhya Pradesh, West Bengal, Uttaranchal, Sikkim), used for medicine, traditional medicine, soil improver",
+    "expected": "Nicotiana plumbaginifolia Viv.",
+    "top1_pred": "Dysphania ambrosioides (L.) Mosyakin & Clemants",
+    "top1_score": 0.8283
+  },
+  {
+    "id": 141,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Native shrub or tree from China, Indian Subcontinent, Indo-China, Malesia, Papuasia, Australia occurring in Malabar Coast Moist Forests, Deccan Thorn Scrub Forests (Kerala, Maharashtra, Madhya Pradesh, Gujarat), used for spices / herbs, fodder, honey, timber",
+    "expected": "Melia azedarach L.",
+    "top1_pred": "Pithecellobium dulce (Roxb.) Benth.",
+    "top1_score": 0.8276
+  },
+  {
+    "id": 209,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Invasive herb from Southeastern U.S.A., Caribbean, Central America, Northern South America, Brazil, Western South America, Southern South America, Mexico occurring in Malabar Coast Moist Forests, Deccan Thorn Scrub Forests (Kerala, Maharashtra, Madhya Pradesh, Gujarat), used for ornamental use",
+    "expected": "Pilea microphylla (L.) Liebm.",
+    "top1_pred": "Argemone mexicana L.",
+    "top1_score": 0.8273
+  },
+  {
+    "id": 163,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Invasive herb or shrub from Southeastern U.S.A., Mexico, Caribbean, Central America, Northern South America, Brazil, Western South America, Southern South America occurring in Malabar Coast Moist Forests, Deccan Thorn Scrub Forests (Maharashtra, Tamil Nadu, Karnataka, Telangana), used for forage, fodder, agroforestry, green manure",
+    "expected": "Aeschynomene americana L.",
+    "top1_pred": "Argemone mexicana L.",
+    "top1_score": 0.8264
+  },
+  {
+    "id": 159,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Invasive tree from Indo-China, Malesia, Australia, Northwestern Pacific, South-Central Pacific, Southwestern Pacific occurring in Malabar Coast Moist Forests, South Deccan Plateau Dry Deciduous Forests (Maharashtra, Gujarat, West Bengal, Tamil Nadu), used for timber, dye, fibre, carved material",
+    "expected": "Casuarina equisetifolia L.",
+    "top1_pred": "Pithecellobium dulce (Roxb.) Benth.",
+    "top1_score": 0.8251
+  },
+  {
+    "id": 71,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Native shrub or tree from Indian Subcontinent, Indo-China occurring in Malabar Coast Moist Forests, Deccan Thorn Scrub Forests (Kerala, Maharashtra, Madhya Pradesh, Gujarat), used for fodder, timber, dye, gum",
+    "expected": "Bauhinia purpurea L.",
+    "top1_pred": "Pithecellobium dulce (Roxb.) Benth.",
+    "top1_score": 0.8248
+  },
+  {
+    "id": 57,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Casual alien shrub from Northeast Tropical Africa, East Tropical Africa, West-Central Tropical Africa, South Tropical Africa occurring in South Western Ghats Moist Deciduous Forests, South Western Ghats Montane Rain Forests (Kerala, Gujarat, Tamil Nadu, Manipur), used for shade, ornamental use",
+    "expected": "Senna didymobotrya (Fresen.) H.S.Irwin & Barneby",
+    "top1_pred": "Sida spinosa L.",
+    "top1_score": 0.8246
+  },
+  {
+    "id": 89,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Invasive shrub or tree from Australia occurring in Malabar Coast Moist Forests, South Western Ghats Moist Deciduous Forests (Kerala, Madhya Pradesh, Gujarat, Tamil Nadu), used for honey, timber, essential oil, dye",
+    "expected": "Acacia dealbata Link",
+    "top1_pred": "Pithecellobium dulce (Roxb.) Benth.",
+    "top1_score": 0.8203
+  },
+  {
+    "id": 143,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Invasive herb from Mexico, Central America, Northern South America, Western South America occurring in South Western Ghats Montane Rain Forests (Tamil Nadu), used for ornamental use",
+    "expected": "Calceolaria mexicana Benth.",
+    "top1_pred": "Tithonia diversifolia (Hemsl.) A.Gray",
+    "top1_score": 0.8178
+  },
+  {
+    "id": 155,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Native herb from Northern Africa, Western Asia, Caucasus, Siberia, Middle Asia, Indian Subcontinent, Northern Europe, Middle Europe, Southwestern Europe, Southeastern Europe, Eastern Europe occurring in Northwestern Thorn Scrub Forests, Upper Gangetic Plains Moist Deciduous Forests (Uttar Pradesh, Jammu and Kashmir, Uttaranchal, Himachal Pradesh), used for forage, fodder, vertebrate poison, traditional medicine",
+    "expected": "Trifolium pratense L.",
+    "top1_pred": "Capsella bursa-pastoris (L.) Medik.",
+    "top1_score": 0.8166
+  },
+  {
+    "id": 183,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Native herb from Northern Africa, Northeast Tropical Africa, East Tropical Africa, West-Central Tropical Africa, West Tropical Africa, South Tropical Africa, Southern Africa, Arabian Peninsula, China, Eastern Asia, Indian Subcontinent, Indo-China, Malesia, Southeastern U.S.A., Southwestern Pacific, Caribbean, Central America, Northern South America, Western South America, Southern South America, Mexico occurring in Malabar Coast Moist Forests, Deccan Thorn Scrub Forests (Kerala, Maharashtra, Madhya Pradesh, Gujarat), used for forage, fodder, traditional medicine",
+    "expected": "Boerhavia diffusa L.",
+    "top1_pred": "Sida cordifolia L.",
+    "top1_score": 0.8147
+  },
+  {
+    "id": 217,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Native graminoid from Indian Subcontinent, Indo-China occurring in Deccan Thorn Scrub Forests, South Western Ghats Moist Deciduous Forests (Maharashtra, Madhya Pradesh, Gujarat, West Bengal), used for food, fibre, traditional medicine, revegetator",
+    "expected": "Dendrocalamus strictus (Roxb.) Nees",
+    "top1_pred": "Withania somnifera (L.) Dunal",
+    "top1_score": 0.8147
+  },
+  {
+    "id": 73,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Native herb from Northern Africa, East Tropical Africa, South Tropical Africa, Western Asia, Middle Asia, China, Eastern Asia, Indian Subcontinent, Indo-China, Malesia, Middle Europe, Southwestern Europe, Southeastern Europe occurring in Malabar Coast Moist Forests, Deccan Thorn Scrub Forests (Maharashtra, Tamil Nadu, Karnataka, Uttar Pradesh), used for food, traditional medicine",
+    "expected": "Amaranthus blitum L.",
+    "top1_pred": "Sida cordifolia L.",
+    "top1_score": 0.813
+  },
+  {
+    "id": 195,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Invasive herb from Northeast Tropical Africa, East Tropical Africa, West-Central Tropical Africa, West Tropical Africa, South Tropical Africa, Southern Africa, Western Indian Ocean, Arabian Peninsula occurring in Nicobar Islands Rain Forests, Malabar Coast Moist Forests (Kerala, Maharashtra, Tamil Nadu, Karnataka), used for food, fodder, traditional medicine",
+    "expected": "Crassocephalum crepidioides (Benth.) S.Moore",
+    "top1_pred": "Sida cordifolia L.",
+    "top1_score": 0.8112
+  },
+  {
+    "id": 231,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Native shrub or tree from Indian Subcontinent occurring in Malabar Coast Moist Forests, Deccan Thorn Scrub Forests (Kerala, Maharashtra, Madhya Pradesh, Gujarat), used for food, food additives, honey, invertebrate food",
+    "expected": "Moringa oleifera Lam.",
+    "top1_pred": "Pithecellobium dulce (Roxb.) Benth.",
+    "top1_score": 0.8111
+  },
+  {
+    "id": 197,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Casual alien shrub or tree from Australia occurring in Malabar Coast Moist Forests, Deccan Thorn Scrub Forests (Kerala, Gujarat, Tamil Nadu, Karnataka), used for ornamental use",
+    "expected": "Callistemon viminalis (Sol. ex Gaertn.) G.Don",
+    "top1_pred": "Pithecellobium dulce (Roxb.) Benth.",
+    "top1_score": 0.811
+  },
+  {
+    "id": 81,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Naturalized herb from Mexico, Caribbean, Central America, Northern South America, Brazil, Western South America occurring in North Western Ghats Moist Deciduous Forests, Chhota-Nagpur Dry Deciduous Forests (Maharashtra, Gujarat, West Bengal, Assam), used for vertebrate poison, traditional medicine, barrier, soil improver",
+    "expected": "Euphorbia tithymaloides L.",
+    "top1_pred": "Rauvolfia tetraphylla L.",
+    "top1_score": 0.8102
+  },
+  {
+    "id": 103,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Invasive shrub or tree from Brazil, Western South America, Southern South America occurring in Central Deccan Plateau Dry Deciduous Forests, Northwestern Thorn Scrub Forests (Punjab, Telangana), used for food, essential oil, dye, alcohol",
+    "expected": "Eugenia uniflora L.",
+    "top1_pred": "Pithecellobium dulce (Roxb.) Benth.",
+    "top1_score": 0.8083
+  },
+  {
+    "id": 189,
+    "lang": "en",
+    "query_type": "habitat_use",
+    "query": "Native herb from Western Asia, Caucasus, China, Indian Subcontinent, Northern Europe, Middle Europe, Southwestern Europe, Southeastern Europe, Eastern Europe occurring in Eastern Highlands Moist Deciduous Forests, Western Himalayan Broadleaf Forests (Madhya Pradesh, Jammu and Kashmir, Himachal Pradesh), used for food, vertebrate poison, traditional medicine",
+    "expected": "Arctium lappa L.",
+    "top1_pred": "Capsella bursa-pastoris (L.) Medik.",
+    "top1_score": 0.8071
+  }
+]

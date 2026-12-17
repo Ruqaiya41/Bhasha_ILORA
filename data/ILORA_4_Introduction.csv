@@ -1,0 +1,1748 @@
+acc_species_id,Acc_Species_Name,Introduction_pathways_reported,Introduction_pathways_category,Introduction_pathways_subcategory,Source.IntroductionPathway,First_record_date,Source.FirstRecord
+2,Abelmoschus manihot (L.) Medik.,,,,,1985,GBIF
+3,Abutilon auritum (Wall. ex Link) Sweet,,,,,,
+5,Acacia auriculiformis Benth.,Wood;Ornamental,2,Forestry;Ornamental purpose other than horticulture,CABI-ISC,1913,GBIF
+7,Acacia balfourii Woodrow,,,,,,
+8,Acacia concurrens Pedley,,,,,,
+10,Acacia cornigera (L.) Willd.,,,,,,
+11,Acacia cultriformis G.Don,,,,,,
+12,Acacia dealbata Link,Wood;Ornamental,2,Forestry;Ornamental purpose other than horticulture,CABI-ISC,1857,GBIF
+13,Acacia decora Rchb.f.,,,,,,
+16,Acacia farnesiana (L.) Willd.,Agroforestry; Ornamental,2,Ornamental purpose other than horticulture;Agroforestry,CABI-ISC,1832,GAFRD
+17,Acacia holosericea G.Don,,,,,,
+19,Acacia linifolia (Vent.) Willd.,,,,,,
+20,Acacia longifolia (Andrews) Willd.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1854,GBIF
+23,Acacia mearnsii De Wild.,Wood,2,Forestry,"Book (Hiremath, A. J. and Sundaram, B. 2013. Invasive plant species in Indian protected areas: conserving biodiversity in cultural landscapes. - In: Foxcroft, L. C., et al. (eds.), Plant invasions in protected areas. Springer Netherlands, pp. 241-266., Hiremath and Sundaram 2013)",1960,GBIF
+24,Acacia melanoxylon R.Br.,Wood,2,Forestry,CABI-ISC,1957,GBIF
+25,Acacia myrtifolia (Sm.) Willd.,,,,,1857,GBIF
+26,Acacia neriifolia Benth.,,,,,2014,GBIF
+27,Acacia nilotica (L.) Delile,Cultivation,2,Agriculture,CABI-ISC,1821,GBIF
+28,Acacia omalophylla Benth.,,,,,,
+29,Acacia paradoxa DC.,,,,,,
+31,Acacia pulchella R.Br.,,,,,1857,GBIF
+32,Acacia pycnantha Benth.,,,,,2018,GBIF
+33,Acacia retinodes Schltdl.,,,,,,
+34,Acacia richii A.Gray,,,,,,
+36,Acacia saligna (Labill.) H.L.Wendl.,"Soil Conservation; Fuelwood; Fodder, Tannins And Gums;Ornamental","1,2",Ornamental purpose other than horticulture;Agriculture;Introduction for conservation purposes;Forestry,CABI-ISC,,
+37,Acacia senegal (L.) Willd.,,,,,1958,GBIF
+38,Acacia sphaerocephala Cham. & Schltdl.,,,,,,
+40,Acacia truncata Hoffmanns.,,,,,,
+41,Acacia verticillata (L'Her.) Willd.,,,,,,
+46,Acalypha ciliata Forssk.,,,,,1911,GBIF
+49,Acanthospermum hispidum DC.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1917,GAFRD
+50,Acanthus mollis L.,,,,,,
+51,Acanthus montanus (Nees) T.Anderson,,,,,,
+53,Acer pseudoplatanus L.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1988,GBIF
+54,Achetaria azurea (Linden) V.C.Souza,,,,,,
+55,Achillea millefolium L.,Cultivation; Medicinal;Ornamental,"1,2",Ornamental purpose other than horticulture;Agriculture;Release in nature for use,CABI-ISC,1856,GBIF
+57,Achimenes longiflora DC.,,,,,,
+58,Achyranthes aspera L.,Seed Contaminant,3,Seed contaminant,CABI-ISC,1826,GBIF
+59,Acmella ciliata (Kunth) Cass.,,,,,2018,GBIF
+60,Acmella radicans (Jacq.) R.K.Jansen,Accidental,,,,1969,GBIF
+61,Acmella uliginosa (Sw.) Cass.,Medicinal,1,Release in nature for use,CABI-ISC,1959,GBIF
+66,Adenophyllum cooperi (A.Gray) Strother,,,,,,
+67,Adenostemma lavenia (L.) Kuntze,,,,,1847,GBIF
+68,Adonidia merrillii (Becc.) Becc.,,,,,2019,GBIF
+69,Aechmea nudicaulis (L.) Griseb.,,,,,2020,GBIF
+70,Aeluropus lagopoides (L.) Thwaites,,,,,1795,GBIF
+71,Aeonium arboreum Webb & Berthel.,,,,,,
+72,Aerva javanica (Burm.f.) Juss. ex Schult.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1799,GBIF
+73,Aeschynomene americana L.,Agroforestry,2,Agriculture;Forestry,CABI-ISC,1969,GBIF
+74,Aeschynomene brasiliana (Poir.) DC.,,,,,,
+75,Aeschynomene indica L.,Seed Contaminant,3,Seed contaminant,CABI-ISC,1798,GBIF
+78,Agapanthus africanus (L.) Hoffmanns.,,,,,2012,GBIF
+79,Agapanthus praecox Willd.,,,,,,
+82,Agave americana L.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1881,GBIF
+83,Agave cantala (Haw.) Roxb. ex Salm-Dyck,,,,,,
+85,Agave salmiana Otto ex Salm-Dyck,,,,,,
+87,Agave vera-cruz Mill.,,,,,,
+89,Agave vivipara L.,,,,,,
+90,Ageratina adenophora (Spreng.) R.M.King & H.Rob.,Ornamental,2,Ornamental purpose other than horticulture,"Book (Tripathi, R., et al. 2012. Biology of Chromolaena odorata, Ageratina adenophora and Ageratina riparia: a review. - In: Bhatt, J. R., et al. (eds.), Invasive alien plants: an ecological appraisal for the Indian subcontinent. CABI, pp. 43-56.)",1924,"Book (Tripathi, R., et al. 2012. Biology of Chromolaena odorata, Ageratina adenophora and Ageratina riparia: a review. - In: Bhatt, J. R., et al. (eds.), Invasive alien plants: an ecological appraisal for the Indian subcontinent. CABI, pp. 43-56.)"
+91,Ageratina ligustrina (DC.) R.M.King & H.Rob.,Ornamental,2,Ornamental purpose other than horticulture,"Book (Hiremath, A. J. and Sundaram, B. 2013. Invasive plant species in Indian protected areas: conserving biodiversity in cultural landscapes. - In: Foxcroft, L. C., et al. (eds.), Plant invasions in protected areas. Springer Netherlands, pp. 241-266., Hiremath and Sundaram 2013)",,
+92,Ageratina riparia (Regel) R.M.King & H.Rob.,Ornamental,2,Ornamental purpose other than horticulture,"Book (Hiremath, A. J. and Sundaram, B. 2013. Invasive plant species in Indian protected areas: conserving biodiversity in cultural landscapes. - In: Foxcroft, L. C., et al. (eds.), Plant invasions in protected areas. Springer Netherlands, pp. 241-266., Hiremath and Sundaram 2013)",1981,GBIF
+93,Ageratum conyzoides (L.) L.,Ornamental,2,Ornamental purpose other than horticulture,"Book (Kaur, S., et al. 2012. Ageratum conyzoides: an alien invasive weed in India. - In: Bhatt, J. R., et al. (eds.), Invasive alien plants: An ecological appraisal for the Indian Subcontinent. CABI, pp. 57-76.)",1836,GBIF
+94,Ageratum houstonianum Mill.,Ornamental,2,Ornamental purpose other than horticulture,"Book (Hiremath, A. J. and Sundaram, B. 2013. Invasive plant species in Indian protected areas: conserving biodiversity in cultural landscapes. - In: Foxcroft, L. C., et al. (eds.), Plant invasions in protected areas. Springer Netherlands, pp. 241-266., Hiremath and Sundaram 2013)",1902,GBIF
+96,Agonis flexuosa (Muhl. ex Willd.) Sweet,,,,,,
+97,Agrostemma githago L.,,,,,,
+98,Agrostis idahoensis Nash,,,,,,
+99,Aidia cochinchinensis Lour.,,,,,1900,GBIF
+100,Ailanthus altissima (Mill.) Swingle,Afforestation,2,Forestry,CABI-ISC,1965,GBIF
+101,Aiphanes horrida (Jacq.) Burret,,,,,,
+102,Albizia lebbeck (L.) Benth.,Shelter;Erosion Control;Forage Crop;Wood,"1,2",Erosion control;Agriculture;Other escape from confinement;Forestry,CABI-ISC,1847,GBIF
+103,Albizia niopoides (Benth.) Burkart,"Forage, Habitat improvement, Horticulture, Medicinal, Ornamental, Timber","1,2",Agriculture;Landscape improvement in the wild;Horticulture;Ornamental purpose other than horticulture;Release in nature for use;Forestry,CABI-ISC,,
+105,Alcea rosea L.,,,,,1856,GBIF
+107,Aleurites rockinghamensis (Baill.) P.I.Forst.,,,,,,
+108,Alisma gramineum Lej.,,,,,,
+109,Alisma lanceolatum With.,,,,,,
+111,Allamanda cathartica L.,Cultivation,2,Agriculture,CABI-ISC,1827,GBIF
+113,Alliaria petiolata (M.Bieb.) Cavara & Grande,Culinary; Medicinal,"1,2",Other escape from confinement;Release in nature for use,CABI-ISC,1848,GBIF
+114,Allium ampeloprasum L.,,,,,1953,GBIF
+117,Allocasuarina acuaria (F.Muell.) L.A.S.Johnson,,,,,,
+118,Allocasuarina littoralis (Salisb.) L.A.S.Johnson,,,,,,
+119,Allocasuarina torulosa (Aiton) L.A.S.Johnson,,,,,,
+120,Allocasuarina verticillata (Lam.) L.A.S.Johnson,,,,,,
+121,Alnus glutinosa (L.) Gaertn.,Land Reclamation;Revegetation,"1,2",Landscape improvement in the wild;Forestry,CABI-ISC,,
+125,Aloe vera (L.) Burm.f.,Medicinal,1,Release in nature for use,CABI-ISC,1933,GBIF
+126,Alopecurus aequalis Sobol.,,,,,1933,GBIF
+127,Alopecurus arundinaceus Poir.,,,,,1847,GBIF
+128,Aloysia citriodora Palau,,,,,1856,GBIF
+129,Alphitonia excelsa (Fenzl) Reissek ex Benth.,,,,,,
+131,Alpinia oceanica Burkill,,,,,,
+132,Alpinia purpurata (Vieill.) K.Schum.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,2005,GBIF
+133,Alpinia vittata W.Bull,,,,,2005,GBIF
+135,Alstonia neriifolia D.Don,,,,,1821,GBIF
+136,Alstroemeria aurea Graham,,,,,2019,GBIF
+137,Alternanthera bettzickiana (Regel) G.Nicholson,Accidental,,,,2015,GBIF
+138,Alternanthera brasiliana (L.) Kuntze,,,,,2005,GBIF
+139,Alternanthera caracasana Kunth,,,,,,
+140,Alternanthera ficoidea (L.) Sm.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,2019,GBIF
+141,Alternanthera littoralis P.Beauv.,,,,,,
+142,Alternanthera paronychioides A.St.-Hil.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1898,GBIF
+143,Alternanthera philoxeroides (Mart.) Griseb.,Accidental,4,Ship ballast water,"Lit (Chatterjee, A. and Dewanji, A. 2014. Effect of varying Alternanthera philoxeroides (alligator weed) cover on the macrophyte species diversity of pond ecosystems: A quadrat-based study. - Aquat. Invasions 9: 343-355.)",1954,GBIF
+144,Alternanthera pungens Kunth,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1945,GBIF
+145,Alternanthera sessilis (L.) R.Br. ex DC.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1820,GBIF
+146,Alternanthera spinosa (Hornem.) Schult.,,,,,,
+147,Althaea ludwigii L.,,,,,1963,GBIF
+148,Althaea officinalis L.,,,,,,
+149,Alysicarpus vaginalis (L.) DC.,Forage; Cover; Green Manure Crop,"1,2",Agriculture;Landscape improvement in the wild,CABI-ISC,1851,GBIF
+150,Amaranthus blitum L.,,,,,1856,GBIF
+151,Amaranthus caudatus L.,,,,,1818,GBIF
+152,Amaranthus cruentus L.,,,,,1855,GBIF
+153,Amaranthus hybridus L.,,,,,1847,GBIF
+154,Amaranthus palmeri S.Watson,,,,,,
+155,Amaranthus polygonoides L.,,,,,,
+156,Amaranthus retroflexus L.,,,,,1992,GBIF
+157,Amaranthus spinosus L.,Seed Contaminant,3,Seed contaminant,CABI-ISC,1838,GBIF
+158,Amaranthus tricolor L.,Cultivation; Ornamental,2,Ornamental purpose other than horticulture;Agriculture,CABI-ISC,1838,GBIF
+159,Amaranthus viridis L.,,,,,1838,GBIF
+160,Amaryllis belladonna L.,,,,,,
+162,Ambrosia artemisiifolia L.,Accidental,,,,1775,GBIF
+163,Ambrosia polystachya DC.,,,,,,
+166,Amphilophium buccinatorium (DC.) L.G.Lohmann,,,,,1988,GBIF
+167,Anacardium occidentale L.,,,,,1884,GBIF
+168,Anacyclus australis Sieber,,,,,,
+169,Anagallis arvensis L.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1857,GBIF
+173,Andropogon hallii Hack.,,,,,,
+174,Anemone hupehensis (É.Lemoine) É.Lemoine,,,,,,
+175,Anethum graveolens L.,Culinary; Cultivation,2,Other escape from confinement;Agriculture,CABI-ISC,1953,GBIF
+176,Angelonia biflora Benth.,,,,,,
+177,Angelonia gardneri Hook.,,,,,1978,GBIF
+179,Angophora floribunda (Sm.) Sweet,,,,,,
+180,Angophora subvelutina F.Muell.,,,,,,
+181,Anigozanthos flavidus DC.,,,,,,
+183,Annona glabra L.,Cultivation,2,Agriculture,CABI-ISC,1898,GBIF
+188,Anoda cristata (L.) Schltdl.,,,,,1852,GBIF
+189,Anredera baselloides (Kunth) Baill.,Cultivation; Ornamental,2,Ornamental purpose other than horticulture;Agriculture,CABI-ISC,1882,GBIF
+190,Anredera cordifolia (Ten.) Steenis,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1954,GBIF
+191,Anthemis cotula L.,Seed Contaminant; Ships Ballast; Medicinal,"1,3,4",Release in nature for use;Seed contaminant;Ship ballast water,CABI-ISC,1977,GBIF
+192,Anthoxanthum odoratum L.,,,,,,
+194,Anthurium andraeanum Linden ex André,,,,,2015,GBIF
+195,Anthurium spathiphyllum N.E.Br.,,,,,,
+196,Antigonon leptopus Hook. & Arn.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1947,GBIF
+197,Antirrhinum majus L.,,,,,2019,GBIF
+198,Aphelandra arborea (Mill.) M.R.Almeida,,,,,,
+199,Aphelandra aurantiaca (Scheidw.) Lindl.,,,,,,
+201,Aphelandra scabra (Vahl) Sm.,,,,,,
+202,Aphloia theiformis (Vahl) Benn.,,,,,1988,GBIF
+203,Apium graveolens L.,,,,,1956,GBIF
+204,Aponogeton abyssinicus Hochst. ex A.Rich.,,,,,,
+205,Aponogeton distachyos L.f.,,,,,1961,GBIF
+206,Aquilegia vulgaris L.,,,,,1830,GBIF
+207,Arachis glabrata Benth.,,,,,,
+209,Arachis pintoi Krapov. & W.C.Greg.,,,,,,
+214,Araucaria heterophylla (Salisb.) Franco,,,,,2020,GBIF
+215,Arceuthobium minutissimum Hook.f.,Seed Contaminant,3,Seed contaminant,CABI-ISC,1920,GBIF
+216,Arceuthobium oxycedri (DC.) M.Bieb.,,,,,1930,GBIF
+217,Archontophoenix cunninghamiana (H.Wendl.) H.Wendl. & Drude,,,,,,
+218,Arctium lappa L.,,,,,1930,GBIF
+221,Ardisia crenata Sims,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1815,GBIF
+222,Areca catechu L.,Ornamental; Social (Narcotics),2,Ornamental purpose other than horticulture;Other escape from confinement,CABI-ISC,1798,GBIF
+223,Arenaria serpyllifolia L.,,,,,1847,GBIF
+224,Arenga obtusifolia Mart.,,,,,1998,GBIF
+227,Argemone mexicana L.,"Seed Contaminant/(Ornamental, Medicinal)","1,2,3",Release in nature for use;Ornamental purpose other than horticulture;Seed contaminant,CABI-ISC,1839,GBIF
+228,Argemone ochroleuca Sweet,Seed Contaminant,3,Seed contaminant,CABI-ISC,1903,GAFRD
+229,Argemone subfusiformis Ownbey,,,,,,
+231,Aristea ecklonii Baker,,,,,,
+232,Aristida adscensionis L.,,,,,1799,GBIF
+233,Aristida mutabilis Trin. & Rupr.,,,,,2013,GBIF
+237,Aristolochia inflata Kunth,,,,,,
+244,"Armoracia rusticana P.Gaertn., B.Mey. & Scherb.",,,,,,
+246,Artemisia dracunculus L.,,,,,1847,GBIF
+247,Artemisia siversiana Ehrh. ex Willd.,,,,,1856,GBIF
+249,Arundo donax L.,Cultivation; Ornamental,2,Ornamental purpose other than horticulture;Agriculture,CABI-ISC,1776,GBIF
+250,Asclepias curassavica L.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1933,GBIF
+251,Asparagus africanus Lam.,,,,,,
+252,Asparagus densiflorus (Kunth) Jessop,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,2018,GBIF
+253,Asparagus officinalis L.,,,,,1794,GAFRD
+255,Asphodelus tenuifolius Cav.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1931,GBIF
+256,Aster amellus L.,,,,,2015,GBIF
+258,Atriplex hortensis L.,Cultivation,2,Agriculture,CABI-ISC,1848,GBIF
+259,Atriplex vesicaria Heward ex Benth.,,,,,,
+260,Attalea speciosa Mart.,,,,,,
+261,Avena sativa L.,,,,,1923,GBIF
+262,Avena sterilis L.,Seed Contaminant,3,Seed contaminant,CABI-ISC,1928,GBIF
+265,Axonopus compressus (Sw.) P.Beauv.,,,,,1969,GBIF
+266,Axonopus fissifolius (Raddi) Kuhlm.,Pasture; Turf Grass; Seed Contaminant,"1,3",Landscape improvement in the wild;Seed contaminant,CABI-ISC,1954,GBIF
+267,Ayapana triplinervis (Vahl) R.M.King & H.Rob.,,,,,,
+268,Azadirachta indica A.Juss.,Cultivation,2,Agriculture,CABI-ISC,1809,GBIF
+269,Azolla filiculoides Lam.,Ship Ballast; Ornamental,"2,4",Ornamental purpose other than horticulture;Ship ballast water,CABI-ISC,,
+270,Babiana stricta (Aiton) Ker Gawl.,,,,,,
+271,Babiana villosa (Aiton) Ker Gawl.,,,,,,
+272,Bacopa monnieri (L.) Wettst.,Medicine; Ornamental,"1,2",Ornamental purpose other than horticulture;Release in nature for use,CABI-ISC,1847,GBIF
+276,Bambusa vulgaris Schrad.,Fencing ,2,Other escape from confinement,CABI-ISC,2018,GBIF
+278,Banksia marginata Cav.,,,,,,
+281,Barbarea intermedia Boreau,,,,,1919,GBIF
+282,Barbarea verna (Mill.) Asch.,,,,,,
+283,Barleria cristata L.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1810,GBIF
+286,Bartlettina sordida (Less.) R.M.King & H.Rob.,,,,,,
+294,Bauhinia purpurea L.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1834,GBIF
+295,Bauhinia rufescens Lam.,,,,,1959,GBIF
+298,Beaucarnea recurvata Lem.,,,,,2017,GBIF
+300,Begonia cucullata Willd.,,,,,2019,GBIF
+301,Begonia hirtella Link,,,,,,
+303,Bellis annua L.,,,,,,
+304,Bellis perennis L.,,,,,1845,GAFRD
+308,Bidens aristosa (Michx.) Britton,,,,,,
+309,Bidens biternata (Lour.) Merr. & Sherff,,,,,1874,GBIF
+310,Bidens cernua L.,,,,,1903,GBIF
+311,Bidens pilosa L.,Medicinal,1,Release in nature for use,CABI-ISC,1867,GBIF
+312,Bidens triplinervia Kunth,,,,,1870,GBIF
+313,Bignonia binata Thunb.,,,,,,
+314,Bignonia callistegioides Cham.,,,,,,
+317,Billardiera heterophylla (Lindl.) L.W.Cayzer & Crisp,,,,,,
+318,Biophytum sensitivum (L.) DC.,,,,,1678,GBIF
+320,Blainvillea acmella (L.) Philipson,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1811,GBIF
+322,Blumea eriantha DC.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1906,GBIF
+323,Blumea lacera (Burm.f.) DC.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1812,GBIF
+324,Blumea obliqua (L.) Druce,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1895,GBIF
+326,Boerhavia diffusa L.,Commodity/Seed Contaminant,3,Seed contaminant;Transportation of habitat material,CABI-ISC,1793,GBIF
+327,Boerhavia erecta L.,,,,,1961,GBIF
+328,Boesenbergia rotunda (L.) Mansf.,,,,,1869,GBIF
+330,Bomarea multiflora (L.f.) Mirb.,,,,,,
+331,Borago officinalis L.,,,,,,
+332,Borassus flabellifer L.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1837,GBIF
+333,Bougainvillea glabra Choisy,,,,,2013,GBIF
+334,Bougainvillea spectabilis Willd.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1933,GBIF
+335,Brachiaria brizantha (A.Rich.) Stapf,,,,,,
+336,Brachiaria decumbens Stapf,,,,,,
+337,Brachiaria mutica (Forssk.) Stapf,Fodder;Forage,2,Agriculture,CABI-ISC,1903,GBIF
+338,Brachiaria ramosa (L.) Stapf,,,,,,
+339,Brachiaria villosa (Lam.) A.Camus,,,,,1984,GBIF
+341,Brachychiton discolor F.Muell.,,,,,,
+345,Brassica juncea (L.) Czern.,Cultivation,2,Agriculture,CABI-ISC,1896,GBIF
+349,Brassica rapa L.,"Cultivation, Escape from confinement, Food, Forage, Horticulture, Medicinal, Ornamental, Research, Hitchhiker, Habitat restoration, Preservation","1,2,4",Agriculture;Live food;Horticulture;Ornamental purpose other than horticulture;Research;Hitchhikers;Landscape improvement in the wild;Introduction for conservation purposes,CABI-ISC,1856,GBIF
+350,Brassica tournefortii Gouan,Accidental,,,,,
+351,Brexia madagascariensis (Lam.) Thouars ex Ker Gawl.,,,,,,
+352,Breynia disticha J.R.Forst. & G.Forst.,Ornamental;Hedge Plant,2,Ornamental purpose other than horticulture;Other escape from confinement,CABI-ISC,,
+353,Briza maxima L.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1918,GBIF
+354,Briza minor L.,,,,,1939,GBIF
+355,Bromus arvensis L.,,,,,1930,GBIF
+356,Bromus catharticus Vahl,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1948,GBIF
+357,Bromus diandrus Roth,,,,,,
+358,Bromus inermis Leyss.,,,,,,
+359,Bromus tectorum L.,Seed Contaminant,3,Seed contaminant,CABI-ISC,1856,GBIF
+361,Broussonetia papyrifera (L.) L'Hér. ex Vent.,Agroforestry,2,Agriculture;Forestry,"Book (Kohli, R., et al. 2012. Plant invasion in India: An overview. - In: Bhatt, J. R., et al. (eds.), Invasive alien plants: an ecological appraisal for the Indian subcontinent. CABI, pp. 1-9.)",1957,GBIF
+363,Browallia speciosa Hook.,,,,,,
+369,Brugmansia suaveolens (Willd.) Sweet,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1926,GBIF
+370,Brugmansia versicolor Lagerh.,,,,,2013,GBIF
+371,Brunfelsia americana L.,,,,,1830,GBIF
+373,Brunfelsia grandiflora D.Don,,,,,,
+376,Brunfelsia undulata Sw.,,,,,,
+378,Brya ebenus (L.) DC.,,,,,2014,GBIF
+380,Bryophyllum fedtschenkoi (Raym.-Hamet & H.Perrier) Lauz.-March.,,,,,,
+381,Bryophyllum pinnatum (Lam.) Oken,Medicinal,1,Release in nature for use,CABI-ISC,1899,GBIF
+383,Buddleja davidii Franch.,Cultivation,2,Agriculture,CABI-ISC,1979,GBIF
+384,Buddleja lindleyana Fortune,,,,,,
+387,Butia yatay (Mart.) Becc.,,,,,,
+388,Butomus umbellatus L.,,,,,1856,GBIF
+389,Buxus sempervirens L.,,,,,1855,GBIF
+390,Byrsonima verbascifolia (L.) DC.,,,,,2019,GBIF
+391,Cabomba caroliniana A.Gray,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,,
+392,Cabomba furcata Schult. & Schult.f.,,,,,,
+395,Caesalpinia gilliesii (Hook.) D.Dietr.,,,,,1931,GBIF
+401,Caladium bicolor (Aiton) Vent.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,2002,GBIF
+403,Calanthe striata R.Br. ex Lindl.,,,,,,
+404,Calathea ornata (Linden) Körn.,,,,,,
+405,Calathea zebrina (Sims) Lindl.,,,,,,
+406,Calceolaria mexicana Benth.,,,,,1956,GBIF
+407,Calceolaria tripartita Ruiz & Pav.,,,,,1869,GBIF
+408,Calendula officinalis L.,,,,,1856,GBIF
+409,Callaeum macropterum (DC.) D.M.Johnson,,,,,,
+413,Calliandra inermis (L.) Druce,,,,,,
+414,Calliandra surinamensis Benth.,,,,,2017,GBIF
+415,Calliandra tergemina (L.) Benth.,,,,,2011,GBIF
+417,Callisia repens (Jacq.) L.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,,
+419,Callistemon citrinus (Curtis) Skeels,,,,,2004,GBIF
+424,Callistemon salignus (Sm.) Colv. ex Sweet,,,,,,
+425,Callistemon viminalis (Sol. ex Gaertn.) G.Don,,,,,2000,GBIF
+428,Callitris rhomboidea R.Br. ex Rich. & A.Rich.,,,,,1953,GBIF
+429,Calluna vulgaris (L.) Hull,,,,,,
+431,Calopogonium mucunoides Desv.,,,,,1984,GBIF
+432,Calotropis gigantea (L.) Dryand.,Ornamental;Medicinal,"1,2",Ornamental purpose other than horticulture;Release in nature for use,CABI-ISC,1966,GBIF
+433,Calotropis procera (Aiton) Dryand.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1824,GAFRD
+435,Calyptocarpus vialis Less.,,,,,2011,GBIF
+437,Camellia sinensis (L.) Kuntze,,,,,1841,GBIF
+438,Campanula drabifolia Sm.,,,,,,
+439,Campanula medium L.,,,,,,
+440,Campanula rapunculoides L.,,,,,,
+444,Canarium vulgare Leenh.,,,,,,
+445,Canavalia africana Dunn,,,,,,
+450,Cannabis sativa L.,Non-Food Crop Cultivation,2,Agriculture,CABI-ISC,1852,GBIF
+451,Canscora diffusa (Vahl) R.Br. ex Roem. & Schult.,,,,,1799,GBIF
+452,Capsella bursa-pastoris (L.) Medik.,,,,,1847,GBIF
+456,Cardamine africana L.,,,,,1978,GBIF
+457,Cardamine flexuosa With.,,,,,1882,GBIF
+458,Cardamine hirsuta L.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1843,GBIF
+459,Cardamine trichocarpa Hochst. ex A.Rich.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1978,GBIF
+460,Cardiospermum halicacabum L.,Ornamental;Medicinal,"1,2",Ornamental purpose other than horticulture;Release in nature for use,CABI-ISC,1818,GBIF
+461,Carduus edelbergii Rech.f.,,,,,1847,GBIF
+462,Carduus nutans L.,Commodity/Seed Contaminant,3,Seed contaminant;Transportation of habitat material,CABI-ISC,1920,GBIF
+463,Carex diandra Schrank,,,,,,
+464,Carex diluta M.Bieb.,,,,,,
+470,Carpesium abrotanoides L.,,,,,1838,GBIF
+471,Carthamus lanatus L.,,,,,1965,GBIF
+472,Carthamus oxyacantha M.Bieb.,,,,,1928,GBIF
+473,Carthamus oxyacanthus M.Bieb.,,,,,1928,GBIF
+478,Cassia artemisioides DC.,,,,,,
+480,Cassia javanica L.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1949,GBIF
+482,Cassia renigera Benth.,,,,,1966,GBIF
+483,Cassytha filiformis L.,Therapeutic; Plant Contaminant,"1,2,3",Release in nature for use;Ornamental purpose other than horticulture;Seed contaminant;Contaminant on plants,CABI-ISC,1882,GBIF
+484,Castanea crenata Siebold & Zucc.,,,,,1933,GBIF
+486,Castanospermum australe A.Cunn. & C.Fraser,,,,,1857,GBIF
+488,Casuarina equisetifolia L.,Plantation,2,Agriculture,CABI-ISC,1867,GBIF
+489,Casuarina glauca Sieber ex Spreng.,Timber; Fuel; Fodder; Soil Conversation,"1,2",Forestry;Agriculture;Introduction for conservation purposes,CABI-ISC,,
+490,Catalpa bignonioides Walter,,,,,,
+492,Catha edulis (Vahl) Endl.,,,,,,
+493,Catharanthus pusillus (Murray) G.Don,Ornamental,2,Ornamental purpose other than horticulture,"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1863,GBIF
+494,Catharanthus roseus (L.) G.Don,Ornamental;Medicinal,"1,2",Ornamental purpose other than horticulture;Release in nature for use,CABI-ISC,1856,GBIF
+499,Celosia argentea L.,Food,2,Live food,"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1836,GBIF
+500,Celtis australis L.,,,,,1890,GBIF
+501,Celtis sinensis Pers.,,,,,,
+502,Cenchrus clandestinus (Hochst. ex Chiov.) Morrone,,,,,1996,GBIF
+503,Cenchrus echinatus L.,,,,,2002,GBIF
+504,Centaurea calcitrapa L.,,,,,2019,GBIF
+505,Centaurea iberica Trevir. ex Spreng.,,,,,1848,GBIF
+506,Centaurea melitensis L.,Accidental,,,,,
+507,Centratherum punctatum Cass.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1978,GBIF
+509,Centrosema molle Benth.,,,,,1990,GBIF
+511,Centrosema pubescens Benth.,,,,,1959,GBIF
+512,Centrosema virginianum (L.) Benth.,,,,,,
+513,Centrostachys aquatica (R.Br.) Moq.,,,,,,
+515,Cerastium glomeratum Thuill.,,,,,1877,GBIF
+517,Ceratocephalus falcatus (L.) Pers.,,,,,,
+519,Ceratophyllum demersum L.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1798,GBIF
+520,Ceratotheca triloba (Bernh.) Hook.f.,,,,,,
+521,Cereus fernambucensis Lem.,,,,,1881,GBIF
+522,Cereus forbesii C.F.Först.,,,,,,
+523,Cereus hexagonus (L.) Mill.,,,,,,
+524,Cereus hildmannianus K.Schum.,,,,,,
+525,Cereus repandus Haw.,,,,,1968,GBIF
+526,Cestrum aurantiacum Lindl.,Fencing;Ornament,"1,2",Ornamental purpose other than horticulture;Other escape from confinement,CABI-ISC,1937,GBIF
+527,Cestrum corymbosum Schltdl.,,,,,,
+528,Cestrum diurnum L.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1978,GBIF
+529,Cestrum elegans (Brongn. ex Neumann) Schltdl.,Fencing;Ornament,"1,2",Ornamental purpose other than horticulture;Other escape from confinement,CABI-ISC,1868,GBIF
+530,Cestrum fasciculatum (Schltdl.) Miers,,,,,1937,GBIF
+531,Cestrum nocturnum L.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1845,GAFRD
+534,Chamaecrista absus (L.) H.S.Irwin & Barneby,,,,,1903,GBIF
+535,Chamaecrista pumila (Lam.) K.Larsen,,,,,1932,GBIF
+536,Chamaecrista rotundifolia (Pers.) Greene,,,,,,
+538,Chenopodium album L.,Fodder,2,Agriculture,"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1848,GBIF
+539,Chenopodium foliosum Asch.,,,,,1838,GBIF
+540,Chenopodium murale L.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1856,GBIF
+541,Chenopodium opulifolium Schrad. ex W.D.J.Koch & Ziz,,,,,1933,GBIF
+544,Chionochloa conspicua (G.Forst.) Zotov,,,,,,
+545,Chloris barbata Sw.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1856,GBIF
+546,Chloris gayana Kunth,,,,,,
+547,Chloris pycnothrix Trin.,,,,,,
+552,Christella dentata (Forssk.) Brownsey & Jermy,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1861,GBIF
+554,Chromolaena corymbosa (Aubl.) R.M.King & H.Rob.,,,,,1880,GBIF
+555,Chromolaena odorata (L.) R.M.King & H.Rob.,Ornamental,2,Ornamental purpose other than horticulture,"Book (Muniappan, R. and Bamba, J. 1999. Biological control of Chromolaena odorata: successes and failures. - In: Spencer, N. R. (ed.) Proceedings of the X international symposium on biological control of weeds, pp. 81-85.)",1840,"Book (Kohli, R. K., et al. 2008. Ecological status of some invasive plants of Shiwalik Himalayas in Northwestern India. - In: Kohli, R. K., et al. (eds.), Invasive Plants and Forest Ecosystems. CRC Press, pp. 143-155.)"
+556,Chrozophora plicata (Vahl) A.Juss. ex Spreng.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1898,GBIF
+557,Chrozophora rottleri (Geiseler) A.Juss. ex Spreng.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Singh, K., et al. 2010. State-level inventory of invasive alien plants, their source regions and use potential. - Curr. Sci. 99: 107-114.)",1826,GBIF
+558,Chrysanthemoides monilifera (L.) Norl.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,,
+560,Chrysobalanus icaco L.,Cultivation; Ornamental,2,Ornamental purpose other than horticulture;Agriculture,CABI-ISC,1960,GBIF
+563,Chrysothemis pulchella (Donn ex Sims) Decne.,,,,,2005,GBIF
+565,Cichorium endivia L.,Cultivation,2,Agriculture,CABI-ISC,1814,GBIF
+566,Cichorium intybus L.,,,,,1810,GBIF
+571,Cinnamomum camphora (L.) J.Presl,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1832,GAFRD
+572,Cinnamomum cassia (L.) J.Presl,,,,,1836,GBIF
+574,Cipura paludosa Aubl.,,,,,,
+575,Cirsium arvense (L.) Scop.,Seed Contaminant,3,Seed contaminant,CABI-ISC,1847,GBIF
+576,Cissampelos pareira L.,,,,,1835,GBIF
+577,Citharexylum spinosum L.,,,,,1815,GBIF
+578,Citrullus colocynthis (L.) Schrad.,,,,,,
+579,Citrullus lanatus (Thunb.) Matsum. & Nakai,,,,,,
+585,Cladium mariscus (L.) Pohl,,,,,1903,GBIF
+588,Clarkia unguiculata Lindl.,,,,,,
+590,Clematis flammula L.,,,,,,
+591,Clematis recta L.,,,,,,
+592,Clematis terniflora DC.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1968,GBIF
+593,Clematis vitalba L.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1836,GBIF
+594,Cleome chelidonii L.f.,,,,,1855,GBIF
+595,Cleome gynandra L.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1856,GBIF
+596,Cleome monophylla L.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",,
+597,Cleome rosea Vahl ex DC.,,,,,,
+598,Cleome rutidosperma DC.,Seed Contaminant;Weed In Nursery Materials,3,Seed contaminant;Contaminant of nursery material,CABI-ISC,,
+599,Cleome spinosa Jacq.,,,,,,
+600,Cleome viscosa L.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Singh, K., et al. 2010. State-level inventory of invasive alien plants, their source regions and use potential. - Curr. Sci. 99: 107-114.)",1836,GBIF
+601,Cleoserrata speciosa (Raf.) Iltis,,,,,1949,GBIF
+603,Clerodendrum capitatum (Willd.) Schumach. & Thonn.,,,,,,
+604,Clerodendrum chinense (Osbeck) Mabb.,Ornamental;Cultivation,2,Ornamental purpose other than horticulture;Agriculture,CABI-ISC,,
+606,Clerodendrum paniculatum L.,,,,,,
+609,Clerodendrum thomsoniae Balf.f.,Cultivation,2,Agriculture,CABI-ISC,2013,GBIF
+610,Clethra arborea Aiton,,,,,,
+611,Clianthus puniceus (G.Don) Lindl.,,,,,,
+612,Clidemia hirta (L.) D.Don,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",,
+613,Clinanthus coccineus (Ruiz & Pav.) Meerow,,,,,,
+614,Clinopodium vulgare L.,,,,,1856,GBIF
+615,Clitoria ternatea L.,Ornamental;Cultivation,2,Ornamental purpose other than horticulture;Agriculture,CABI-ISC,1700,GBIF
+617,Cobaea scandens Cav.,,,,,,
+619,Coccothrinax barbadensis (Lodd. ex Mart.) Becc.,,,,,,
+620,Cocos nucifera L.,,,,,1837,GBIF
+626,Coix lacryma-jobi L.,Ornamental;Cultivation,2,Ornamental purpose other than horticulture;Agriculture,CABI-ISC,1777,GBIF
+629,Coldenia procumbens L.,,,,,1811,GBIF
+630,Colea colei (Bojer ex Hook.) M.L.Green,,,,,,
+632,Colletia spinosissima J.F.Gmel.,,,,,,
+633,Colocasia esculenta (L.) Schott,Ornamental;Cultivation,2,Ornamental purpose other than horticulture;Agriculture,CABI-ISC,1866,GBIF
+639,Combretum indicum (L.) DeFilipps,Ornamental; Hedge Plant,2,Ornamental purpose other than horticulture;Other escape from confinement,CABI-ISC,1836,GBIF
+640,Commelina virginica L.,,,,,,
+641,Commiphora gileadensis (L.) C.Chr.,,,,,,
+643,Congea velutina Wight,,,,,,
+645,Consolida regalis Gray,,,,,,
+646,Convolvulus arvensis L.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1804,GAFRD
+647,Conyza sumatrensis (S.F.Blake) Pruski & G.Sancho,Seed Contaminant,3,Seed contaminant,CABI-ISC,1947,GBIF
+648,Corchorus aestuans L.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1825,GBIF
+649,Corchorus capsularis L.,,,,,1843,GBIF
+650,Corchorus fascicularis Lam.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1845,GBIF
+651,Corchorus olitorius L.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",,
+652,Corchorus tridens L.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1887,GBIF
+653,Corchorus trilocularis L.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",,
+656,Cordia cylindrostachya (Ruiz & Pav.) Roem. & Schult.,,,,,,
+659,Cordyline australis Hook.f.,,,,,,
+660,Cordyline fruticosa (L.) A.Chev.,"Crop Production, Ornamental, Escape from confinement, Landscape improvement, Medicinal use","1,2",Agriculture;Ornamental purpose other than horticulture;Landscape improvement in the wild;Release in nature for use,CABI-ISC,1951,GBIF
+661,Cordyline pumilio Hook.f.,,,,,,
+662,Coreopsis grandiflora Hogg ex Sweet,,,,,,
+666,Coriandrum sativum L.,"Crop production, Ornamental, Horticulture, Escape from confinement, Food, Medicinal use, Botanical garden","1,2",Agriculture;Ornamental purpose other than horticulture;Horticulture;Release in nature for use;Botanical garden,CABI-ISC,1832,GAFRD
+667,Cortaderia selloana (Schult. & Schult.f.) Asch. & Graebn.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1987,GBIF
+669,Corymbia citriodora (Hook.) K.D.Hill & L.A.S.Johnson,Cultivation,2,Agriculture,CABI-ISC,1964,GBIF
+672,Corymbia maculata (Hook.) K.D.Hill & L.A.S.Johnson,,,,,,
+675,Cosmos bipinnatus Cav.,,,,,1845,GAFRD
+676,Cosmos sulphureus Cav.,Cultivation,2,Agriculture,CABI-ISC,,
+677,Costus erythrophyllus Loes.,,,,,1983,GBIF
+678,Costus malortieanus H.Wendl.,,,,,,
+679,Cotoneaster transens G.Klotz,,,,,,
+680,Cotula australis (Sieber ex Spreng.) Hook.f.,,,,,,
+682,Crassocephalum crepidioides (Benth.) S.Moore,Forage,2,Agriculture,CABI-ISC,,
+683,Crassocephalum vitellinum (Benth.) S.Moore,,,,,2020,GBIF
+684,Crassula coccinea L.,,,,,,
+685,Crassula multicava Lem.,,,,,2006,GBIF
+686,Crataegus monogyna Jacq.,Plantation,2,Agriculture,CABI-ISC,1930,GBIF
+687,Craterostigma plantagineum Hochst.,,,,,,
+688,Crepis sancta (L.) Bornm.,,,,,1933,GBIF
+689,Crescentia alata Kunth,,,,,2017,GBIF
+691,Crinum moorei Hook.f.,,,,,,
+692,Crocosmia pottsii (Baker) N.E.Br.,,,,,,
+694,Crossostephium artemisioides Less.,,,,,,
+696,Crotalaria goreensis Guill. & Perr.,,,,,2010,GBIF
+697,Crotalaria incana L.,,,,,1836,GBIF
+698,Crotalaria juncea L.,,,,,1813,GBIF
+699,Crotalaria medicaginea Lam.,,,,,1796,GBIF
+700,Crotalaria micans Link,,,,,,
+701,Crotalaria pallida Aiton,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1849,GBIF
+703,Croton bonplandianus Baill.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Singh, K., et al. 2010. State-level inventory of invasive alien plants, their source regions and use potential. - Curr. Sci. 99: 107-114.)",1897,GAFRD
+705,Croton hirtus L'Hér.,,,,,2014,GBIF
+707,Cryosophila nana (Kunth) Blume,,,,,,
+708,Cryptanthus zonatus (Vis.) Beer,,,,,,
+710,Cryptostegia grandiflora Roxb. ex R.Br.,"Ornamental, Rubber Production",2,Ornamental purpose other than horticulture;Agriculture,CABI-ISC,1849,GBIF
+711,Cryptostegia madagascariensis Bojer ex Decne.,"Ornamental, Rubber Production",2,Ornamental purpose other than horticulture;Agriculture,CABI-ISC,,
+718,Cuphea bustamanta Lex.,,,,,,
+719,Cuphea hyssopifolia Kunth,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,2011,GBIF
+720,Cuphea ignea A.DC.,,,,,1967,GBIF
+721,Cuphea lanceolata W.T.Aiton,,,,,,
+722,Cuphea llavea Lex.,,,,,,
+723,Cuphea melvilla Lindl.,,,,,,
+724,Cuphea micropetala Kunth,,,,,,
+726,Cupressus arizonica Greene,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,,
+728,Cupressus goveniana Gordon,,,,,,
+731,Curcuma zanthorrhiza Roxb.,,,,,1902,GBIF
+732,Cuscuta campestris Yunck.,Seed Contaminant,3,Seed contaminant,CABI-ISC,,
+733,Cuscuta chinensis Lam.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1854,GBIF
+734,Cuscuta pentagona Engelm.,,,,,1979,GBIF
+735,Cuscuta planiflora Ten.,,,,,1830,GBIF
+737,Cyanus segetum Hill,,,,,,
+738,Cycas revoluta Thunb.,,,,,,
+740,Cyclanthus bipartitus Poit. ex A.Rich.,,,,,,
+741,Cyclospermum leptophyllum (Pers.) Sprague,,,,,,
+742,Cylindropuntia ramosissima (Engelm.) F.M.Knuth,,,,,,
+743,"Cymbalaria muralis P.Gaertn., B.Mey. & Scherb.",,,,,,
+744,Cymbopogon citratus (DC.) Stapf,Culinary; Medicinal,"1,2",Other escape from confinement;Release in nature for use,CABI-ISC,,
+746,Cymbopogon winterianus Jowitt ex Bor,,,,,2016,GBIF
+747,Cynara cardunculus L.,Cultivation; Food; Horticulture,"1,2",Agriculture;Live food;Horticulture,CABI-ISC,2012,GBIF
+748,Cynodon dactylon (L.) Pers.,,,,,1808,GBIF
+749,Cynodon plectostachyus (K.Schum.) Pilg.,Cultivation,2,Agriculture,CABI-ISC,,
+751,Cynometra cauliflora L.,,,,,,
+752,Cyperus alopecuroides Rottb.,,,,,,
+753,Cyperus alternifolius L.,,,,,2020,GBIF
+754,Cyperus arenarius Retz.,,,,,,
+755,Cyperus cruentus Rottb.,,,,,1855,GBIF
+756,Cyperus difformis L.,Seed Contaminant,3,Seed contaminant,CABI-ISC,1834,GBIF
+757,Cyperus dubius Rottb.,,,,,,
+758,Cyperus esculentus L.,Cultivation,2,Agriculture,CABI-ISC,1843,GBIF
+759,Cyperus fuscus L.,,,,,1856,GBIF
+760,Cyperus glomeratus L.,,,,,,
+761,Cyperus hamulosus M.Bieb.,,,,,,
+762,Cyperus involucratus Rottb.,,,,,,
+763,Cyperus iria L.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1834,GBIF
+764,Cyperus longus L.,,,,,1869,GBIF
+765,Cyperus michelianus (L.) Delile,,,,,,
+766,Cyperus papyrus L.,Ornamental;Paper-Making;Food;Medicine,"1,2",Ornamental purpose other than horticulture;Release in nature for use;Live food;Other escape from confinement,CABI-ISC,,
+767,Cyperus prolifer Lam.,,,,,,
+768,Cyperus rotundus L.,Food; Medicinal; Perfume,"1,2",Live food;Other escape from confinement;Release in nature for use,CABI-ISC,1696,GBIF
+769,Cyperus sphacelatus Rottb.,,,,,1908,GBIF
+770,Cyperus surinamensis Rottb.,,,,,,
+771,Cyrtostachys renda Blume,,,,,,
+772,Cytisus hirsutus L.,,,,,,
+773,Cytisus multiflorus (L'Her.) Sweet,,,,,,
+774,Cytisus proliferus L.f.,,,,,,
+775,Cytisus scoparius (L.) Link,Ornamental,2,Ornamental purpose other than horticulture,"Book (Hiremath, A. J. and Sundaram, B. 2013. Invasive plant species in Indian protected areas: conserving biodiversity in cultural landscapes. - In: Foxcroft, L. C., et al. (eds.), Plant invasions in protected areas. Springer Netherlands, pp. 241-266., Hiremath and Sundaram 2013)",,
+776,Daboecia cantabrica (Huds.) K.Koch,,,,,,
+777,Dactyliandra welwitschii Hook.f.,,,,,1962,GBIF
+778,Dactylis glomerata L.,Crop Production,2,Agriculture,CABI-ISC,1847,GBIF
+779,Dactyloctenium aegyptium (L.) Willd.,Seed Contaminant,3,Seed contaminant,CABI-ISC,1847,GBIF
+780,Dactyloctenium australe Steud.,,,,,,
+781,Dactyloctenium scindicum Boiss.,,,,,1889,GBIF
+782,Dahlia coccinea Cav.,,,,,1949,GBIF
+783,Dahlia imperialis Roezl ex Ortgies,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,2012,GBIF
+784,Dahlia pinnata Cav.,,,,,1927,GBIF
+786,Dalbergia melanoxylon Guill. & Perr.,,,,,2018,GBIF
+787,Dalechampia tamifolia Lam.,,,,,,
+788,Daphnopsis anomala (Kunth) Domke,,,,,,
+789,Datura ferox L.,Seed Contaminant,3,Seed contaminant,CABI-ISC,1809,GBIF
+790,Datura inoxia Mill.,Seed Contaminant,3,Seed contaminant,CABI-ISC,1832,GAFRD
+791,Datura metel L.,Seed Contaminant,3,Seed contaminant,CABI-ISC,1813,GBIF
+792,Datura quercifolia Kunth,,,,,,
+793,Datura stramonium L.,Seed Contaminant,3,Seed contaminant,CABI-ISC,1856,GBIF
+794,Daucus carota L.,Accidental,,,,1832,GAFRD
+795,Deeringia amaranthoides (Lam.) Merr.,,,,,1785,GBIF
+796,Delairea odorata Lem.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,,
+798,Delonix regia (Hook.) Raf.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1828,GBIF
+799,Delphinium elatum L.,,,,,1990,GBIF
+800,Dendrocalamus giganteus Munro,,,,,1810,GBIF
+803,Dendrocalamus strictus (Roxb.) Nees,Plantation,2,Agriculture,CABI-ISC,1851,GBIF
+804,Dentella repens (L.) J.R.Forst. & G.Forst.,,,,,1777,GBIF
+805,Desmanthus virgatus (L.) Willd.,,,,,1866,GBIF
+806,Desmodium microphyllum (Thunb.) DC.,,,,,1821,GBIF
+807,Desmodium neomexicanum A.Gray,,,,,,
+808,Desmodium scorpiurus (Sw.) Desv.,,,,,,
+809,Desmodium tortuosum (Sw.) DC.,,,,,,
+810,Desmodium triflorum (L.) DC.,,,,,1831,GBIF
+811,Desmodium uncinatum (Jacq.) DC.,Nitrogen-Fixation; Fodder; Ground Cover,"1,2",Landscape improvement in the wild;Agriculture,CABI-ISC,,
+815,Dianella tasmanica Hook.f.,,,,,,
+816,Dianthus barbatus L.,,,,,1860,GBIF
+817,Dianthus caryophyllus L.,,,,,1990,GBIF
+818,Dianthus chinensis L.,,,,,1812,GBIF
+819,Dicliptera heterostegia Nees,,,,,,
+820,Dicliptera paniculata (Forssk.) I.Darbysh.,,,,,1802,GBIF
+821,Dicoma incana (Baker) O.Hoffm.,,,,,,
+822,Dicoma tomentosa Cass.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1879,GBIF
+823,Dictyosperma album (Bory) Scheff.,,,,,,
+824,Dieffenbachia seguine (Jacq.) Schott,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,,
+825,Dierama pulcherrimum (Hook.f.) Baker,,,,,,
+826,Dietes iridioides (L.) Sweet ex Klatt,,,,,,
+827,Digera muricata (L.) Mart.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1777,GBIF
+828,Digitalis grandiflora Mill.,,,,,1956,GBIF
+829,Digitalis purpurea L.,,,,,1937,GBIF
+830,Digitaria ciliaris (Retz.) Koeler,,,,,1933,GBIF
+831,Digitaria eriantha Steud.,Fodder;Forage,2,Agriculture,CABI-ISC,,
+832,Digitaria longiflora (Retz.) Pers.,Fodder,2,Agriculture,CABI-ISC,1794,GBIF
+833,Digitaria sanguinalis (L.) Scop.,,,,,1911,GBIF
+834,Dignathia hirtella Stapf,,,,,2013,GBIF
+837,Dillenia suffruticosa (Griff.) Martelli,,,,,2015,GBIF
+838,Dimeria ornithopoda Trin.,,,,,1836,GBIF
+839,Dimorphotheca pluvialis (L.) Moench,,,,,,
+841,Dinebra retroflexa (Vahl) Panz.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1779,GBIF
+842,Dioclea virgata (Rich.) Amshoff,,,,,,
+843,Diodella teres (Walter) Small,,,,,,
+845,Diospyros kaki L.f.,,,,,1952,GBIF
+846,Diplotaxis muralis (L.) DC.,,,,,,
+849,Dolichandra unguis-cati (L.) L.G.Lohmann,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,,
+850,Dolichandrone spathacea (L.f.) Seem.,,,,,1866,GBIF
+853,Dombeya mollis Hook.,,,,,,
+854,Dombeya platanifolia Bojer,,,,,,
+855,Dombeya spectabilis Bojer,,,,,2017,GBIF
+856,Dombeya tiliacea (Endl.) Planch.,,,,,,
+859,Dorstenia bahiensis Klotzsch ex Fisch. & C.A.Mey.,,,,,,
+860,Dorstenia contrajerva L.,,,,,,
+861,Dracaena draco (L.) L.,,,,,,
+865,Drymaria cordata (L.) Willd. ex Schult.,Fodder;Erosion Control; Seed contaminant,"1,2,3",Agriculture;Erosion control;Seed contaminant,CABI-ISC,1899,GBIF
+866,Drymaria villosa Schltdl. & Cham.,,,,,1970,GBIF
+869,Duranta erecta L.,Fencing;Ornament,2,Ornamental purpose other than horticulture;Other escape from confinement,CABI-ISC,1845,GAFRD
+871,Dypsis decaryi (Jum.) Beentje & J.Dransf.,"Ornamental, Horticulture, Landscape improvement","1,2",Ornamental purpose other than horticulture;Horticulture;Landscape improvement in the wild,CABI-ISC,2016,GBIF
+872,Dypsis lutescens (H.Wendl.) Beentje & J.Dransf.,"Escape from confinement, Ornamental",2,Ornamental purpose other than horticulture,CABI-ISC,1911,GBIF
+873,Dypsis madagascariensis (Becc.) Beentje & J.Dransf.,,,,,,
+874,Dysphania ambrosioides (L.) Mosyakin & Clemants,,,,,1902,GBIF
+875,Dysphania botrys (L.) Mosyakin & Clemants,,,,,1847,GBIF
+876,Dysphania carinata (R.Br.) Mosyakin & Clemants,,,,,,
+877,Dysphania pumilio (R.Br.) Mosyakin & Clemants,,,,,,
+878,Dyssodia tenuiloba (DC.) B.L.Rob.,,,,,,
+879,Echeveria elegans Rose,,,,,,
+880,Echinochloa colona (L.) Link,Fodder;Forage,2,Agriculture,CABI-ISC,1702,GBIF
+881,Echinochloa crus-galli (L.) P.Beauv.,Fodder;Forage,2,Agriculture,CABI-ISC,1856,GBIF
+882,Echinochloa crus-pavonis (Kunth) Schult.,,,,,,
+883,Echinopsis pachanoi (Britton & Rose) Friedrich & G.D.Rowley,,,,,,
+885,Echium vulgare L.,,,,,,
+886,Eclipta prostrata (L.) L.,Seed Contaminant,3,Seed contaminant,CABI-ISC,1824,GAFRD
+887,Ehretia microphylla Lam.,,,,,,
+888,Ehrharta erecta Lam.,Cultivation,2,Agriculture,CABI-ISC,,
+889,Eichhornia crassipes (Mart.) Solms,Ornamental,2,Ornamental purpose other than horticulture;Other escape from confinement,"Book (Kohli, R., et al. 2012. Plant invasion in India: An overview. - In: Bhatt, J. R., et al. (eds.), Invasive alien plants: an ecological appraisal for the Indian subcontinent. CABI, pp. 1-9.)",1952,GBIF
+890,Elaeagnus umbellata Thunb.,Shelter; Erosion Control; Ornamental,"1,2",Erosion control;Ornamental purpose other than horticulture;Other escape from confinement,CABI-ISC,1881,GBIF
+892,Elatine triandra Schkuhr,,,,,1990,GBIF
+893,Eleocharis acicularis (L.) Roem. & Schult.,,,,,1917,GBIF
+894,Eleocharis atropurpurea (Retz.) J.Presl & C.Presl,,,,,1863,GBIF
+895,Eleocharis parishii Britton,,,,,,
+896,Eleocharis quinqueflora (Hartmann) O.Schwarz,,,,,1847,GBIF
+897,Elephantopus scaber L.,,,,,1836,GBIF
+899,Eleutheranthera ruderalis (Sw.) Sch.Bip.,,,,,,
+900,Eleutherine bulbosa (Mill.) Urb.,,,,,,
+901,Elodea canadensis Michx.,Ornamental Aquarium Species,2,Aquarium species,CABI-ISC,,
+902,Emex australis Steinh.,Transport ,4,"Organic packing material, in particular wood packaging",CABI-ISC,1838,GAFRD
+903,Emex spinosa (L.) Campd.,Accidental,,,,1984,GAFRD
+904,Emilia coccinea (Sims) G.Don,"Escape from confinement, Horticulture, Ornamental, Medicinal, Forage","1,2",Agriculture;Ornamental purpose other than horticulture;Horticulture;Release in nature for use,CABI-ISC,1855,GBIF
+905,Emilia fosbergii Nicolson,"Ornamental, Medicinal","1,2",Release in nature for use;Ornamental purpose other than horticulture,CABI-ISC,1855,GBIF
+906,Emilia sonchifolia (L.) DC. ex DC.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",,
+907,Enneapogon persicus Boiss.,,,,,1795,GBIF
+908,Ensete ventricosum (Welw.) Cheesman,,,,,,
+911,Epidendrum radicans Pav. ex Lindl.,,,,,2019,GBIF
+912,Epiphyllum hookeri Haw.,,,,,,
+913,Epiphyllum macropterum (Lem.) Britton & Rose,,,,,,
+914,Epiphyllum oxypetalum (DC.) Haw.,,,,,2010,GBIF
+916,Epipremnum pinnatum (L.) Engl.,Ornamental,2,Ornamental purpose other than horticulture;Other escape from confinement,CABI-ISC,1827,GBIF
+917,Episcia cupreata (Hook.) Hanst.,,,,,,
+918,Episcia reptans Mart.,,,,,,
+919,Eragrostis amabilis (L.) Wight & Arn.,Ornamental; Lawn/Turf,"1,2",Ornamental purpose other than horticulture;Landscape improvement in the wild,CABI-ISC,,
+920,Eragrostis atrovirens (Desf.) Trin. ex Steud.,Pasture Grass,1,Landscape improvement in the wild,CABI-ISC,1776,GBIF
+921,Eragrostis cilianensis (All.) Janch.,,,,,1844,GBIF
+922,Eragrostis curvula (Schrad.) Nees,,,,,2013,GBIF
+923,Eragrostis papposa (Desf. ex Roem. & Schult.) Steud.,,,,,1974,GBIF
+924,Eragrostis pilosa (L.) P.Beauv.,Seed Contaminant; Commodity Contaminat; Transport,"3,4",Seed contaminant;Transportation of habitat material;Organic packing material,CABI-ISC,1776,GBIF
+925,Eragrostis superba Peyr.,,,,,,
+926,Eragrostis tef (Zucc.) Trotter,,,,,1889,GBIF
+928,Ercilla spicata (Vertero) Moq.,,,,,,
+929,Erechtites valerianifolia (Link ex Wolf) Less. ex DC.,,,,,,
+930,Eremochloa ophiuroides (Munro) Hack.,Lawn Grass,1,Landscape improvement in the wild,CABI-ISC,,
+931,Erica arborea L.,,,,,,
+932,Erica caffra L.,,,,,,
+934,Erigeron annuus (L.) Pers.,,,,,1949,GBIF
+935,Erigeron bonariensis L.,Seed Contaminant,3,Seed contaminant,CABI-ISC,1886,GBIF
+936,Erigeron canadensis L.,Seed Contaminant,3,Seed contaminant,CABI-ISC,1885,GBIF
+937,Erigeron floribundus (Kunth) Sch.Bip.,,,,,1969,GBIF
+938,Erigeron karvinskianus DC.,,,,,1946,GAFRD
+939,Erigeron sublyratus Roxb. ex DC.,,,,,,
+940,Erigeron sumatrensis Retz.,,,,,1947,GBIF
+942,Eriocaulon cinereum R.Br.,,,,,1909,GBIF
+943,Eriochloa fatmensis (Hochst. & Steud.) Clayton,,,,,,
+944,Erodium manescavi Coss.,,,,,,
+945,Erodium moschatum (L.) L'Hér.,,,,,,
+946,Erophila verna (L.) DC.,,,,,,
+947,Eruca vesicaria (L.) Cav.,,,,,1936,GBIF
+948,Eryngium foetidum L.,,,,,1949,GBIF
+951,Erythrina herbacea L.,,,,,,
+953,Escallonia bifida Link & Otto,,,,,,
+955,Escallonia rubra (Ruiz & Pav.) Pers.,,,,,,
+956,Eschscholzia californica Cham.,,,,,1990,GBIF
+957,Etlingera elatior (Jack) R.M.Sm.,Ornamental,2,Ornamental purpose other than horticulture;Other escape from confinement,CABI-ISC,2005,GBIF
+958,Eucalyptus alba Reinw. ex Blume,,,,,1922,GBIF
+959,Eucalyptus ambigua A.Cunn. ex DC.,,,,,,
+960,Eucalyptus amygdalina Labill.,,,,,1969,GBIF
+961,Eucalyptus baxteri (Benth.) J.M.Black,,,,,,
+963,Eucalyptus blakelyi Maiden,,,,,,
+964,Eucalyptus bosistoana F.Muell.,,,,,,
+966,Eucalyptus bridgesiana F.Muell. ex R.T.Baker,,,,,,
+968,Eucalyptus camaldulensis Dehnh.,Shade;Shelter,2,Other escape from confinement,CABI-ISC,1924,GBIF
+969,Eucalyptus cephalocarpa Blakely,,,,,,
+970,Eucalyptus cladocalyx F.Muell.,,,,,,
+971,Eucalyptus crebra F.Muell.,,,,,1910,GBIF
+972,Eucalyptus cypellocarpa L.A.S.Johnson,,,,,,
+974,Eucalyptus diversicolor F.Muell.,,,,,1952,GBIF
+976,Eucalyptus elata Dehnh.,,,,,,
+977,Eucalyptus eugenioides Sieber ex Spreng.,,,,,,
+978,Eucalyptus globulus Labill.,Plantation (Pulpwood),2,Agriculture,CABI-ISC,1931,GBIF
+980,Eucalyptus leucoxylon F.Muell.,,,,,,
+982,Eucalyptus macarthurii H.Deane & Maiden,,,,,,
+983,Eucalyptus megacornuta C.A.Gardner,,,,,,
+984,Eucalyptus melliodora A.Cunn. ex Schauer,,,,,,
+987,Eucalyptus moluccana Wall. ex Roxb.,,,,,,
+989,Eucalyptus ovata Labill.,,,,,,
+991,Eucalyptus pauciflora Sieber ex Spreng.,,,,,,
+992,Eucalyptus pilularis Sm.,,,,,,
+993,Eucalyptus piperita Sm.,,,,,,
+994,Eucalyptus polyanthemos Schauer,,,,,,
+997,Eucalyptus racemosa Cav.,,,,,,
+1002,Eucalyptus rummeryi Maiden,,,,,,
+1003,Eucalyptus saligna Sm.,,,,,1912,GBIF
+1004,Eucalyptus siderophloia Benth.,,,,,,
+1007,Eucalyptus staigeriana F.Muell. ex F.M.Bailey,,,,,1903,GBIF
+1010,Eucalyptus whitei Maiden & Blakely,,,,,,
+1011,Eucomis autumnalis (Mill.) Chitt.,,,,,,
+1012,Eucomis comosa (Houtt.) Wehrh.,,,,,,
+1013,Eugenia uniflora L.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,,
+1014,Euonymus japonicus Thunb.,"Escape from confinement, Hedges, Horticulture, Landscape improvement, Ornamental","1,2",Landscape improvement in the wild;Horticulture;Ornamental purpose other than horticulture,CABI-ISC,1857,GBIF
+1015,Eupatorium cannabinum L.,,,,,1942,GBIF
+1016,Eupatorium capillifolium (Lam.) Small ex Porter & Britton,,,,,,
+1017,Euphorbia chamaesyce L.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",,
+1018,Euphorbia cotinifolia L.,,,,,,
+1019,Euphorbia cyathophora Murray,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1978,GBIF
+1020,Euphorbia graminea Jacq.,,,,,,
+1021,Euphorbia grandicornis Goebel ex N.E.Br.,,,,,,
+1022,Euphorbia helioscopia L.,,,,,1848,GBIF
+1023,Euphorbia heterophylla L.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1916,GBIF
+1024,Euphorbia hirta L.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1828,GBIF
+1025,Euphorbia hispida Boiss.,,,,,1874,GBIF
+1026,Euphorbia hypericifolia L.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1838,GBIF
+1027,Euphorbia hyssopifolia L.,,,,,,
+1028,Euphorbia indica Lam.,,,,,1843,GBIF
+1029,Euphorbia lacei Craib,,,,,,
+1031,Euphorbia marginata Pursh,,,,,,
+1032,Euphorbia mauritanica L.,,,,,,
+1034,Euphorbia peplus L.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",,
+1035,Euphorbia prostrata Aiton,,,,,1945,GBIF
+1036,Euphorbia pulcherrima Willd. ex Klotzsch,,,,,1845,GAFRD
+1037,Euphorbia serpens Kunth,,,,,1965,GBIF
+1038,Euphorbia thymifolia L.,,,,,1832,GAFRD
+1039,Euphorbia tirucalli L.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1969,GBIF
+1040,Euphorbia tithymaloides L.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,2014,GBIF
+1041,Euphorbia umbellata (Pax) Bruyns,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1969,GBIF
+1042,Euryops pectinatus (L.) Cass.,,,,,,
+1043,Euterpe edulis Mart.,,,,,,
+1044,Evolvulus glomeratus Nees & C.Mart.,,,,,,
+1045,Evolvulus nummularius (L.) L.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1882,GBIF
+1047,Fagonia bruguieri DC.,,,,,1888,GBIF
+1048,Fagopyrum esculentum Moench,,,,,1818,GBIF
+1049,Fagus sylvatica L.,,,,,,
+1050,Falcataria moluccana (Miq.) Barneby & J.W.Grimes,Ornamental;Shade,2,Ornamental purpose other than horticulture;Other escape from confinement,CABI-ISC,,
+1051,Farfugium japonicum (L.) Kitam.,,,,,,
+1052,Farsetia heliophila Bunge ex Coss.,,,,,,
+1053,Felicia amelloides (L.) Voss,,,,,,
+1055,Felicia heterophylla (Cass.) Grau,,,,,,
+1056,Fernandoa adenophylla (Wall. ex G.Don) Steenis,,,,,1951,GBIF
+1059,Ficus auriculata Lour.,,,,,1987,GBIF
+1060,Ficus carica L.,Cultivation,2,Agriculture,CABI-ISC,,
+1062,Ficus palmata Forssk.,,,,,1813,GBIF
+1063,Ficus pumila L.,Cultivation,2,Agriculture,CABI-ISC,1893,GBIF
+1064,Ficus racemosa L.,,,,,1811,GBIF
+1066,Fimbristylis cymosa R.Br.,Ground Cover,1,Landscape improvement in the wild,CABI-ISC,1864,GBIF
+1067,Fimbristylis littoralis Gaudich.,,,,,1873,GBIF
+1069,Flaveria australasica Hook.,,,,,1964,GBIF
+1070,Flaveria bidentis (L.) Kuntze,,,,,,
+1071,Flaveria trinervia (Spreng.) C.Mohr,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Singh, K., et al. 2010. State-level inventory of invasive alien plants, their source regions and use potential. - Curr. Sci. 99: 107-114.)",1964,GBIF
+1074,Fragaria vesca L.,Cultivation,2,Agriculture,CABI-ISC,1808,GAFRD
+1076,Freesia refracta (Jacq.) Klatt,,,,,,
+1078,Fuchsia boliviana Carrière,,,,,2018,GBIF
+1079,Fuchsia fulgens Moc. & Sessé ex DC.,,,,,1937,GBIF
+1080,Fuchsia magellanica Lam.,,,,,,
+1081,Fuchsia paniculata Lindl.,,,,,,
+1082,Fuchsia regia (Vand. ex Vell.) Munz,,,,,,
+1083,Fumaria indica (Hausskn.) Pugsley,,,,,1931,GBIF
+1084,Fumaria officinalis L.,,,,,,
+1085,Funtumia africana (Benth.) Stapf,,,,,,
+1086,Furcraea foetida (L.) Haw.,Ornamental;Permaculture  ,2,Ornamental purpose other than horticulture;Agriculture,CABI-ISC,1969,GBIF
+1088,Gaillardia aristata Pursh,,,,,,
+1091,Galinsoga parviflora Cav.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1845,GAFRD
+1092,Galinsoga quadriradiata Ruiz & Pav.,Seed Contaminant,3,Seed contaminant,"Book (Rao, R. and Sagar, K. 2012. Invasive alien weeds of the Western Ghats: taxonomy and distribution. - In: Bhatt, J. R., et al. (eds.), Invasive alien plants: An ecological appraisal for the Indian subcontinent. CABI, pp. 139-161.)",1967,GBIF
+1093,Galium palustre L.,,,,,,
+1097,Garcinia madruno (Kunth) Hammel,,,,,2017,GBIF
+1100,Gardenia thunbergia Thunb.,,,,,,
+1101,Gardenia volkensii K.Schum.,,,,,,
+1102,Gazania linearis (Thunb.) Druce,,,,,,
+1105,Genista canariensis L.,Horticulture;Fodder;Agroforestry,2,Horticulture;Agriculture,CABI-ISC,,
+1106,Genista monspessulana (L.) L.A.S.Johnson,Horticulture;Fodder;Agroforestry,2,Horticulture;Agriculture,CABI-ISC,,
+1107,Gentiana quadrifaria Blume,,,,,1851,GBIF
+1113,Gisekia pharnaceoides L.,,,,,1969,GBIF
+1114,Gladiolus dalenii Van Geel,,,,,,
+1115,Gladiolus undulatus L.,,,,,,
+1116,Glandularia aristigera (S.Moore) Tronc.,,,,,,
+1117,Glandularia bipinnatifida (Schauer) Nutt.,,,,,1957,GBIF
+1118,Glandularia laciniata (L.) Schnack & Covas,,,,,,
+1120,Glebionis coronaria (L.) Cass. ex Spach,,,,,1933,GBIF
+1121,Glebionis segetum (L.) Fourr.,,,,,,
+1122,Gleditsia macracantha Desf.,,,,,1898,GBIF
+1125,Glinus oppositifolius (L.) Aug.DC.,,,,,1809,GBIF
+1126,Gliricidia sepium (Jacq.) Walp.,Shade,2,Other escape from confinement,CABI-ISC,1904,GBIF
+1127,Gloriosa superba L.,,,,,1835,GBIF
+1128,Glossocardia bosvallia (L.f.) DC.,,,,,1944,GBIF
+1129,Gloxinia perennis (L.) Druce,,,,,2013,GBIF
+1131,Gmelina asiatica L.,,,,,1835,GBIF
+1133,Gnaphalium coarctatum Willd.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",,
+1134,Gnaphalium pensylvanicum Willd.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1934,GBIF
+1135,Gnaphalium polycaulon Pers.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1909,GBIF
+1136,Gnaphalium purpureum L.,,,,,1956,GBIF
+1137,Gomphocarpus fruticosus (L.) W.T.Aiton,,,,,,
+1138,Gomphocarpus physocarpus E.Mey.,Fibre crop; Ornamental,2,Ornamental purpose other than horticulture;Agriculture,CABI-ISC,2013,GBIF
+1139,Gomphrena celosioides Mart.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1845,GAFRD
+1140,Gomphrena globosa L.,Cultivation,2,Agriculture,CABI-ISC,1839,GBIF
+1141,Gomphrena serrata L.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1945,GBIF
+1142,Goniocaulon indicum (Klein ex Willd.) Benth ex C.B.Clarke,,,,,1814,GBIF
+1146,Gossypium stocksii Mast.,,,,,1891,GBIF
+1147,Grangea maderaspatana (L.) Poir.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1810,GBIF
+1149,Grevillea banksii R.Br.,,,,,,
+1150,Grevillea bipinnatifida R.Br.,,,,,,
+1151,Grevillea hilliana F.Muell.,,,,,,
+1153,Grevillea speciosa (Knight) McGill.,,,,,,
+1157,Guizotia abyssinica (L.f.) Cass.,,,,,1810,GBIF
+1159,Gustavia gracillima Miers,,,,,,
+1162,Gymnocoronis spilanthoides (D.Don ex Hook. & Arn.) DC.,Acquatic Plant Trade,2,Aquarium species,CABI-ISC,,
+1163,Gynatrix pulchella (Willd.) Alef.,,,,,,
+1165,Gypsophila muralis L.,,,,,1940,GBIF
+1166,Gypsophila paniculata L.,Ornamental;Florist Crop,2,Ornamental purpose other than horticulture,CABI-ISC,,
+1167,Gyrinops walla Gaertn.,,,,,1976,GBIF
+1169,Habranthus tubispathus (L'Hér.) Traub,,,,,,
+1170,Hackelochloa granularis (L.) Kuntze,,,,,1869,GBIF
+1173,Hakea laurina R.Br.,,,,,,
+1174,Hakea salicifolia (Vent.) B.L.Burtt,,,,,,
+1175,Hakea sericea Schrad.,Ornamental;Hedge Plant,2,Ornamental purpose other than horticulture;Other escape from confinement,CABI-ISC,,
+1176,Halopyrum mucronatum (L.) Stapf,,,,,1977,GBIF
+1181,Handroanthus serratifolius (Vahl) S.O.Grose,,,,,,
+1182,Hardenbergia comptoniana (Andrews) Benth.,,,,,,
+1183,Harrisia bonplandii (Parm.) Britton & Rose,,,,,,
+1184,Harrisia pomanensis (F.A.C.Weber ex K.Schum.) Britton & Rose,,,,,,
+1186,Hedera helix L.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1885,GBIF
+1188,Helianthus annuus L.,Accidental,,,,1855,GBIF
+1189,Helianthus debilis Nutt.,,,,,,
+1190,Helianthus pauciflorus Nutt.,,,,,,
+1192,Helichrysum bracteatum (Venten.) Willd.,,,,,,
+1193,Heliconia angusta Vell.,,,,,,
+1194,Heliconia bihai (L.) L.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,,
+1195,Heliconia psittacorum L.f.,,,,,,
+1196,Heliconia rostrata Ruiz & Pav.,,,,,2001,GBIF
+1198,Heliotropium curassavicum L.,,,,,1852,GBIF
+1199,Heliotropium indicum L.,,,,,1847,GBIF
+1200,Heliotropium subulatum Hochst. ex DC.,,,,,,
+1201,Hemerocallis fulva (L.) L.,,,,,1850,GBIF
+1202,Hemerocallis lilioasphodelus L.,,,,,,
+1204,Herissantia crispa (L.) Brizicky,,,,,1795,GBIF
+1205,Herminium lanceum (Thunb. ex Sw.) Vuijk,,,,,1843,GBIF
+1206,Hesperis matronalis L.,,,,,,
+1211,Hibiscus cannabinus L.,,,,,1847,GBIF
+1214,Hibiscus micranthus L.f.,,,,,1774,GBIF
+1216,Hibiscus panduriformis Burm.f.,,,,,1794,GBIF
+1221,Hibiscus trionum L.,,,,,1856,GBIF
+1222,Hibiscus vitifolius L.,,,,,1847,GBIF
+1223,Hieracium crocatum Fr.,,,,,1874,GBIF
+1225,Hippeastrum reginae (L.) Herb.,,,,,,
+1228,Hippobroma longiflora (L.) G.Don,,,,,1980,GBIF
+1229,Hippuris vulgaris L.,,,,,1856,GBIF
+1233,Homalium ceylanicum (Gardner) Benth.,,,,,1969,GBIF
+1235,Hordeum vulgare L.,,,,,1806,GBIF
+1236,Hovenia dulcis Thunb.,Food; Medicinal; Perfume,"1,2",Live food;Other escape from confinement;Release in nature for use,CABI-ISC,,
+1237,Howea forsteriana (F.Muell.) Becc.,,,,,,
+1238,Hoya carnosa (L.f.) R.Br.,,,,,2019,GBIF
+1239,Humulus lupulus L.,,,,,1971,GBIF
+1241,Hydrangea macrophylla (Thunb.) Ser.,,,,,2012,GBIF
+1242,Hydrocharis dubia (Blume) Backer,,,,,1896,GBIF
+1243,Hymenaea verrucosa Gaertn.,,,,,1911,GBIF
+1244,Hymenocallis littoralis (Jacq.) Salisb.,,,,,2012,GBIF
+1245,Hymenosporum flavum F.Muell.,,,,,1988,GBIF
+1246,Hyophorbe amaricaulis Mart.,,,,,,
+1247,Hyophorbe verschaffeltii H.Wendl.,,,,,,
+1248,Hyoscyamus niger L.,Medicinal; Cultivation; Ornamental,"1,2",Ornamental purpose other than horticulture;Release in nature for use;Agriculture,CABI-ISC,1813,GBIF
+1249,Hypericum androsaemum L.,,,,,,
+1250,Hypericum monogynum L.,,,,,2017,GBIF
+1251,Hypericum patulum Thunb.,,,,,,
+1252,Hyphaene thebaica (L.) Mart.,,,,,,
+1253,Hypochaeris glabra L.,,,,,1870,GBIF
+1254,Hypochaeris radicata L.,Medicinal;Food;Accidental,"1,2",Release in nature for use;Agriculture,CABI-ISC,1949,GBIF
+1255,Hypoestes sanguinolenta (Van Houtte) Hook.f.,,,,,,
+1256,Hyptis capitata Jacq.,,,,,1880,GBIF
+1257,Hyptis pectinata (L.) Poit.,,,,,,
+1258,Hyptis suaveolens (L.) Poit.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1947,GBIF
+1259,Iberis amara L.,,,,,,
+1260,Iberis umbellata L.,,,,,,
+1261,Ilex aquifolium L.,,,,,,
+1262,Ilex cornuta Lindl. & Paxton,,,,,,
+1264,Illicium cambodianum Hance,,,,,,
+1265,Impatiens balsamina L.,Ornamental;Horticulture,2,Ornamental purpose other than horticulture;Horticulture,CABI-ISC,1830,GBIF
+1266,Impatiens repens Moon ex Wight,,,,,,
+1267,Impatiens walleriana Hook.f.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,2017,GBIF
+1268,Imperata cylindrica (L.) Raeusch.,Forage;Erosion Control,"1,2",Agriculture;Erosion control,CABI-ISC,1949,GBIF
+1269,Indigofera arrecta A.Rich.,,,,,,
+1270,Indigofera linnaei Ali,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1796,GBIF
+1271,Indigofera spicata Forssk.,Cover Crop,1,Landscape improvement in the wild,CABI-ISC,1945,GBIF
+1272,Indigofera trita L.f.,Ornamental; Forage; Groundcover; Medicinal,"1,2",Ornamental purpose other than horticulture;Agriculture;Landscape improvement in the wild;Release in nature for use,CABI-ISC,1834,GBIF
+1273,Iochroma cyaneum (Lindl.) M.L.Green,,,,,,
+1275,Ipomoea aquatica Forssk.,Crop production,2,Agriculture,CABI-ISC,1812,GBIF
+1277,Ipomoea asarifolia (Desr.) Roem. & Schult.,,,,,1903,GBIF
+1279,Ipomoea cairica (L.) Sweet,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1864,GBIF
+1280,Ipomoea carnea Jacq.,Ornamental,2,Ornamental purpose other than horticulture,"Book (Hiremath, A. J. and Sundaram, B. 2013. Invasive plant species in Indian protected areas: conserving biodiversity in cultural landscapes. - In: Foxcroft, L. C., et al. (eds.), Plant invasions in protected areas. Springer Netherlands, pp. 241-266., Hiremath and Sundaram 2013)",1802,GAFRD
+1281,Ipomoea coptica (L.) Roth ex Roem. & Schult.,,,,,2012,GBIF
+1282,Ipomoea eriocarpa R.Br.,Ornamental,2,Ornamental purpose other than horticulture,"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1810,GBIF
+1283,Ipomoea fistulosa Mart. ex Choisy,"Escape from confinement, Hedges, Horticulture, Medicinal, Ornamental","1,2",Release in nature for use;Horticulture;Ornamental purpose other than horticulture,CABI-ISC,,
+1284,Ipomoea grandifolia (Dammer) O'Donell,,,,,,
+1285,Ipomoea hederifolia L.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1839,GBIF
+1286,Ipomoea horsfalliae Hook.,,,,,2016,GBIF
+1287,Ipomoea indica (Burm.) Merr.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1949,GBIF
+1289,Ipomoea mauritiana Jacq.,,,,,1808,GBIF
+1290,Ipomoea muricata (L.) Jacq.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1810,GBIF
+1291,Ipomoea nil (L.) Roth,"Crop production, Escape from confinement, Horticulture, Ornamental, medicinal","1,2",Agriculture;Horticulture;Ornamental purpose other than horticulture;Release in nature for use,CABI-ISC,1810,GBIF
+1292,Ipomoea obscura (L.) Ker Gawl.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1811,GBIF
+1293,Ipomoea parasitica (Kunth) G.Don,,,,,1969,GBIF
+1294,Ipomoea pes-caprae (L.) R.Br.,,,,,1889,GBIF
+1295,Ipomoea pes-tigridis L.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1809,GBIF
+1296,Ipomoea purga (Wender.) Hayne,,,,,,
+1297,Ipomoea purpurea (L.) Roth,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1885,GBIF
+1298,Ipomoea quamoclit L.,Ornamental,2,Ornamental purpose other than horticulture,"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1836,GBIF
+1299,Ipomoea rubriflora O'Donell,,,,,,
+1300,Ipomoea tricolor Cav.,,,,,2014,GBIF
+1301,Ipomoea triloba L.,Seed Ccontaminant;Spice Contaminant,3,Seed contaminant;Food contaminant,CABI-ISC,1889,GBIF
+1303,Ipomoea wolcottiana Rose,,,,,,
+1305,Iris albicans Lange,,,,,,
+1306,Iris domestica (L.) Goldblatt & Mabb.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1832,GAFRD
+1307,Iris japonica Thunb.,,,,,2016,GBIF
+1308,Iris pallida Lam.,,,,,,
+1310,Iris reticulata M.Bieb.,,,,,,
+1311,Iris spuria L.,,,,,1876,GBIF
+1312,Iris tectorum Maxim.,,,,,,
+1313,Iris unguicularis Poir.,,,,,,
+1314,Iseilema laxum Hack.,,,,,1884,GBIF
+1315,Ixora casei Hance,,,,,,
+1317,Ixora finlaysoniana Wall. ex G.Don,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,2013,GBIF
+1318,Ixora javanica (Blume) DC.,,,,,,
+1322,Jacobaea maritima (L.) Pelser & Meijden,,,,,2018,GBIF
+1323,Jacobinia ghiesbreghtiana (Lem.) Hemsl.,,,,,,
+1324,Jacquemontia ovalifolia (Choisy) Hallier f.,,,,,,
+1328,Jacquinia armillaris Jacq.,,,,,,
+1331,Jasminum bignoniaceum Wall. & G.Don,,,,,1851,GBIF
+1333,Jasminum laurifolium Roxb. ex Hornem.,,,,,1952,GBIF
+1335,Jasminum odoratissimum L.,,,,,,
+1336,Jasminum polyanthum Franch.,,,,,,
+1337,Jatropha curcas L.,Ornamental;Medicinal,"1,2",Ornamental purpose other than horticulture;Release in nature for use,CABI-ISC,1809,GBIF
+1338,Jatropha glandulifera Roxb.,,,,,1837,GBIF
+1339,Jatropha gossypiifolia L.,Medicinal;Ornamental,"1,2",Ornamental purpose other than horticulture;Release in nature for use,CABI-ISC,1774,GBIF
+1340,Jatropha hernandiifolia Vent.,,,,,,
+1345,Juglans regia L.,,,,,1930,GBIF
+1346,Juncus maritimus Lam.,,,,,,
+1357,Justicia gendarussa Burm.f.,,,,,1893,GBIF
+1359,Kaempferia elegans (Wall.) Baker,,,,,,
+1360,Kalanchoe blossfeldiana Poelln.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,2020,GBIF
+1362,Kalanchoe integra (Medik.) Kuntze,"Ornamental, Cultivation",2,Ornamental purpose other than horticulture;Agriculture,CABI-ISC,1959,GBIF
+1364,Kalanchoe marmorata Baker,,,,,,
+1365,Kalanchoe velutina Welw. ex Britten,,,,,,
+1366,Kallstroemia pubescens (G.Don) Dandy,,,,,,
+1367,Kerria japonica (L.) DC.,,,,,1950,GBIF
+1368,Khaya grandifoliola C.DC.,,,,,,
+1372,Kniphofia uvaria (L.) Oken,,,,,,
+1373,Koeleria macrantha (Ledeb.) Schult.,,,,,1831,GBIF
+1377,Kyllinga polyphylla Willd. ex Kunth,,,,,,
+1380,Lafoensia vandelliana Cham. & Schltdl.,,,,,,
+1381,Lagascea mollis Cav.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1869,GBIF
+1382,Lagenaria siceraria (Molina) Standl.,,,,,2013,GBIF
+1383,Lagerstroemia duperreana Pierre ex Gagnep.,,,,,2017,GBIF
+1390,Laggera aurita Sch.Bip.,,,,,1959,GBIF
+1391,Lagurus ovatus L.,,,,,,
+1392,Lampranthus spectabilis (Haw.) N.E.Br.,,,,,,
+1393,Lantana camara L.,Ornamental,2,Ornamental purpose other than horticulture,"Book (Sharma, G. P. and Raghubanshi, A. S. 2012. Invasive species: Ecology and impact of Lantana camara. - In: Bhatt, J. R., et al. (eds.), Invasive alien plants: An ecological appraisal for the Indian subcontinent. CABI, pp. 19-42.)",1809,"Book (Hiremath, A. J. and Sundaram, B. 2013. Invasive plant species in Indian protected areas: conserving biodiversity in cultural landscapes. - In: Foxcroft, L. C., et al. (eds.), Plant invasions in protected areas. Springer Netherlands, pp. 241-266., Hiremath and Sundaram 2013)"
+1394,Lantana canescens Kunth,,,,,,
+1395,Lantana involucrata L.,,,,,2019,GBIF
+1396,Lantana montevidensis (Spreng.) Briq.,,,,,2011,GBIF
+1397,Lantana nivea Vent.,,,,,1840,GBIF
+1398,Lantana scabrida Aiton,,,,,,
+1399,Lantana splendens Medik.,,,,,2017,GBIF
+1400,Lantana trifolia L.,,,,,1851,GBIF
+1401,Lantana veronicifolia Hayek,,,,,,
+1402,Laportea aestuans (L.) Chew,,,,,,
+1403,Latania lontaroides (Gaertn.) H.E.Moore,,,,,,
+1404,Lathyrus aphaca L.,,,,,1857,GBIF
+1405,Lathyrus odoratus L.,Cultivation,2,Agriculture,CABI-ISC,,
+1406,Lathyrus sativus L.,,,,,1842,GBIF
+1407,Launaea intybacea (Jacq.) Beauverd,,,,,1969,GBIF
+1408,Laurus nobilis L.,,,,,,
+1409,Lavandula angustifolia Mill.,,,,,2019,GBIF
+1410,Lawsonia inermis L.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1842,GBIF
+1411,Leea guineense G.Don,,,,,,
+1412,Leersia hexandra Sw.,,,,,1835,GBIF
+1413,Lemna perpusilla Torr.,Acquatic Plant Trade,2,Aquarium species,CABI-ISC,2019,GBIF
+1414,Lemna turionifera Landolt,,,,,,
+1416,Leonotis leonurus (L.) R.Br.,,,,,1945,GBIF
+1417,Leonotis nepetifolia (L.) R.Br.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1857,GBIF
+1418,Lepidium didymum L.,,,,,1907,GBIF
+1419,Lepidium ruderale L.,,,,,1933,GBIF
+1420,Lepidium sativum L.,,,,,1847,GBIF
+1421,Lepidium virginicum L.,Commodity Contaminant,3,Transportation of habitat material,CABI-ISC,1952,GBIF
+1423,Leptospermum polygalifolium Salisb.,,,,,,
+1425,Leptospermum trinervium (Sm.) Joy Thomps.,,,,,,
+1426,Leptothrium senegalense (Kunth) Clayton,,,,,,
+1427,Lespedeza bicolor Turcz.,,,,,,
+1428,Leucadendron argenteum (L.) R.Br.,,,,,,
+1429,Leucaena diversifolia (Schltdl.) Benth.,Shade;Research Trials,2,Other escape from confinement;Research,CABI-ISC,,
+1430,Leucaena leucocephala (Lam.) de Wit,Ornamental,2,Ornamental purpose other than horticulture,"Book (Kohli, R., et al. 2012. Plant invasion in India: An overview. - In: Bhatt, J. R., et al. (eds.), Invasive alien plants: an ecological appraisal for the Indian subcontinent. CABI, pp. 1-9.)",1800,GAFRD
+1431,Leucanthemum vulgare (Vaill.) Lam.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1936,GBIF
+1432,Leucas martinicensis (Jacq.) R.Br.,,,,,1873,GBIF
+1433,Leucojum aestivum L.,,,,,,
+1434,Leucophyllum frutescens (Berland.) I.M.Johnst.,,,,,2015,GBIF
+1437,Licuala spinosa Wurmb,,,,,1837,GBIF
+1439,Lilium lancifolium Thunb.,,,,,,
+1440,Limnanthes douglasii R.Br.,,,,,,
+1441,Limnocharis flava (L.) Buchenau,Ornamental,2,Ornamental purpose other than horticulture,"CABI-ISC, Lit (Rao, R. and Sagar, K. 2012. Invasive alien weeds of the Western Ghats: taxonomy and distribution. - In: Bhatt, J. R., et al. (eds.), Invasive alien plants: An ecological appraisal for the Indian subcontinent. CABI, pp. 139-161.)",1935,"Book (Rao, R. and Sagar, K. 2012. Invasive alien weeds of the Western Ghats: taxonomy and distribution. - In: Bhatt, J. R., et al. (eds.), Invasive alien plants: An ecological appraisal for the Indian subcontinent. CABI, pp. 139-161.)"
+1444,Linaria purpurea (L.) Mill.,,,,,,
+1446,Linum usitatissimum L.,,,,,1857,GBIF
+1447,Lippia alba (Mill.) N.E.Br. ex Britton & P.Wilson,,,,,1913,GBIF
+1454,Lobelia chinensis Lour.,,,,,1830,GBIF
+1458,Lolium multiflorum Lam.,Pasture,1,Landscape improvement in the wild,CABI-ISC,,
+1459,Lolium perenne L.,"Forage; Soil Stabilisation, Law/Turf","1,2",Agriculture;Erosion control/ dune stabilization;Landscape improvement in the wild,CABI-ISC,1902,GBIF
+1460,Lolium temulentum L.,,,,,1863,GBIF
+1461,Lonchocarpus capassa Rolfe,,,,,,
+1463,Lonchocarpus guillemineanus (Tul.) Malme,,,,,,
+1464,Lonchocarpus sericeus (Poir.) DC.,,,,,,
+1465,Lonicera caprifolium L.,,,,,,
+1466,Lonicera confusa DC.,Medicinal,1,Release in nature for use,CABI-ISC,,
+1467,Lonicera etrusca Santi,,,,,,
+1468,Lonicera japonica Thunb.,Cultivation,2,Agriculture,CABI-ISC,1895,GBIF
+1469,Lonicera periclymenum L.,,,,,,
+1471,Lophospermum erubescens D.Don,,,,,,
+1472,Lophospermum scandens D.Don,,,,,,
+1474,Lotus jacobaeus L.,,,,,,
+1475,Ludwigia erecta (L.) H.Hara,,,,,,
+1476,Ludwigia hyssopifolia (G.Don) Exell,Accidental,,,,1945,GBIF
+1477,Ludwigia peruviana (L.) H.Hara,,,,,2013,GBIF
+1478,Ludwigia sedioides (Humb. & Bonpl.) H.Hara,,,,,,
+1481,Lupinus perennis L.,,,,,,
+1482,Lupinus pilosus L.,,,,,,
+1483,Lupinus polyphyllus Lindl.,"Botanical Gardens, Ornamental; Soil Improver","1,2",Ornamental purpose other than horticulture;Botanical garden;Introduction for conservation purposes,CABI-ISC,,
+1484,Lycianthes laevis (Dunal) Bitter,,,,,1778,GBIF
+1485,Lycium barbarum L.,,,,,1927,GBIF
+1486,Lycium europaeum L.,,,,,1874,GBIF
+1487,Lycopus europaeus L.,,,,,1876,GBIF
+1488,Lygeum spartum Loefl. ex L.,,,,,,
+1489,Lysiloma latisiliquum (L.) Benth.,,,,,,
+1490,Lythrum salicaria L.,Seed Contaminant; Ornamental,"2,3",Ornamental purpose other than horticulture;Seed contaminant,CABI-ISC,1931,GBIF
+1492,Macroptilium atropurpureum (DC.) Urb.,Forage; Cover; Soil Improver,"1,2",Agriculture;Landscape improvement in the wild;Introduction for conservation purposes,CABI-ISC,1979,GBIF
+1493,Macroptilium lathyroides (L.) Urb.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1834,GBIF
+1495,Maesopsis eminii Engl.,Plantation; Timber,2,Agriculture;Forestry,"Book (Parthasarathy, N., et al. 2012. Invasive alien plants in tropical forests of the south-eastern ghats, India: Ecology and management. - In: Bhatt, J. R., et al. (eds.), Invasive alien plants: An ecological appraisal for the Indian subcontinent. CABI, pp. 162-173.)",1986,GBIF
+1497,Magnolia figo (Lour.) DC.,,,,,1837,GBIF
+1500,Magnolia liliiflora Desr.,,,,,1987,GBIF
+1502,Malachra capitata (L.) L.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1945,GBIF
+1508,"Malva multiflora (Cav.) Soldano, Banfi & Galasso",,,,,,
+1509,Malva neglecta Wallr.,,,,,1856,GBIF
+1510,Malva parviflora L.,,,,,1800,GBIF
+1511,Malva sylvestris L.,,,,,1856,GBIF
+1512,Malvastrum coromandelianum (L.) Garcke,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1900,GAFRD
+1515,Malvaviscus penduliflorus Moc. & Sessé ex DC.,,,,,1980,GBIF
+1517,Mandevilla boliviensis (Hook.f.) Woodson,,,,,,
+1518,Mandevilla laxa (Ruiz & Pav.) Woodson,,,,,,
+1519,Manettia cordifolia Mart.,,,,,,
+1520,Manihot anomala Pohl,,,,,,
+1527,Mansoa hymenaea (DC.) A.H.Gentry,,,,,2014,GBIF
+1530,Markhamia stipulata (Wall.) Seem.,,,,,,
+1531,Marsilea quadrifolia L.,,,,,1886,GBIF
+1532,Martynia annua L.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1802,GAFRD
+1535,Maurandya barclayana Lindl.,,,,,,
+1536,Maurandya scandens (Cav.) Pers.,,,,,,
+1537,Mecardonia procumbens (Mill.) Small,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1898,GBIF
+1538,Medicago lupulina L.,Forage; Soil Improver; Seed Contaminant,"1,2,3",Agriculture;Introduction for conservation purposes;Seed contaminant,CABI-ISC,1927,GBIF
+1539,Medicago polymorpha L.,Accidental,,,,1851,GBIF
+1540,Medicago sativa L.,,,,,1856,GBIF
+1541,Melaleuca alternifolia (Maiden & Betche) Cheel,,,,,,
+1542,Melaleuca armillaris (Sol. ex Gaertn.) Sm.,,,,,,
+1544,Melaleuca hypericifolia Sm.,,,,,,
+1546,Melaleuca nesophila F.Muell.,,,,,,
+1547,Melaleuca quinquenervia (Cav.) S.T.Blake,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,,
+1549,Melampodium divaricatum (Rich. ex Rich.) DC.,,,,,2019,GBIF
+1550,Melanthera micrantha (Nutt.) W.L.Wagner & H.Rob.,,,,,,
+1551,Melia azedarach L.,,,,,1712,GBIF
+1552,Melianthus major L.,,,,,1851,GBIF
+1553,Melica minuta L.,,,,,,
+1554,Melicope denhamii (Seem.) T.G.Hartley,,,,,,
+1555,Melilotus albus Medik.,Fodder,2,Agriculture,CABI-ISC,1856,GBIF
+1556,Melilotus indicus (L.) All.,,,,,1856,GBIF
+1557,Melinis minutiflora P.Beauv.,Forage,2,Agriculture,CABI-ISC,2000,GBIF
+1558,Melinis repens (Willd.) Zizka,Pasture; Ornamental,"1,2",Landscape improvement in the wild;Ornamental purpose other than horticulture,CABI-ISC,1887,GBIF
+1560,Melochia corchorifolia L.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1800,GBIF
+1561,Melochia nodiflora Sw.,,,,,2014,GBIF
+1562,Melochia pyramidata L.,,,,,,
+1563,Mentha aquatica L.,,,,,,
+1564,Mentha arvensis L.,,,,,1828,GBIF
+1565,Mentha spicata L.,,,,,,
+1566,Meriandra dianthera (Roth ex Roem. & Schult.) Briq.,,,,,,
+1567,Merremia aegyptia (L.) Urb.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,2012,GBIF
+1568,Merremia dissecta (Jacq.) Hallier f.,,,,,2013,GBIF
+1569,Merremia gangetica Cufod.,,,,,,
+1570,Merremia peltata (L.) Merr.,Ornamental; Ground Cover,"1,2",Landscape improvement in the wild;Ornamental purpose other than horticulture,"Book (Hiremath, A. J. and Sundaram, B. 2013. Invasive plant species in Indian protected areas: conserving biodiversity in cultural landscapes. - In: Foxcroft, L. C., et al. (eds.), Plant invasions in protected areas. Springer Netherlands, pp. 241-266., Hiremath and Sundaram 2013)",1976,GBIF
+1571,Merremia quinata (R.Br.) Ooststr.,,,,,,
+1572,Merremia quinquefolia (L.) Hallier f.,,,,,2014,GBIF
+1573,Merremia tuberosa (L.) Rendle,Medicine;Horticulture,"1,2",Horticulture;Release in nature for use,CABI-ISC,,
+1574,Mesembryanthemum cordifolium L.f.,,,,,,
+1575,Mesembryanthemum crystallinum L.,Ornamental; Seed Contaminant,"2,3",Ornamental purpose other than horticulture;Seed contaminant,CABI-ISC,,
+1576,Micrococca mercurialis (L.) Benth.,,,,,1833,GBIF
+1577,Micromelum falcatum (Lour.) Tanaka,,,,,,
+1578,Mikania cordata (Burm.f.) B.L.Rob.,,,,,,
+1579,Mikania micrantha Kunth,Medicinal; Ground Cover,"1,2",Release in nature for use;Landscape improvement in the wild,"Lit (Banerjee, A. K., et al. 2019. Spatio-temporal patterns of climatic niche dynamics of an invasive plant Mikania micrantha Kunth and its potential distribution under projected climate change. - Frontiers in Ecology and Evolution 7: 291.)",1884,GBIF
+1580,Milicia excelsa (Welw.) C.C.Berg,,,,,,
+1584,Mimosa diplotricha Sauvalle,,,,,,
+1585,Mimosa distachya Cav.,,,,,,
+1586,Mimosa invisa Colla,Soil improvement,1,Landscape improvement in the wild,"Book (Hiremath, A. J. and Sundaram, B. 2013. Invasive plant species in Indian protected areas: conserving biodiversity in cultural landscapes. - In: Foxcroft, L. C., et al. (eds.), Plant invasions in protected areas. Springer Netherlands, pp. 241-266., Hiremath and Sundaram 2013)",1947,GBIF
+1587,Mimosa pigra L.,Ornamental; Seed Contaminant,"2,3",Ornamental purpose other than horticulture;Seed contaminant,CABI-ISC,,
+1588,Mimosa pudica L.,Ornamental; Botanical Curiosity,2,Ornamental purpose other than horticulture;Research,CABI-ISC,1835,GBIF
+1590,Mirabilis jalapa L.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1596,GAFRD
+1591,Mirabilis longiflora L.,,,,,2017,GBIF
+1592,Mirabilis viscosa Cav.,,,,,,
+1593,Mitracarpus hirtus (L.) DC.,,,,,1968,GBIF
+1594,Mitracarpus scaberulus Urb.,,,,,,
+1595,Modiola caroliniana (L.) G.Don,,,,,,
+1596,Molineria capitulata (Lour.) Herb.,,,,,1850,GBIF
+1598,Monarda fistulosa L.,,,,,,
+1599,Monechma debile (Forssk.) Nees,,,,,,
+1600,Monochoria vaginalis (Burm.f.) C.Presl,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1836,GBIF
+1602,Montanoa bipinnatifida (Kunth) K.Koch,,,,,,
+1604,Moringa oleifera Lam.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1809,GBIF
+1605,Morus alba L.,Fodder; Silkworm Rearing; Horticulture; Timber,2,Horticulture;Agriculture;Forestry,CABI-ISC,1845,GBIF
+1608,Muntingia calabura L.,,,,,1903,GBIF
+1609,Muraltia juniperifolia DC.,,,,,,
+1610,Musa basjoo Siebold & Zucc. ex Iinuma,,,,,,
+1616,Myosotis laxa Lehm.,,,,,1847,GBIF
+1617,Myosotis scorpioides L.,,,,,,
+1618,Myriophyllum aquaticum (Vell.) Verdc.,Aquatic Plant Trade,2,Aquarium species,CABI-ISC,,
+1624,Narcissus pseudonarcissus L.,,,,,,
+1625,Narcissus tazetta L.,,,,,1931,GBIF
+1626,Nasturtium officinale R.Br.,Cultivation,2,Agriculture,CABI-ISC,1959,GBIF
+1631,Neomarica gracilis (Herb.) Sprague,,,,,,
+1633,Neptunia plena (L.) Benth.,,,,,,
+1634,Nerine undulata (L.) Herb.,,,,,,
+1635,Nerium oleander L.,,,,,1794,GAFRD
+1636,Nicandra physalodes (L.) Gaertn.,,,,,1825,GBIF
+1638,Nicotiana glauca Graham,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1973,GBIF
+1639,Nicotiana plumbaginifolia Viv.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1874,GBIF
+1641,Nicotiana tabacum L.,Culitvation,2,Agriculture,CABI-ISC,1604,GAFRD
+1642,Nierembergia linariifolia Graham,,,,,,
+1645,Noltea africana (L.) Rchb.f.,,,,,,
+1646,Nopalea cochenillifera (L.) Salm-Dyck,Ornamental; Food; Forage,2,Ornamental purpose other than horticulture;Agriculture,CABI-ISC,,
+1647,Nothosaerva brachiata (L.) Wight,,,,,1798,GBIF
+1648,Nuphar japonica DC.,,,,,,
+1650,Nymphaea alba L.,,,,,1977,GBIF
+1651,Nymphaea lotus L.,Cultivation,2,Agriculture,CABI-ISC,1875,GBIF
+1652,Nymphaea mexicana Zucc.,,,,,,
+1653,Nymphaea nouchali Burm.f.,,,,,1875,GBIF
+1654,Nymphaea odorata Aiton,,,,,,
+1655,Nymphoides indica (L.) Kuntze,,,,,1830,GBIF
+1657,Ochna kirkii Oliv.,,,,,2017,GBIF
+1658,Ochna serrulata Walp.,,,,,,
+1662,Ocimum americanum L.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1847,GBIF
+1663,Ocimum basilicum L.,,,,,1856,GBIF
+1664,Ocimum gratissimum L.,Culinary; Medicinal,"1,2",Other escape from confinement;Release in nature for use,CABI-ISC,1887,GBIF
+1667,Oenothera biennis L.,,,,,,
+1668,Oenothera drummondii Hook.,,,,,,
+1669,Oenothera glazioviana Micheli,,,,,1933,GBIF
+1670,Oenothera laciniata Hill,,,,,,
+1671,Oenothera odorata Jacq.,,,,,,
+1673,Oenothera rosea L'Hér. ex Aiton,,,,,1931,GBIF
+1674,Oenothera stricta Ledeb. ex Link,,,,,1960,GBIF
+1675,Oenothera tetraptera Cav.,,,,,,
+1676,Oldenlandia corymbosa L.,,,,,1836,GBIF
+1677,Oldenlandia ovatifolia (Cav.) DC.,,,,,1827,GBIF
+1678,Oldenlandia tenelliflora (Blume) Kuntze,,,,,1885,GBIF
+1679,Olea europaea L.,Cultivation; Horticulture,2,Horticulture;Agriculture,CABI-ISC,1855,GBIF
+1681,Onopordum acanthium L.,Seed Contaminant; Ornamental,"2,3",Ornamental purpose other than horticulture;Seed contaminant,CABI-ISC,1928,GBIF
+1682,Ophiopogon jaburan (Siebold) Lodd.,,,,,,
+1683,Opilia amentacea Roxb.,,,,,1910,GBIF
+1684,Opuntia cochenillifera DC.,Ornamental; Food; Forage,2,Ornamental purpose other than horticulture;Agriculture,CABI-ISC,,
+1685,Opuntia dillenii (Ker Gawl.) Haw.,Ornamental,2,Ornamental purpose other than horticulture,"Book (Hiremath, A. J. and Sundaram, B. 2013. Invasive plant species in Indian protected areas: conserving biodiversity in cultural landscapes. - In: Foxcroft, L. C., et al. (eds.), Plant invasions in protected areas. Springer Netherlands, pp. 241-266., Hiremath and Sundaram 2013)",1914,GBIF
+1686,Opuntia elatior Mill.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",2013,GBIF
+1687,Opuntia ficus-indica (L.) Mill.,Fodder; Agroforestry,2,Agriculture,CABI-ISC,1967,GBIF
+1688,Opuntia monacantha (Willd.) Haw.,"Fencing; Fodder,Fruit",2,Other escape from confinement;Live food;Agriculture,CABI-ISC,1933,GBIF
+1689,Opuntia stricta (Haw.) Haw.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1914,GBIF
+1690,Origanum majorana L.,,,,,2019,GBIF
+1691,Origanum vulgare L.,,,,,1832,GBIF
+1693,Ornithogalum arabicum L.,,,,,,
+1694,Ornithogalum conicum Jacq.,,,,,,
+1695,Orobanche crenata Forssk.,Seed Contaminant,3,Seed contaminant,CABI-ISC,,
+1696,Oryza barthii A.Chev.,Seed Contaminant,3,Seed contaminant,CABI-ISC,,
+1697,Oryza latifolia Desv.,,,,,1959,GBIF
+1698,Oryza punctata Kotschy ex Steud.,Transport,4,"Organic packing material, in particular wood packaging",CABI-ISC,1957,GBIF
+1699,Osmoxylon lineare (Merr.) Philipson,,,,,,
+1700,Osteospermum ecklonis (DC.) Norl.,,,,,,
+1701,Ottelia alismoides (L.) Pers.,,,,,1931,GBIF
+1702,Oxalis corniculata L.,Ornamental; Culinary; Medicinal; Accidental,"1,2",Ornamental purpose other than horticulture;Release in nature for use;Other escape from confinement;,CABI-ISC,1814,GAFRD
+1703,Oxalis debilis Kunth,,,,,1817,GAFRD
+1704,Oxalis dehradunensis Raizada,,,,,1800,GAFRD
+1705,Oxalis deppei Lodd. ex Sweet,,,,,,
+1706,Oxalis latifolia Kunth,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1944,GBIF
+1707,Oxalis pes-caprae L.,,,,,1980,GBIF
+1708,Oxalis purpurea L.,,,,,,
+1709,Oxalis rosea Jacq.,,,,,,
+1710,Oxalis spiralis Ruiz & Pav. ex G.Don,,,,,,
+1711,Oxalis tetraphylla Cav.,,,,,,
+1712,Oxalis triangularis A.St.-Hil.,,,,,,
+1713,Oxalis variabilis Jacq.,,,,,,
+1714,Oxalis violacea L.,,,,,,
+1715,Oxygonum sinuatum (Hochst. & Steud ex Meisn.) Dammer,,,,,,
+1717,Pachira aquatica Aubl.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,,
+1718,Pachyrhizus erosus (L.) Urb.,,,,,,
+1720,Pachystachys lutea Nees,,,,,2013,GBIF
+1722,Pandorea jasminoides (Lindl.) K.Schum.,,,,,,
+1723,Panicum coloratum L.,,,,,2009,GBIF
+1724,Panicum hippothrix K.Schum. ex Engl.,,,,,1897,GBIF
+1725,Panicum maximum Jacq.,,,,,1823,GBIF
+1726,Panicum turgidum Forssk.,,,,,2013,GBIF
+1727,Papaver fugax Poir.,,,,,,
+1728,Papaver macrostomum Boiss. & A.Huet,,,,,1958,GBIF
+1729,Papaver rhoeas L.,,,,,1957,GBIF
+1730,Papaver somniferum L.,,,,,1840,GBIF
+1732,Paraserianthes lophantha (Willd.) I.C.Nielsen,,,,,1857,GBIF
+1733,Parinari excelsa Sabine,,,,,,
+1735,Parkinsonia aculeata L.,Ornamental; Soil Improver,"1,2",Ornamental purpose other than horticulture;Introduction for conservation purposes,CABI-ISC,1797,GAFRD
+1737,Parthenium hysterophorus L.,Food Contaminant,3,Food contaminant,"Book (Hiremath, A. J. and Sundaram, B. 2013. Invasive plant species in Indian protected areas: conserving biodiversity in cultural landscapes. - In: Foxcroft, L. C., et al. (eds.), Plant invasions in protected areas. Springer Netherlands, pp. 241-266., Hiremath and Sundaram 2013)",1956,"Lit (Sahu, T.R., 1982. Trichome studies in Parthenium hysterophorus and their taxonomic importance. Feddes Repertorium 93, 437-441.)"
+1738,Pascalia glauca Ortega,,,,,,
+1739,Paspalum conjugatum P.J.Bergius,Forage; Lawn Grass,"1,2",Agriculture;Landscape improvement in the wild,CABI-ISC,1922,GBIF
+1740,Paspalum dilatatum Poir.,Forage; Fodder,2,Agriculture,CABI-ISC,1930,GBIF
+1741,Paspalum distichum L.,,,,,1933,GBIF
+1743,Paspalum notatum Flüggé,,,,,2019,GBIF
+1744,Paspalum plicatulum Michx.,,,,,1984,GBIF
+1745,Paspalum urvillei Steud.,Forage,2,Agriculture,CABI-ISC,,
+1747,Passiflora biflora Lam.,,,,,1845,GBIF
+1749,Passiflora calcarata Mast.,,,,,1927,GBIF
+1750,Passiflora ciliata Aiton,,,,,,
+1751,Passiflora coccinea Aubl.,,,,,2012,GBIF
+1752,Passiflora edulis Sims,Food; Ornamental,2,Ornamental purpose other than horticulture;Live food,CABI-ISC,1925,GBIF
+1753,Passiflora foetida L.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1854,GBIF
+1754,Passiflora gracilis J.Jacq. ex Link,,,,,,
+1755,Passiflora holosericea L.,,,,,,
+1756,Passiflora kermesina Link & Otto,,,,,,
+1757,Passiflora laurifolia L.,,,,,,
+1758,Passiflora ligularis Juss.,Ornamental; Fruit,2,Ornamental purpose other than horticulture;Live food,CABI-ISC,,
+1759,Passiflora mollissima (Kunth) L.H.Bailey,,,,,1914,GBIF
+1760,Passiflora morifolia Mast.,,,,,,
+1762,Passiflora racemosa Brot.,,,,,,
+1763,Passiflora stipulata Aubl.,,,,,,
+1764,Passiflora suberosa L.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1927,GBIF
+1765,Passiflora subpeltata Ortega,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1949,GBIF
+1766,Passiflora vitifolia Kunth,,,,,2018,GBIF
+1767,Paulownia tomentosa Steud.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,2018,GBIF
+1769,Pedalium murex L.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1853,GBIF
+1770,Pelargonium capitatum (L.) L'Hér.,,,,,,
+1771,Pelargonium cucullatum (L.) L'Hér.,,,,,,
+1772,Pelargonium graveolens L'Hér.,,,,,1944,GBIF
+1773,Pelargonium grossularioides (L.) L'Hér.,,,,,,
+1774,Pelargonium inquinans (L.) L'Hér.,,,,,,
+1775,Pelargonium peltatum (L.) L'Hér.,Cultivation,2,Agriculture,CABI-ISC,,
+1776,Pelargonium quercifolium (L.f.) L'Hér.,,,,,,
+1777,Pelargonium radens H.E.Moore,,,,,,
+1778,Pelargonium zonale (L.) L'Hér. ex Aiton,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,,
+1782,Pennisetum clandestinum Hochst. ex Chiov.,Pasture Grass; Soil Conservation,1,Landscape improvement in the wild,CABI-ISC,1996,GBIF
+1783,Pennisetum glaucum (L.) R.Br.,,,,,1977,GBIF
+1784,Pennisetum pedicellatum Trin.,Fodder,2,Agriculture,CABI-ISC,1962,GBIF
+1785,Pennisetum polystachyon Schult.,,,,,1959,GBIF
+1786,Pennisetum purpureum Schumach.,Forage,2,Agriculture,CABI-ISC,1991,GBIF
+1787,Penstemon azureus Benth.,,,,,,
+1788,Penstemon campanulatus (Cav.) Willd.,,,,,,
+1789,Penstemon rubicundus D.D.Keck,,,,,,
+1790,Pentalinon luteum (L.) B.F.Hansen & Wunderlin,,,,,1881,GBIF
+1791,Pentapetes phoenicea L.,,,,,2015,GBIF
+1793,Pentas zanzibarica (Klotzsch) Vatke,,,,,,
+1794,Peperomia argyreia (Hook.f.) E.Morren,,,,,,
+1795,Peperomia pellucida (L.) Kunth,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1892,GBIF
+1797,Pereskia bleo (Kunth) DC.,,,,,2013,GBIF
+1799,Peristeria elata Hook.,,,,,,
+1800,Peristrophe salicifolia Hassk.,,,,,,
+1802,Persea macrantha (Nees) Kosterm.,,,,,,
+1803,Persicaria barbata (L.) H.Hara,,,,,1815,GBIF
+1805,Persicaria hydropiper (L.) Delarbre,,,,,1964,GBIF
+1806,Petiveria alliacea L.,Medicinal ,1,Release in nature for use,CABI-ISC,2013,GBIF
+1811,Petunia integrifolia (Hook.) Schinz & Thell.,,,,,,
+1812,Phaedranassa dubia (Kunth) J.F.Macbr.,,,,,,
+1813,Phalaris aquatica L.,Cover; Animal Food ,"1,2",Landscape improvement in the wild;Agriculture,CABI-ISC,,
+1814,Phalaris arundinacea L.,Fodder,2,Agriculture,CABI-ISC,1987,GBIF
+1815,Phalaris minor Retz.,,,,,1863,GBIF
+1823,Phoenix reclinata Jacq.,,,,,,
+1825,Phormium tenax J.R.Forst. & G.Forst.,Ornamental; Cultivation,2,Ornamental purpose other than horticulture;Agriculture,CABI-ISC,,
+1826,Phragmites australis (Cav.) Trin. ex Steud.,Cultivation,2,Agriculture,CABI-ISC,1930,GBIF
+1828,Phyllanthus angustifolius (Sw.) Sw.,,,,,1867,GBIF
+1829,Phyllanthus arbuscula (Sw.) J.F.Gmel.,,,,,,
+1830,Phyllanthus asperulatus Hutch.,,,,,,
+1831,Phyllanthus emblica L.,,,,,1834,GBIF
+1832,Phyllanthus myrtifolius (Wight) Müll.Arg.,,,,,1852,GBIF
+1833,Phyllanthus tenellus Roxb.,,,,,1814,GBIF
+1834,Phyllarthron bojeranum DC.,,,,,,
+1835,Phyllarthron comorense DC.,,,,,,
+1836,Phyllostachys edulis (Carrière) J.Houz.,,,,,,
+1837,Physalis angulata L.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1831,GBIF
+1838,Physalis lagascae Roem. & Schult.,,,,,1856,GBIF
+1839,Physalis peruviana L.,Horticulture,2,Horticulture,CABI-ISC,1794,GAFRD
+1840,Physalis philadelphica Lam.,,,,,1835,GBIF
+1841,Physalis pubescens L.,,,,,,
+1842,Phytolacca dioica L.,,,,,1964,GBIF
+1843,Phytolacca octandra L.,,,,,1963,GBIF
+1844,Pilea microphylla (L.) Liebm.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1902,GBIF
+1845,Pilea serpyllifolia (Poir.) Wedd.,,,,,,
+1858,Pinus radiata D.Don,,,,,,
+1859,Piper betle L.,,,,,1809,GBIF
+1860,Piper divaricatum G.Mey.,,,,,,
+1862,Pistacia terebinthus L.,,,,,,
+1863,Pistia stratiotes L.,Aquatic Plant Trade,2,Aquarium species,CABI-ISC,1866,GBIF
+1865,Pithecellobium dulce (Roxb.) Benth.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1833,GBIF
+1866,Pithecellobium unguis-cati (L.) Benth.,,,,,,
+1867,Pittosporum bicolor Hook.,,,,,,
+1868,Pittosporum crassifolium Banks & Sol. ex A.Cunn.,,,,,,
+1869,Pittosporum tobira (Thunb.) W.T.Aiton,,,,,,
+1870,Pittosporum umbellatum Banks & Soland ex Gaertn.,,,,,,
+1871,Pittosporum undulatum Vent.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1987,GBIF
+1872,Pittosporum viridiflorum Sims,,,,,,
+1873,Plantago lanceolata L.,Cultivation,2,Agriculture,CABI-ISC,1874,GBIF
+1874,Plantago major L.,Commodity Contaminant,3,Transportation of habitat material,CABI-ISC,1850,GBIF
+1875,Plantago ovata Forssk.,,,,,1857,GBIF
+1878,Platostoma africanum P.Beauv.,,,,,1950,GBIF
+1880,Plectranthus scutellarioides (L.) R.Br.,Ornamental; Medicinal; Culinary,"1,2",Ornamental purpose other than horticulture;Release in nature for use;Other escape from confinement,CABI-ISC,2015,GBIF
+1881,Pleonotoma jasminifolia (Kunth) Miers,,,,,,
+1883,Plumbago zeylanica L.,,,,,1832,GAFRD
+1886,Plumeria pudica Jacq.,,,,,2015,GBIF
+1887,Plumeria rubra L.,,,,,1960,GBIF
+1888,Poa annua L.,Plant Contaminant,3,Contaminant on plants,CABI-ISC,1848,GBIF
+1889,Poa pratensis L.,Grass; Commodity Contaminant,"1,3",Landscape improvement in the wild;Transportation of habitat material,CABI-ISC,1847,GBIF
+1890,Podocarpus latifolius (Thunb.) R.Br. ex Mirb.,,,,,,
+1893,Podranea ricasoliana (Tanfani) Sprague,,,,,2012,GBIF
+1895,Polyalthia longifolia (Sonn.) Thwaites,,,,,1863,GBIF
+1896,Polycarpaea corymbosa (L.) Lam.,,,,,1846,GBIF
+1897,Polycarpon tetraphyllum (L.) L.,Plant/Seed Contaminant,3,Seed contaminant;Contaminant on plants,CABI-ISC,1811,GBIF
+1898,Polygala lancifolia A.St.-Hil. & Moq.,,,,,,
+1899,Polygala myrtifolia L.,,,,,,
+1900,Polygonum aviculare L.,Plant/Seed Contaminant,3,Seed contaminant;Contaminant on plants,CABI-ISC,1927,GBIF
+1901,Polygonum maritimum L.,,,,,,
+1902,Polypogon monspeliensis (L.) Desf.,Commodity Contaminant; Seed Contaminant,3,Transportation of habitat material,CABI-ISC,1847,GBIF
+1905,Polyscias cumingiana (C.Presl) Fern.-Vill.,,,,,,
+1911,Polytrias indica (Houtt.) Veldkamp,,,,,1947,GBIF
+1912,Pomaderris apetala Labill.,,,,,,
+1914,Pontederia cordata L.,,,,,,
+1915,Populus alba L.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1989,GBIF
+1919,Portulaca oleracea L.,,,,,1845,GAFRD
+1920,Portulaca pilosa L.,Accidental,,,,1967,GBIF
+1921,Portulaca quadrifida L.,Medicinal,1,Release in nature for use,CABI-ISC,1851,GBIF
+1923,Potamogeton berchtoldii Fieber,,,,,1864,GBIF
+1924,Potamogeton crispus L.,Commidity Contaminant; Horticultural; Migratory Waterfowl,"2,3,6",Horticulture;Transportation of habitat material;Natural dispersal across borders,"CABI-ISC, Lit (Kohli, R., et al. 2012. Plant invasion in India: An overview. - In: Bhatt, J. R., et al. (eds.), Invasive alien plants: an ecological appraisal for the Indian subcontinent. CABI, pp. 1-9.)",1885,GBIF
+1925,Potamogeton pusillus L.,,,,,1999,GBIF
+1926,Potamogeton trichoides Cham. & Schltdl.,,,,,,
+1928,Primula malacoides Franch.,,,,,1966,GBIF
+1929,Primula obconica Hance,,,,,,
+1930,Pritchardia pacifica Seem. & H.Wendl.,,,,,1900,GBIF
+1931,Proiphys amboinensis (L.) Herb.,,,,,,
+1932,Prosopis chilensis (Molina) Stuntz,,,,,,
+1933,Prosopis glandulosa Torr.,Fuel;Fodder,2,Agriculture,CABI-ISC,1955,GBIF
+1934,Prosopis juliflora (Sw.) DC.,Fuel;Fodder,2,Agriculture,"Book (Pandey, C., et al. 2012. Woody, alien and invasive Prosopis juliflora (Swartz) DC: management dilemmas and regulatory issues in Gujarat. - In: Bhatt, J. R., et al. (eds.), Invasive alien plants: an ecological appraisal for the Indian subcontinent. CABI, pp. 299-304.)",1857,"Book (Hiremath, A. J. and Sundaram, B. 2013. Invasive plant species in Indian protected areas: conserving biodiversity in cultural landscapes. - In: Foxcroft, L. C., et al. (eds.), Plant invasions in protected areas. Springer Netherlands, pp. 241-266., Hiremath and Sundaram 2013)"
+1935,Prosopis pallida (Willd.) Kunth,Ornamental; Fuel; Fodder,2,Ornamental purpose other than horticulture;Agriculture,CABI-ISC,1969,GBIF
+1936,Prosopis velutina Wooton,Fuel; Fodder,2,Agriculture,CABI-ISC,,
+1938,Prunus armeniaca L.,,,,,1794,GAFRD
+1939,Prunus avium (L.) L.,,,,,1856,GBIF
+1940,Prunus campanulata Maxim.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,,
+1942,Prunus laurocerasus L.,,,,,,
+1943,Prunus mahaleb L.,,,,,,
+1946,Pseudelephantopus spicatus (Juss.) R.Br.,,,,,,
+1947,Pseuderanthemum carruthersii (Seem.) Guillaumin,,,,,2015,GBIF
+1948,Pseuderanthemum cinnabarinum (Wall.) Radlk. ex Lindau,,,,,,
+1950,Pseudofumaria lutea (L.) Borkh.,,,,,,
+1954,Psidium guajava L.,Cultivation; Food,2,Agriculture;Live food,CABI-ISC,1857,GBIF
+1956,Psophocarpus scandens (Endl.) Verdc.,,,,,,
+1958,Psoralea pinnata L.,,,,,,
+1962,Pterocymbium tinctorium Merr.,,,,,,
+1965,Ptychosperma elegans (R.Br.) Blume,,,,,,
+1967,Pueraria montana (Lour.) Merr.,Food; Ornament; Erosion Control,"1,2",Live food;Ornamental purpose other than horticulture;Erosion control,CABI-ISC,,
+1968,Punica granatum L.,,,,,1856,GBIF
+1969,Pupalia lappacea (L.) Juss.,,,,,1933,GBIF
+1970,Pycnostachys speciosa Gürke,,,,,,
+1971,Pycreus pumilus (L.) Nees,,,,,1946,GBIF
+1972,"Pyrolirion arvense (F.Dietr.) Erhardt, Götz & Seybold",,,,,,
+1977,Quercus baloot Griff.,,,,,1847,GBIF
+1978,Quercus coccifera L.,,,,,,
+1979,Quercus ilex L.,,,,,1874,GBIF
+1980,Quercus robur L.,,,,,1958,GBIF
+1981,Quillaja saponaria Poir.,,,,,,
+1982,Ranunculus aquatilis L.,,,,,1843,GBIF
+1983,Raphanus raphanistrum L.,,,,,1931,GBIF
+1984,Raphionacme hirsuta (E.Mey.) R.A.Dyer,,,,,,
+1985,Rauvolfia tetraphylla L.,,,,,1896,GBIF
+1989,Reseda luteola L.,,,,,,
+1991,Reynoutria sachalinensis (F.Schmidt) Nakai,,,,,,
+1992,Rhamnus cathartica L.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,,
+1993,Rhamnus persica P.Lawson,,,,,,
+1995,Rheum rhaponticum L.,,,,,,
+1996,Rhodanthe chlorocephala (Turcz.) Paul G.Wilson,,,,,,
+1997,Rhodanthe manglesii Lindl.,,,,,,
+2002,Rhynchosia minima (L.) DC.,,,,,1867,GBIF
+2003,Richardia brasiliensis Gomes,,,,,1949,GBIF
+2004,Richardia scabra L.,,,,,1949,GBIF
+2005,Ricinus communis L.,Cultivation,2,Agriculture,CABI-ISC,1764,GBIF
+2006,Rivina humilis L.,Cultivation,2,Agriculture,CABI-ISC,1800,GAFRD
+2007,Robinia pseudoacacia L.,Ornamental; Agroforestry,2,Ornamental purpose other than horticulture;Agriculture,CABI-ISC,1958,GBIF
+2008,Romneya coulteri Harv.,,,,,,
+2010,Rorippa dubia (Pers.) H.Hara,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1992,GBIF
+2011,Rorippa islandica (Oeder) Borbás,,,,,1930,GBIF
+2013,Rosa canina L.,,,,,,
+2014,Rosa cathayensis (Rehder & E.H.Wilson) L.H.Bailey,,,,,,
+2016,Rosa chinensis Jacq.,,,,,1866,GBIF
+2017,Rosa cymosa Tratt.,,,,,,
+2018,Rosa laevigata Michx.,,,,,,
+2019,Rosa moschata Mill.,,,,,1856,GBIF
+2020,Rosa multiflora Sims,Horticulture,2,Horticulture,CABI-ISC,1933,GBIF
+2021,Rosa sempervirens L.,,,,,,
+2022,Rosa setigera Michx.,,,,,,
+2023,Rotala densiflora (Roth) Koehne,,,,,1856,GBIF
+2024,Rotala indica (Willd.) Koehne,,,,,1836,GBIF
+2028,Rubus buergeri Miq.,,,,,1909,GBIF
+2029,Rubus moluccanus L.,,,,,1875,GBIF
+2030,Rubus ulmifolius Schott,,,,,1856,GBIF
+2031,Rudbeckia maxima Nutt.,,,,,,
+2032,Ruellia elegans Poir.,,,,,,
+2033,Ruellia simplex C.Wright,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,2012,GBIF
+2034,Ruellia tuberosa L.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1937,GBIF
+2035,Ruellia tweediana Griseb.,,,,,2013,GBIF
+2036,Rumex acetosella L.,Seed Contaminant; Medicinal,"1,3",Release in nature for use;Seed contaminant,CABI-ISC,1954,GBIF
+2037,Rumex aquaticus L.,,,,,1939,GBIF
+2038,Rumex conglomeratus Murray,,,,,,
+2039,Rumex crispus L.,,,,,,
+2040,Rumex obtusifolius L.,,,,,,
+2041,Rumex paulsenianus Rech.f.,,,,,,
+2044,Russelia floribunda Kunth,,,,,,
+2050,Sabal minor (Jacq.) Pers.,,,,,1836,GBIF
+2053,Saccharum spontaneum L.,Sugarcane Breeding Programs,2,Agriculture;Research,CABI-ISC,1908,GBIF
+2054,Sagina procumbens L.,,,,,1956,GBIF
+2055,Sagina saginoides (L.) H.Karst.,,,,,1847,GBIF
+2056,Sagittaria latifolia Willd.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,,
+2057,Sagittaria sagittifolia L.,,,,,1966,GBIF
+2058,Salix alba L.,,,,,1856,GBIF
+2059,Salix babylonica L.,,,,,1863,GBIF
+2060,Salix cinerea L.,Plantation; Riverbank Erosion Control,"1,2",Agriculture;Erosion control,CABI-ISC,,
+2062,Salvia elegans Vahl,,,,,,
+2064,Salvia glechomifolia Kunth,,,,,,
+2065,Salvia involucrata Cav.,,,,,1927,GBIF
+2067,Salvia melissodora Lag.,,,,,,
+2069,Salvia patens Cav.,,,,,,
+2070,Salvia plebeia R.Br.,,,,,1867,GBIF
+2071,Salvia sclarea L.,,,,,2019,GBIF
+2073,Salvia uliginosa Benth.,,,,,,
+2074,Salvia verbenaca L.,,,,,,
+2075,Salvinia adnata Desv.,,,,,2005,GBIF
+2076,Salvinia natans (L.) All.,,,,,1807,GBIF
+2077,Sambucus nigra L.,,,,,1954,GBIF
+2079,Sanchezia parvibracteata Sprague & Hutch.,Ornamental; Fencing,2,Ornamental purpose other than horticulture;Other escape from confinement,CABI-ISC,,
+2080,Sandoricum koetjape (Burm.f.) Merr.,,,,,1975,GBIF
+2083,Sansevieria hyacinthoides (L.) Druce,Ornamental; Cultivation,2,Ornamental purpose other than horticulture;Agriculture,CABI-ISC,2014,GBIF
+2085,Sansevieria zeylanica (L.) Willd.,,,,,,
+2086,Santolina chamaecyparissus L.,,,,,1984,GBIF
+2088,Sapindus saponaria L.,,,,,1916,GBIF
+2089,Saponaria officinalis L.,,,,,1934,GBIF
+2093,Satureja hortensis L.,,,,,,
+2094,Saxifraga stolonifera Curtis,,,,,1922,GBIF
+2096,Scadoxus puniceus (L.) Friis & Nordal,,,,,,
+2097,Scaevola taccada (Gaertn.) Roxb.,Ornamental; Oceanic Currents ,"2,5",Ornamental purpose other than horticulture;Interconnected waterways/basins/seas,CABI-ISC,1969,GBIF
+2098,Scandix stellata Banks & Sol.,,,,,,
+2099,Schaueria calicotricha (Link & Otto) Nees,,,,,,
+2101,Schefflera arboricola (Hayata) Merr.,,,,,2017,GBIF
+2102,Schefflera elegantissima (Veitch ex Mast.) Lowry & Frodin,,,,,,
+2105,Schizanthus pinnatus Ruiz & Pav.,,,,,,
+2107,Schotia brachypetala Sond.,,,,,2014,GBIF
+2108,Schouwia purpurea (Forssk.) Schweinf.,,,,,,
+2109,Scleranthus annuus L.,,,,,,
+2110,Sclerocarpus africanus Jacq. ex Murray,,,,,,
+2111,Scoparia dulcis L.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1836,GBIF
+2112,Scorzonera hispanica L.,,,,,,
+2113,Scrophularia peregrina L.,,,,,,
+2114,Searsia lancea (L.f.) F.A.Barkley,,,,,,
+2115,Searsia tomentosa (L.) F.A.Barkley,,,,,,
+2117,Sedum acre L.,,,,,,
+2119,Sedum mexicanum Britton,,,,,,
+2120,Sedum sarmentosum Bunge,,,,,,
+2121,Seemannia sylvatica (Kunth) Baill.,,,,,,
+2123,Selenicereus testudo (Karw. ex Zucc.) Buxb.,,,,,,
+2124,Senecio articulatus (L.f.) Sch.Bip.,,,,,,
+2126,Senecio sempervivus Sch.Bip.,,,,,,
+2127,Senecio vestitus Sweet ex Steud.,,,,,,
+2128,Senecio vulgaris L.,Commodity Contaminant,3,Transportation of habitat material,CABI-ISC,,
+2129,Senegalia mellifera (Benth.) Seigler & Ebinger,,,,,,
+2130,Senna alata (L.) Roxb.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1832,GBIF
+2133,Senna bicapsularis (L.) Roxb.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,,
+2135,Senna didymobotrya (Fresen.) H.S.Irwin & Barneby,Ornamental; Medicinal,"1,2",Ornamental purpose other than horticulture;Release in nature for use,CABI-ISC,2009,GBIF
+2136,Senna fruticosa (Mill.) H.S.Irwin & Barneby,,,,,,
+2137,Senna hirsuta (L.) H.S.Irwin & Barneby,Ornamental; Medicinal,"1,2",Ornamental purpose other than horticulture;Release in nature for use,CABI-ISC,1921,GBIF
+2138,Senna insularis (Britton & Rose) H.S.Irwin & Ba,,,,,,
+2139,Senna multiglandulosa (Jacq.) H.S.Irwin & Barneby,,,,,,
+2141,Senna obtusifolia (L.) H.S.Irwin & Barneby,,,,,1855,GBIF
+2142,Senna occidentalis (L.) Link,Ornamental; Medicinal,"1,2",Ornamental purpose other than horticulture;Release in nature for use,CABI-ISC,1824,GAFRD
+2144,Senna planitiicola (Domin) Randell,,,,,,
+2145,Senna polyphylla (Jacq.) H.S.Irwin & Barneby,,,,,2015,GBIF
+2146,Senna septemtrionalis (Viv.) H.S.Irwin & Barneby,Ornamental; Medicinal,"1,2",Ornamental purpose other than horticulture;Release in nature for use,CABI-ISC,1928,GBIF
+2148,Senna sophera (L.) Roxb.,,,,,1847,GBIF
+2149,Senna spectabilis (DC.) H.S.Irwin & Barneby,Firewood; Boundary; Afforstation,2,Forestry;Other escape from confinement,CABI-ISC,2014,GBIF
+2153,Senna tora (L.) Roxb.,,,,,1836,GBIF
+2154,Senna uniflora (Mill.) H.S.Irwin & Barneby,,,,,1976,GBIF
+2157,Sesamum radiatum Schumach. & Thonn.,,,,,,
+2158,Sesbania bispinosa (Jacq.) W.Wight,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1828,GBIF
+2159,Sesbania cinerascens Baker,,,,,,
+2161,Sesbania sesban (L.) Merr.,Plantation,2,Agriculture,CABI-ISC,1776,GBIF
+2162,Sesbania speciosa Taub.,,,,,,
+2163,Sesuvium portulacastrum (L.) L.,,,,,1874,GBIF
+2165,Setaria palmifolia (J.Koenig) Stapf,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,,
+2166,Setaria parviflora (Poir.) M.Kerguelen,Accidental; Food,"2,3",Live food,CABI-ISC,1836,GBIF
+2167,Setaria poiretiana (Schult.) Kunth,,,,,,
+2168,Setaria sphacelata (Schumach.) Stapf & C.E.Hubb. ex Moss,,,,,1957,GBIF
+2169,Setaria verticillata (L.) P.Beauv.,Seed/Plant Contamination; Commodity Contamination,3,Seed contaminant;Contaminant on plants;Transporation of habitat material,CABI-ISC,1917,GBIF
+2170,Sida acuta Burm.f.,Seed Containment; Fibres,"2,3",Other escape from confinement;Seed contaminant,CABI-ISC,1836,GBIF
+2171,Sida cordata (Burm.f.) Borss.Waalk.,,,,,1795,GBIF
+2172,Sida cordifolia L.,,,,,1835,GBIF
+2173,Sida linifolia Juss. ex Cav.,Medicinal; Fibre,"1,2",Release in nature for use;Agriculture,CABI-ISC,,
+2174,Sida rhombifolia L.,,,,,1784,GBIF
+2175,Sida spinosa L.,,,,,,
+2176,Sidastrum micranthum (A.St.-Hil.) Fryxell,,,,,,
+2177,Sigesbeckia orientalis L.,,,,,,
+2178,Silene armeria L.,,,,,,
+2180,Silene conoidea L.,,,,,1843,GBIF
+2181,Silene coronaria (Desr.) Clairv. ex Rchb.,,,,,,
+2182,Silene gallica L.,Medicinal,1,Release in nature for use,CABI-ISC,1887,GBIF
+2183,Silene latifolia Poir.,,,,,,
+2184,Silene noctiflora L.,,,,,,
+2185,Silene vulgaris (Moench) Garcke,,,,,1831,GBIF
+2186,Silybum marianum (L.) Gaertn.,Medicinal,1,Release in nature for use,CABI-ISC,1933,GBIF
+2189,Sinapis arvensis L.,,,,,1848,GBIF
+2190,Sinningia cardinalis (Lehm.) H.E.Moore,,,,,,
+2191,Sinningia douglasii (Lindl.) Chautems,,,,,,
+2192,Sinningia speciosa (Lodd.) Hiern,,,,,,
+2193,Sinningia tubiflora (Hook.) Fritsch,,,,,,
+2194,Sisymbrium loeselii L.,,,,,1847,GBIF
+2195,Sisymbrium officinale (L.) Scop.,,,,,,
+2196,Sisymbrium volgense M.Bieb. ex E.Fourn.,,,,,,
+2197,Sisyrinchium palmifolium L.,,,,,,
+2198,Sisyrinchium rosulatum E.P.Bicknell,,,,,,
+2199,Sixalix atropurpurea (L.) Greuter & Burdet,,,,,,
+2200,Smithiantha zebrina (Regel) Kuntze,,,,,,
+2201,Solandra grandiflora Sw.,,,,,,
+2203,Solandra maxima (Sessé & Moc.) P.S.Green,,,,,2017,GBIF
+2204,Solanum aethiopicum L.,,,,,,
+2205,Solanum americanum Mill.,,,,,1811,GBIF
+2206,Solanum anguivi Lam.,,,,,1833,GBIF
+2207,Solanum asperolanatum Ruiz & Pav.,,,,,1922,GBIF
+2208,Solanum aureitomentosum Bitter,,,,,1928,GBIF
+2209,Solanum barbisetum Nees,,,,,1869,GBIF
+2211,Solanum bonariense L.,,,,,,
+2212,Solanum carolinense L.,Seed/Plant Contamination,3,Seed contaminant;Contaminant on plants,CABI-ISC,2015,GBIF
+2213,Solanum dulcamara L.,,,,,1802,GBIF
+2214,Solanum elaeagnifolium Cav.,Seed Contaminant,3,Seed contaminant,CABI-ISC,1953,GBIF
+2215,Solanum erianthum D.Don,Cultivation,2,Agriculture,CABI-ISC,1796,GBIF
+2216,Solanum flaccidum Vell.,,,,,,
+2217,Solanum glaucophyllum Desf.,,,,,1902,GBIF
+2219,Solanum laxum Spreng.,,,,,1933,GBIF
+2221,Solanum mammosum L.,Insecticide,2,Other escape from confinement,CABI-ISC,1989,GBIF
+2222,Solanum marginatum L.f.,,,,,1962,GBIF
+2223,Solanum mauritianum Scop.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1814,GBIF
+2225,Solanum myriacanthum Dunal,,,,,1957,GBIF
+2226,Solanum nigrum L.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Singh, K., et al. 2010. State-level inventory of invasive alien plants, their source regions and use potential. - Curr. Sci. 99: 107-114.)",1825,GBIF
+2227,Solanum pseudocapsicum L.,,,,,1886,GBIF
+2228,Solanum seaforthianum Andrews,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1907,GBIF
+2229,Solanum sisymbriifolium Lam.,,,,,1885,GBIF
+2230,Solanum torvum Sw.,Ornamental; Seed Contaminant,"2,3",Ornamental purpose other than horticulture;Seed contaminant,CABI-ISC,1808,GBIF
+2231,Solanum triquetrum Cav.,,,,,,
+2232,Solanum tuberosum L.,"Crop production, Escape from confinement, Food, Forage, Research",2,Agriculture;Live food;Research,CABI-ISC,,
+2233,Solanum viarum Dunal,Medicinal,1,Release in nature for use,CABI-ISC,1912,GBIF
+2236,Solidago canadensis L.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1932,GBIF
+2237,Solidago chilensis Meyen,,,,,1976,GBIF
+2238,Solidago gigantea Aiton,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,,
+2239,Solidago nemoralis Aiton,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,,
+2240,Soliva anthemifolia (Juss.) Sweet,,,,,1968,GBIF
+2241,Sonchus arvensis L.,,,,,1927,GBIF
+2242,Sonchus asper (L.) Hill,Commodity Contaminant,3,Transportation of habitat material,CABI-ISC,1877,GBIF
+2243,Sonchus oleraceus (L.) L.,Seed Contaminant,3,Seed contaminant,CABI-ISC,1812,GBIF
+2244,Sonchus wightianus DC.,,,,,1866,GBIF
+2245,Sophora davidii (Franch.) Pavol.,,,,,,
+2246,Sophora secundiflora (Ortega) DC.,,,,,,
+2247,Sorbus domestica L.,,,,,,
+2248,Sorghum arundinaceum (Desv.) Stapf,,,,,1837,GBIF
+2249,Sorghum bicolor (L.) Moench,,,,,1820,GBIF
+2250,Sorghum halepense (L.) Pers.,Cultivation; Fodder; Seed Contamination; Transport,"2,3,4",Agriculture;Seed contaminant;Organic packing material,CABI-ISC,1845,GAFRD
+2251,Sorghum purpureosericeum (A.Rich.) Schweinf. & Asch.,,,,,1888,GBIF
+2252,Sparganium erectum L.,,,,,1958,GBIF
+2253,Spartina alterniflora Loisel.,Accidental,,,,,
+2256,Spergula arvensis L.,,,,,1933,GBIF
+2257,Spermacoce alata Aubl.,,,,,1977,GBIF
+2258,Spermacoce articularis L.f.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Singh, K., et al. 2010. State-level inventory of invasive alien plants, their source regions and use potential. - Curr. Sci. 99: 107-114.)",1799,GBIF
+2259,Spermacoce pusilla Wall.,,,,,1833,GBIF
+2260,Spermacoce remota Lam.,,,,,2014,GBIF
+2261,Spermacoce verticillata L.,Ornamental; Medicinal,"1,2",Ornamental purpose other than horticulture;Release in nature for use,CABI-ISC,1880,GBIF
+2262,Sphaeranthus africanus L.,,,,,1905,GBIF
+2263,Sphaeranthus senegalensis DC.,,,,,1978,GBIF
+2264,Sphagneticola calendulacea (L.) Pruski,,,,,1809,GBIF
+2265,Sphagneticola trilobata (L.) Pruski,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1881,GBIF
+2266,Spigelia anthelmia L.,,,,,2015,GBIF
+2268,Spiraea cantoniensis Lour.,,,,,1815,GBIF
+2269,Spiraea japonica L.f.,,,,,1886,GBIF
+2270,Spiraea nipponica Maxim.,,,,,,
+2273,Sporobolus africanus (Poir.) Robyns & Tournay,Pasture Plant; Plant contaminant,"1,3",Landscape improvement in the wild;Plant contaminant,CABI-ISC,,
+2274,Sporobolus diandrus (Retz.) P.Beauv.,,,,,1828,GBIF
+2275,Sprekelia formosissima (L.) Herb.,,,,,,
+2276,Stachytarpheta cayennensis (Rich.) Vahl,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1949,GBIF
+2277,Stachytarpheta jamaicensis (L.) Vahl,,,,,1880,GBIF
+2278,Stachytarpheta mutabilis (Jacq.) Vahl,,,,,1847,GBIF
+2279,Stachytarpheta urticifolia (Salisb.) Sims,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1949,GBIF
+2280,Stapelia gigantea N.E.Br.,,,,,,
+2281,Stapelia grandiflora Masson,,,,,,
+2283,Stellaria media (L.) Vill.,,,,,1843,GBIF
+2284,Stemodia verticillata (Mill.) Hassl.,,,,,2015,GBIF
+2285,Stenocarpus salignus R.Br.,,,,,,
+2286,Stenotaphrum secundatum (Walter) Kuntze,Lawn Grass,1,Landscape improvement in the wild,CABI-ISC,,
+2288,Steriphoma paradoxum (Jacq.) Endl.,,,,,,
+2289,Stewartia pseudocamellia Maxim.,,,,,,
+2290,Stigmaphyllon ciliatum (Lam.) A.Juss.,,,,,,
+2291,Stigmaphyllon emarginatum (Cav.) A.Juss.,,,,,,
+2292,Stipagrostis hirtigluma (Steud. ex Trin. & Rupr.) De Winter,,,,,2013,GBIF
+2293,Stipagrostis plumosa Munro ex T.Anderson,,,,,2013,GBIF
+2294,Stokesia laevis (Hill) Greene,,,,,,
+2295,Strelitzia reginae Banks,,,,,,
+2296,Streptosolen jamesonii (Benth.) Miers,,,,,2020,GBIF
+2297,Striga gesnerioides (Willd.) Vatke,,,,,1964,GBIF
+2298,Strobilanthes lanata Nees,,,,,,
+2299,Strophanthus gratus (Wall. & Hook.) Baill.,,,,,,
+2301,Struchium sparganophorum (L.) Kuntze,,,,,1974,GBIF
+2303,Stuckenia filiformis (Pers.) Börner,,,,,1940,GBIF
+2305,Stuckenia pectinata (L.) Börner,,,,,1930,GBIF
+2306,Stylosanthes fruticosa (Retz.) Alston,,,,,1833,GBIF
+2307,Stylosanthes guianensis (Aubl.) Sw.,,,,,2015,GBIF
+2308,Stylosanthes hamata (L.) Taub.,,,,,1880,GBIF
+2309,Stylosanthes humilis Kunth,,,,,,
+2312,Swietenia mahagoni (L.) Jacq.,,,,,1867,GBIF
+2313,Syagrus romanzoffiana (Cham.) Glassman,,,,,2016,GBIF
+2314,Symphyotrichum cordifolium (L.) G.L.Nesom,,,,,,
+2315,Symphyotrichum laeve (L.) Á.Löve & D.Löve,,,,,,
+2316,Symphytum officinale L.,,,,,,
+2318,Synedrella nodiflora (L.) Gaertn.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1834,GBIF
+2321,Syzygium jambos (L.) Alston,Fuelwood; Fencing,2,Forestry;Other escape from confinement,CABI-ISC,1847,GBIF
+2329,Tabernaemontana amygdalifolia Jacq.,,,,,,
+2330,Tabernaemontana citrifolia L.,,,,,,
+2331,Tagetes erecta L.,,,,,1794,GAFRD
+2332,Tagetes lucida Cav.,,,,,,
+2333,Tagetes minuta L.,Ornamental; Medicinal; Perfume; Accidentally,"1,2",Ornamental purpose other than horticulture;Release in nature for use;Other escape from confinement,"CABI-ISC, Lit (Kohli, R., et al. 2012. Plant invasion in India: An overview. - In: Bhatt, J. R., et al. (eds.), Invasive alien plants: an ecological appraisal for the Indian subcontinent. CABI, pp. 1-9.)",1986,GBIF
+2335,Talinum fruticosum (L.) Juss.,,,,,2010,GBIF
+2336,Talinum paniculatum (Jacq.) Gaertn.,,,,,,
+2338,Tamarindus indica L.,,,,,1826,GBIF
+2339,Tanacetum cinerariifolium (Trevir.) Sch.Bip.,,,,,1947,GBIF
+2340,Tanacetum parthenium (L.) Sch.Bip.,,,,,1905,GBIF
+2341,Taraxacum campylodes G.E.Haglund,,,,,,
+2342,"Tarlmounia elliptica (DC.) H.Rob., S.C.Keeley, Skvarla & R.Chan",,,,,,
+2343,Taxillus tomentosus Tiegh.,,,,,1963,GBIF
+2346,Tecoma capensis (Thunb.) Lindl.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1845,GAFRD
+2348,Tecoma stans Griseb.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1827,GBIF
+2349,Tephrosia purpurea (L.) Pers.,,,,,1811,GBIF
+2351,Teramnus labialis (L.f.) Spreng.,,,,,1702,GBIF
+2357,Tetradenia riparia (Hochst.) Codd,,,,,1987,GBIF
+2358,Tetragonia tetragonioides (Pall.) Kuntze,Trade; Garden Plant; Oceanic Currents,"2,5",Ornamental purpose other than horticulture;Interconnected waterways/basins/seas,CABI-ISC,,
+2360,Teucrium fruticans L.,,,,,,
+2361,Thalia geniculata L.,,,,,,
+2363,Thrinax parviflora Sw.,,,,,2016,GBIF
+2365,Thunbergia alata Bojer ex Sims,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1854,GBIF
+2366,Thunbergia erecta (Benth.) T.Anderson,,,,,1938,GBIF
+2367,Thymophylla tenuifolia (Cass.) Rydb.,,,,,1953,GBIF
+2368,Thymophylla tenuiloba (DC.) Small,,,,,,
+2369,Thymus serpyllum L.,,,,,1855,GBIF
+2373,Tibouchina urvilleana (DC.) Cogn.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1952,GBIF
+2375,Tithonia diversifolia (Hemsl.) A.Gray,Ornamental,2,Ornamental purpose other than horticulture,"Book (Kohli, R., et al. 2012. Plant invasion in India: An overview. - In: Bhatt, J. R., et al. (eds.), Invasive alien plants: an ecological appraisal for the Indian subcontinent. CABI, pp. 1-9.)",1942,GBIF
+2376,Tithonia rotundifolia (Mill.) S.F.Blake,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1953,GBIF
+2377,Tococa platyphylla Benth.,,,,,,
+2378,Torenia fournieri Linden ex E.Fourn.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",2014,GBIF
+2379,Torilis japonica (Houtt.) DC.,,,,,1933,GBIF
+2383,Tradescantia fluminensis Vell.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,,
+2386,Tradescantia zebrina Bosse,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,,
+2387,Tragopogon porrifolius L.,,,,,2019,GBIF
+2388,Triadica sebifera (L.) Small,,,,,1845,GBIF
+2389,Tribulus cistoides L.,Oceanic Currents,5,Interconnected waterways/basins/seas,CABI-ISC,,
+2390,Tribulus pentandrus Forssk.,,,,,,
+2391,Tribulus terrestris L.,Commodity Contaminant,3,Transportation of habitat material,CABI-ISC,1702,GBIF
+2392,Tridax procumbens (L.) L.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1830,GAFRD
+2393,Trifolium alexandrinum L.,,,,,1803,GAFRD
+2394,Trifolium cernuum Brot.,,,,,,
+2395,Trifolium dubium Sibth.,,,,,,
+2396,Trifolium fragiferum L.,,,,,,
+2397,Trifolium hybridum L.,Soil Enrichment; Fodder,"1,2",Introduction for conservation purposes;Agriculture,CABI-ISC,,
+2398,Trifolium incarnatum L.,,,,,,
+2399,Trifolium pratense L.,,,,,1856,GBIF
+2400,Trifolium repens L.,,,,,1851,GBIF
+2401,Trifolium resupinatum L.,,,,,1933,GBIF
+2402,Trifolium subterraneum L.,,,,,2018,GBIF
+2403,Trifolium tomentosum L.,,,,,1993,GBIF
+2406,Triplaris americana L.,Ornamental; Horticultural,2,Ornamental purpose other than horticulture;Horticulture,CABI-ISC,1855,GBIF
+2407,Tripsacum laxum Nash,,,,,,
+2409,Triumfetta rhomboidea Jacq.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1847,GBIF
+2411,Tropaeolum minus L.,,,,,,
+2412,Tropaeolum pentaphyllum Lam.,,,,,,
+2413,Tropaeolum peregrinum L.,,,,,,
+2414,Turbina corymbosa (L.) Raf.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1887,GBIF
+2415,Turnera subulata Sm.,,,,,2010,GBIF
+2416,Turnera ulmifolia L.,Ornamental;Medicinal,"1,2",Ornamental purpose other than horticulture;Release in nature for use,CABI-ISC,1856,GBIF
+2417,Typha angustifolia L.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1900,GBIF
+2418,Typha domingensis Pers.,,,,,1830,GBIF
+2419,Ulex europaeus L.,Fodder;Hedge Plant,2,Agriculture,"Book (Hiremath, A. J. and Sundaram, B. 2013. Invasive plant species in Indian protected areas: conserving biodiversity in cultural landscapes. - In: Foxcroft, L. C., et al. (eds.), Plant invasions in protected areas. Springer Netherlands, pp. 241-266., Hiremath and Sundaram 2013)",1851,GBIF
+2420,Umbilicus rupestris (Salisb.) Dandy,,,,,,
+2421,Urena lobata L.,Fibre Crop,2,Agriculture,CABI-ISC,1831,GBIF
+2422,Urochloa mosambicensis (Hack.) Dandy,,,,,,
+2423,Urochloa panicoides P.Beauv.,Seed Contaminant; Fodder,"2,3",Agriculture;Seed contaminant,CABI-ISC,1884,GBIF
+2424,Urochondra setulosa (Trin.) C.E.Hubb.,,,,,,
+2425,Utricularia aurea Lour.,,,,,1866,GBIF
+2426,Vaccaria hispanica (Mill.) Rauschert,,,,,,
+2427,Vachellia caven (Molina) Seigler & Ebinger,,,,,,
+2428,Vachellia karroo (Hayne) Banfi & Galasso,Soil Enrichment; Fodder,"1,2",Introduction for conservation purposes;Agriculture,CABI-ISC,,
+2429,Vachellia tortilis (Forssk.) Galasso & Banfi,,,,,,
+2430,Vallisneria spiralis L.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1947,GBIF
+2431,Vangueria madagascariensis J.F.Gmel.,,,,,,
+2433,Verbascum arcturus L.,,,,,,
+2434,Verbascum thapsus L.,Medicinal,1,Release in nature for use,CABI-ISC,1800,GBIF
+2435,Verbascum virgatum Stokes,,,,,,
+2437,Verbena bonariensis L.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1843,GBIF
+2438,Verbena officinalis L.,,,,,1856,GBIF
+2439,Verbena rigida Spreng.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1940,GBIF
+2440,Verbesina encelioides (Cav.) Benth. & Hook.f. ex A.Gray,Ornamental; Medicinal; Transport,"1,2,4",Release in nature for use;Ornamental purpose other than horticulture;Organic packing material,CABI-ISC,2015,GBIF
+2443,Vernicia montana Lour.,,,,,,
+2444,Vernonia arborescens Pers.,,,,,1880,GBIF
+2445,Veronica anagallis-aquatica L.,,,,,1890,GBIF
+2446,Veronica persica Poir.,,,,,1930,GBIF
+2447,Veronica polita Fr.,,,,,1931,GBIF
+2448,Veronica speciosa R.Cunn. ex A.Cunn.,,,,,,
+2449,Veronica wyomingensis (A.Nelson) M.M.Mart.Ort. & Albach,,,,,,
+2451,Vicia hirsuta (L.) Gray,,,,,1840,GBIF
+2452,Vicia sativa L.,,,,,1851,GBIF
+2453,Vicia villosa Roth,Fodder,2,Agriculture,CABI-ISC,,
+2456,Vigna adenantha (G.Mey.) Marechal & al.,,,,,1808,GBIF
+2457,Vigna hosei (Craib) Backer,,,,,1944,GBIF
+2458,Vigna trilobata (L.) Verdc.,,,,,1845,GBIF
+2459,Vigna umbellata (Thunb.) Ohwi & H.Ohashi,,,,,1836,GBIF
+2461,Vinca major L.,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,1937,GBIF
+2462,Viola odorata L.,,,,,2014,GBIF
+2463,Viola thomsonii Oudem.,,,,,,
+2464,Viola tricolor L.,,,,,1956,GBIF
+2465,Virgilia oroboides (Bergius) Salter,,,,,1851,GBIF
+2466,Vitex agnus-castus L.,,,,,1891,GBIF
+2467,Vitex megapotamica (Spreng.) Moldenke,,,,,,
+2468,Vitex negundo L.,,,,,1784,GBIF
+2469,Vitex parviflora A.Juss.,,,,,,
+2471,Vitis vinifera L.,,,,,1856,GBIF
+2472,Vittadinia australis A.Rich.,,,,,,
+2473,Vittadinia cuneata DC.,,,,,,
+2476,Volkameria aculeata L.,,,,,2014,GBIF
+2477,Volkameria glabra (E.Mey.) Mabb. & Y.W.Yuan,,,,,,
+2478,Volkameria heterophylla Poir.,,,,,1859,GBIF
+2479,Vulpia bromoides (L.) Gray,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,,
+2480,Waltheria indica L.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",1836,GBIF
+2482,Washingtonia robusta H.Wendl.,,,,,,
+2483,Watsonia borbonica (Pourr.) Goldblatt,,,,,,
+2484,Weigela florida (Bunge) A.DC.,,,,,,
+2485,Wigandia urens (Ruiz & Pav.) Kunth,,,,,1840,GBIF
+2486,Wissadula contracta (Link) R.E.Fr.,,,,,,
+2487,Wissadula periplocifolia C.Presl,,,,,,
+2488,Wisteria sinensis (Sims) Sweet,Ornamental,2,Ornamental purpose other than horticulture,CABI-ISC,,
+2489,Withania somnifera (L.) Dunal,,,,,1789,GBIF
+2490,Wolffia columbiana H.Karst.,,,,,,
+2492,Xanthium spinosum L.,Accidental,,,,1994,GAFRD
+2493,Xanthium strumarium L.,Forage; Seed Contaminant,"2,3",Agriculture;Seed contaminant,CABI-ISC,1818,GBIF
+2494,Xerochrysum bracteatum (Vent.) Tzvelev,,,,,1845,GBIF
+2495,Youngia japonica (L.) DC.,Accidental,"3,4",Contaminant or stowaway (mentioned as accidental),"Lit (Sekar, K. C. 2012. Invasive alien plants of Indian Himalayan region—diversity and implication. - American Journal of Plant Sciences 2012: 177-184.)",,
+2497,Zamia furfuracea L.f. ex Aiton,,,,,,
+2498,Zannichellia palustris L.,,,,,1847,GBIF
+2499,Zantedeschia aethiopica (L.) Spreng.,,,,,,
+2502,Zea mexicana (Schrad.) Kuntze,,,,,,
+2504,Zephyranthes carinata Herb.,,,,,1933,GBIF
+2507,Zephyranthes rosea Lindl.,,,,,2013,GBIF
+2508,Zinnia angustifolia Kunth,,,,,,
+2509,Zinnia elegans L.,,,,,1851,GBIF
+2510,Zinnia peruviana (L.) L.,,,,,1984,GBIF
+2512,Ziziphus jujuba Mill.,,,,,1826,GBIF
+2513,Zornia gibbosa Span.,,,,,1831,GBIF
+2514,Zoysia japonica Steud.,,,,,,

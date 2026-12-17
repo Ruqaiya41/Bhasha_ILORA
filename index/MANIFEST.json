@@ -1,0 +1,9 @@
+{
+  "model_id": "param2-embedding",
+  "index_type": "single_vector",
+  "dim": 2048,
+  "view_count": 1747,
+  "species_count": 1747,
+  "chunks_sha256": "c9d874a8e6450593a9b1359b2c87ed4545c7c38daa7d9617a525115644383f4f",
+  "built_at_utc": "2026-12-16T21:55:00+00:00"
+}

@@ -1,0 +1,1748 @@
+acc_species_id,Acc_Species_Name,NL.Plant,NL.Plant.Price(Rs),NL.Plants.Booked,NL.Seed,NL.Seed.Price(Rs),NL.Seed.Weight(kg),NL.Seed.Numbers,NL.Seed.Booked,PL.Plant.Price(Rs),Source
+2,Abelmoschus manihot (L.) Medik.,,,,,,,,,,
+3,Abutilon auritum (Wall. ex Link) Sweet,,,,,,,,,,
+5,Acacia auriculiformis Benth.,1.0,249.0,285,1.0,945.0,0.5,,185.0,375.0,NL;PL
+7,Acacia balfourii Woodrow,,,,,,,,,,
+8,Acacia concurrens Pedley,,,,,,,,,,
+10,Acacia cornigera (L.) Willd.,,,,,,,,,,
+11,Acacia cultriformis G.Don,,,,,,,,,,
+12,Acacia dealbata Link,,,,1.0,1823.0,0.5,,,519.0,NL;PL
+13,Acacia decora Rchb.f.,,,,,,,,,,
+16,Acacia farnesiana (L.) Willd.,,,,1.0,742.0,0.5,,169.0,419.0,NL;PL
+17,Acacia holosericea G.Don,1.0,,276,,,,,,,NL
+19,Acacia linifolia (Vent.) Willd.,,,,,,,,,,
+20,Acacia longifolia (Andrews) Willd.,,,,,,,,,,
+23,Acacia mearnsii De Wild.,,,,1.0,1823.0,0.5,,295.0,399.0,NL;PL
+24,Acacia melanoxylon R.Br.,,,,,,,,,,
+25,Acacia myrtifolia (Sm.) Willd.,,,,,,,,,,
+26,Acacia neriifolia Benth.,,,,,,,,,,
+27,Acacia nilotica (L.) Delile,,,,1.0,477.0,,,122.0,49.0,NL;PL
+28,Acacia omalophylla Benth.,,,,,,,,,,
+29,Acacia paradoxa DC.,,,,,,,,,,
+31,Acacia pulchella R.Br.,,,,,,,,,,
+32,Acacia pycnantha Benth.,,,,,,,,,,
+33,Acacia retinodes Schltdl.,,,,,,,,,,
+34,Acacia richii A.Gray,,,,,,,,,,
+36,Acacia saligna (Labill.) H.L.Wendl.,,,,,,,,,,
+37,Acacia senegal (L.) Willd.,,,,1.0,399.0,1,,,,NL
+38,Acacia sphaerocephala Cham. & Schltdl.,,,,,,,,,,
+40,Acacia truncata Hoffmanns.,,,,,,,,,,
+41,Acacia verticillata (L'Her.) Willd.,,,,,,,,,,
+46,Acalypha ciliata Forssk.,,,,,,,,,,
+49,Acanthospermum hispidum DC.,,,,,,,,,499.0,PL
+50,Acanthus mollis L.,,,,,,,,,,
+51,Acanthus montanus (Nees) T.Anderson,1.0,,131,,,,,,299.0,NL;PL
+53,Acer pseudoplatanus L.,,,,,,,,,,
+54,Achetaria azurea (Linden) V.C.Souza,,,,,,,,,,
+55,Achillea millefolium L.,1.0,,226,,,,,,399.0,NL;PL
+57,Achimenes longiflora DC.,,,,,,,,,,
+58,Achyranthes aspera L.,,,,,,,,,899.0,PL
+59,Acmella ciliata (Kunth) Cass.,,,,,,,,,,
+60,Acmella radicans (Jacq.) R.K.Jansen,,,,,,,,,,
+61,Acmella uliginosa (Sw.) Cass.,,,,,,,,,399.0,PL
+66,Adenophyllum cooperi (A.Gray) Strother,,,,,,,,,,
+67,Adenostemma lavenia (L.) Kuntze,,,,,,,,,,
+68,Adonidia merrillii (Becc.) Becc.,,,,,,,,,799.0,PL
+69,Aechmea nudicaulis (L.) Griseb.,1.0,,12,,,,,,299.0,NL;PL
+70,Aeluropus lagopoides (L.) Thwaites,,,,,,,,,,
+71,Aeonium arboreum Webb & Berthel.,1.0,,249,,,,,,299.0,NL;PL
+72,Aerva javanica (Burm.f.) Juss. ex Schult.,,,,,,,,,,
+73,Aeschynomene americana L.,,,,,,,,,399.0,PL
+74,Aeschynomene brasiliana (Poir.) DC.,,,,,,,,,,
+75,Aeschynomene indica L.,,,,,,,,,399.0,PL
+78,Agapanthus africanus (L.) Hoffmanns.,1.0,,281,,,,,,299.0,NL;PL
+79,Agapanthus praecox Willd.,,,,,,,,,,
+82,Agave americana L.,1.0,549.0,13,,,,,,535.0,NL;PL
+83,Agave cantala (Haw.) Roxb. ex Salm-Dyck,,,,,,,,,,
+85,Agave salmiana Otto ex Salm-Dyck,,,,,,,,,535.0,PL
+87,Agave vera-cruz Mill.,,,,,,,,,,
+89,Agave vivipara L.,,,,,,,,,399.0,PL
+90,Ageratina adenophora (Spreng.) R.M.King & H.Rob.,,,,,,,,,399.0,PL
+91,Ageratina ligustrina (DC.) R.M.King & H.Rob.,,,,,,,,,,
+92,Ageratina riparia (Regel) R.M.King & H.Rob.,,,,,,,,,,
+93,Ageratum conyzoides (L.) L.,,,,,,,,,299.0,PL
+94,Ageratum houstonianum Mill.,1.0,,246,,,,,,,NL
+96,Agonis flexuosa (Muhl. ex Willd.) Sweet,,,,,,,,,,
+97,Agrostemma githago L.,,,,,,,,,,
+98,Agrostis idahoensis Nash,,,,,,,,,,
+99,Aidia cochinchinensis Lour.,,,,,,,,,,
+100,Ailanthus altissima (Mill.) Swingle,,,,,,,,,,
+101,Aiphanes horrida (Jacq.) Burret,,,,,,,,,,
+102,Albizia lebbeck (L.) Benth.,,,,1.0,1295.0,0.5,,24.0,899.0,NL;PL
+103,Albizia niopoides (Benth.) Burkart,,,,,,,,,,
+105,Alcea rosea L.,1.0,,214,,,,,,499.0,NL;PL
+107,Aleurites rockinghamensis (Baill.) P.I.Forst.,,,,,,,,,,
+108,Alisma gramineum Lej.,,,,,,,,,,
+109,Alisma lanceolatum With.,,,,,,,,,,
+111,Allamanda cathartica L.,1.0,349.0,488,,,,,,499.0,NL;PL
+113,Alliaria petiolata (M.Bieb.) Cavara & Grande,,,,,,,,,,
+114,Allium ampeloprasum L.,,,,,,,,,,
+117,Allocasuarina acuaria (F.Muell.) L.A.S.Johnson,,,,,,,,,,
+118,Allocasuarina littoralis (Salisb.) L.A.S.Johnson,,,,,,,,,,
+119,Allocasuarina torulosa (Aiton) L.A.S.Johnson,,,,,,,,,,
+120,Allocasuarina verticillata (Lam.) L.A.S.Johnson,,,,,,,,,,
+121,Alnus glutinosa (L.) Gaertn.,,,,,,,,,,
+125,Aloe vera (L.) Burm.f.,1.0,249.0,49,,,,,,18.0,NL;PL
+126,Alopecurus aequalis Sobol.,,,,,,,,,,
+127,Alopecurus arundinaceus Poir.,,,,,,,,,,
+128,Aloysia citriodora Palau,,,,,,,,,,
+129,Alphitonia excelsa (Fenzl) Reissek ex Benth.,,,,,,,,,,
+131,Alpinia oceanica Burkill,,,,,,,,,,
+132,Alpinia purpurata (Vieill.) K.Schum.,1.0,349.0,48,,,,,,299.0,NL;PL
+133,Alpinia vittata W.Bull,,,,,,,,,399.0,PL
+135,Alstonia neriifolia D.Don,,,,,,,,,,
+136,Alstroemeria aurea Graham,,,,,,,,,499.0,PL
+137,Alternanthera bettzickiana (Regel) G.Nicholson,,,,,,,,,,
+138,Alternanthera brasiliana (L.) Kuntze,,,,,,,,,,
+139,Alternanthera caracasana Kunth,,,,,,,,,,
+140,Alternanthera ficoidea (L.) Sm.,1.0,249.0,147,,,,,,,NL
+141,Alternanthera littoralis P.Beauv.,,,,,,,,,,
+142,Alternanthera paronychioides A.St.-Hil.,,,,,,,,,,
+143,Alternanthera philoxeroides (Mart.) Griseb.,,,,,,,,,,
+144,Alternanthera pungens Kunth,,,,,,,,,899.0,PL
+145,Alternanthera sessilis (L.) R.Br. ex DC.,,,,,,,,,899.0,PL
+146,Alternanthera spinosa (Hornem.) Schult.,,,,,,,,,,
+147,Althaea ludwigii L.,,,,,,,,,,
+148,Althaea officinalis L.,1.0,,196,,,,,,,NL
+149,Alysicarpus vaginalis (L.) DC.,,,,,,,,,,
+150,Amaranthus blitum L.,,,,,,,,,,
+151,Amaranthus caudatus L.,1.0,,255,,,,,,399.0,NL;PL
+152,Amaranthus cruentus L.,,,,,,,,,,
+153,Amaranthus hybridus L.,,,,,,,,,,
+154,Amaranthus palmeri S.Watson,,,,,,,,,,
+155,Amaranthus polygonoides L.,,,,,,,,,,
+156,Amaranthus retroflexus L.,,,,,,,,,,
+157,Amaranthus spinosus L.,,,,,,,,,249.0,PL
+158,Amaranthus tricolor L.,,,,,,,,,,
+159,Amaranthus viridis L.,,,,,,,,,,
+160,Amaryllis belladonna L.,,,,1.0,69.0,,4.0,125.0,449.0,NL;PL
+162,Ambrosia artemisiifolia L.,,,,,,,,,,
+163,Ambrosia polystachya DC.,,,,,,,,,,
+166,Amphilophium buccinatorium (DC.) L.G.Lohmann,,,,,,,,,,
+167,Anacardium occidentale L.,,,,,,,,,415.0,PL
+168,Anacyclus australis Sieber,,,,,,,,,,
+169,Anagallis arvensis L.,,,,,,,,,,
+173,Andropogon hallii Hack.,,,,,,,,,,
+174,Anemone hupehensis (É.Lemoine) É.Lemoine,,,,,,,,,,
+175,Anethum graveolens L.,,,,,,,,,899.0,PL
+176,Angelonia biflora Benth.,,,,,,,,,,
+177,Angelonia gardneri Hook.,,,,,,,,,,
+179,Angophora floribunda (Sm.) Sweet,,,,,,,,,,
+180,Angophora subvelutina F.Muell.,,,,,,,,,,
+181,Anigozanthos flavidus DC.,,,,,,,,,,
+183,Annona glabra L.,,,,,,,,,,
+188,Anoda cristata (L.) Schltdl.,,,,,,,,,,
+189,Anredera baselloides (Kunth) Baill.,,,,,,,,,,
+190,Anredera cordifolia (Ten.) Steenis,,,,,,,,,,
+191,Anthemis cotula L.,,,,,,,,,,
+192,Anthoxanthum odoratum L.,,,,,,,,,,
+194,Anthurium andraeanum Linden ex André,,,,,,,,,,
+195,Anthurium spathiphyllum N.E.Br.,,,,,,,,,,
+196,Antigonon leptopus Hook. & Arn.,,,,,,,,,399.0,PL
+197,Antirrhinum majus L.,,,,,,,,,,
+198,Aphelandra arborea (Mill.) M.R.Almeida,,,,,,,,,,
+199,Aphelandra aurantiaca (Scheidw.) Lindl.,,,,,,,,,,
+201,Aphelandra scabra (Vahl) Sm.,,,,,,,,,,
+202,Aphloia theiformis (Vahl) Benn.,,,,,,,,,,
+203,Apium graveolens L.,1.0,,11,,,,,,,NL
+204,Aponogeton abyssinicus Hochst. ex A.Rich.,,,,,,,,,,
+205,Aponogeton distachyos L.f.,,,,,,,,,,
+206,Aquilegia vulgaris L.,,,,,,,,,,
+207,Arachis glabrata Benth.,,,,,,,,,799.0,PL
+209,Arachis pintoi Krapov. & W.C.Greg.,,,,,,,,,399.0,PL
+214,Araucaria heterophylla (Salisb.) Franco,,,,,,,,,399.0,PL
+215,Arceuthobium minutissimum Hook.f.,,,,,,,,,,
+216,Arceuthobium oxycedri (DC.) M.Bieb.,,,,,,,,,,
+217,Archontophoenix cunninghamiana (H.Wendl.) H.Wendl. & Drude,,,,,,,,,,
+218,Arctium lappa L.,,,,,,,,,,
+221,Ardisia crenata Sims,1.0,,15,,,,,,499.0,NL;PL
+222,Areca catechu L.,,,,1.0,141.0,0.5,,19.0,399.0,NL;PL
+223,Arenaria serpyllifolia L.,,,,,,,,,,
+224,Arenga obtusifolia Mart.,,,,,,,,,,
+227,Argemone mexicana L.,,,,,,,,,899.0,PL
+228,Argemone ochroleuca Sweet,,,,,,,,,,
+229,Argemone subfusiformis Ownbey,,,,,,,,,,
+231,Aristea ecklonii Baker,,,,,,,,,299.0,PL
+232,Aristida adscensionis L.,,,,,,,,,,
+233,Aristida mutabilis Trin. & Rupr.,,,,,,,,,,
+237,Aristolochia inflata Kunth,,,,,,,,,,
+244,"Armoracia rusticana P.Gaertn., B.Mey. & Scherb.",1.0,,277,,,,,,,NL
+246,Artemisia dracunculus L.,1.0,,2,,,,,,,NL
+247,Artemisia siversiana Ehrh. ex Willd.,,,,,,,,,,
+249,Arundo donax L.,1.0,,196,,,,,,499.0,NL;PL
+250,Asclepias curassavica L.,1.0,,196,,,,,,499.0,NL;PL
+251,Asparagus africanus Lam.,,,,,,,,,,
+252,Asparagus densiflorus (Kunth) Jessop,1.0,349.0,1138,,,,,,262.0,NL;PL
+253,Asparagus officinalis L.,,,,,,,,,469.0,PL
+255,Asphodelus tenuifolius Cav.,,,,,,,,,,
+256,Aster amellus L.,,,,,,,,,,
+258,Atriplex hortensis L.,,,,,,,,,,
+259,Atriplex vesicaria Heward ex Benth.,,,,,,,,,,
+260,Attalea speciosa Mart.,,,,,,,,,,
+261,Avena sativa L.,,,,,,,,,,
+262,Avena sterilis L.,,,,,,,,,,
+265,Axonopus compressus (Sw.) P.Beauv.,,,,,,,,,,
+266,Axonopus fissifolius (Raddi) Kuhlm.,,,,,,,,,,
+267,Ayapana triplinervis (Vahl) R.M.King & H.Rob.,,,,,,,,,,
+268,Azadirachta indica A.Juss.,,,,1.0,185.0,0.5,,148.0,899.0,NL;PL
+269,Azolla filiculoides Lam.,,,,,,,,,,
+270,Babiana stricta (Aiton) Ker Gawl.,,,,,,,,,,
+271,Babiana villosa (Aiton) Ker Gawl.,,,,,,,,,,
+272,Bacopa monnieri (L.) Wettst.,1.0,349.0,795,,,,,,39.0,NL;PL
+276,Bambusa vulgaris Schrad.,,,,,,,,,,
+278,Banksia marginata Cav.,,,,,,,,,,
+281,Barbarea intermedia Boreau,,,,,,,,,,
+282,Barbarea verna (Mill.) Asch.,,,,,,,,,,
+283,Barleria cristata L.,1.0,,221,,,,,,299.0,NL;PL
+286,Bartlettina sordida (Less.) R.M.King & H.Rob.,,,,,,,,,,
+294,Bauhinia purpurea L.,,,,1.0,85.0,0.5,,257.0,,NL
+295,Bauhinia rufescens Lam.,,,,,,,,,,
+298,Beaucarnea recurvata Lem.,1.0,549.0,47,,,,,,554.0,NL;PL
+300,Begonia cucullata Willd.,,,,,,,,,,
+301,Begonia hirtella Link,,,,,,,,,,
+303,Bellis annua L.,,,,,,,,,,
+304,Bellis perennis L.,,,,,,,,,,
+308,Bidens aristosa (Michx.) Britton,,,,,,,,,,
+309,Bidens biternata (Lour.) Merr. & Sherff,,,,,,,,,,
+310,Bidens cernua L.,,,,,,,,,,
+311,Bidens pilosa L.,,,,,,,,,,
+312,Bidens triplinervia Kunth,,,,,,,,,,
+313,Bignonia binata Thunb.,,,,,,,,,,
+314,Bignonia callistegioides Cham.,,,,,,,,,,
+317,Billardiera heterophylla (Lindl.) L.W.Cayzer & Crisp,,,,,,,,,,
+318,Biophytum sensitivum (L.) DC.,,,,,,,,,899.0,PL
+320,Blainvillea acmella (L.) Philipson,,,,,,,,,,
+322,Blumea eriantha DC.,,,,,,,,,,
+323,Blumea lacera (Burm.f.) DC.,1.0,,273,,,,,,,NL
+324,Blumea obliqua (L.) Druce,,,,,,,,,,
+326,Boerhavia diffusa L.,,,,,,,,,,
+327,Boerhavia erecta L.,1.0,,181,,,,,,899.0,NL;PL
+328,Boesenbergia rotunda (L.) Mansf.,,,,,,,,,,
+330,Bomarea multiflora (L.f.) Mirb.,,,,,,,,,,
+331,Borago officinalis L.,1.0,,248,,,,,,,NL
+332,Borassus flabellifer L.,1.0,,168,,,,,,899.0,NL;PL
+333,Bougainvillea glabra Choisy,1.0,249.0,111,,,,,,399.0,NL;PL
+334,Bougainvillea spectabilis Willd.,1.0,,129,,,,,,399.0,NL;PL
+335,Brachiaria brizantha (A.Rich.) Stapf,,,,,,,,,,
+336,Brachiaria decumbens Stapf,,,,,,,,,,
+337,Brachiaria mutica (Forssk.) Stapf,,,,,,,,,,
+338,Brachiaria ramosa (L.) Stapf,,,,,,,,,,
+339,Brachiaria villosa (Lam.) A.Camus,,,,,,,,,,
+341,Brachychiton discolor F.Muell.,,,,,,,,,,
+345,Brassica juncea (L.) Czern.,,,,,,,,,899.0,PL
+349,Brassica rapa L.,,,,,,,,,,
+350,Brassica tournefortii Gouan,,,,,,,,,,
+351,Brexia madagascariensis (Lam.) Thouars ex Ker Gawl.,,,,,,,,,,
+352,Breynia disticha J.R.Forst. & G.Forst.,1.0,449.0,134,,,,,,299.0,NL;PL
+353,Briza maxima L.,,,,,,,,,,
+354,Briza minor L.,,,,,,,,,,
+355,Bromus arvensis L.,,,,,,,,,,
+356,Bromus catharticus Vahl,,,,,,,,,,
+357,Bromus diandrus Roth,,,,,,,,,,
+358,Bromus inermis Leyss.,,,,,,,,,,
+359,Bromus tectorum L.,,,,,,,,,,
+361,Broussonetia papyrifera (L.) L'Hér. ex Vent.,,,,1.0,3516.0,0.5,,24.0,99.0,NL;PL
+363,Browallia speciosa Hook.,,,,,,,,,,
+369,Brugmansia suaveolens (Willd.) Sweet,,,,,,,,,199.0,PL
+370,Brugmansia versicolor Lagerh.,,,,,,,,,,
+371,Brunfelsia americana L.,1.0,399.0,,,,,,,499.0,NL;PL
+373,Brunfelsia grandiflora D.Don,,,,,,,,,299.0,PL
+376,Brunfelsia undulata Sw.,,,,,,,,,,
+378,Brya ebenus (L.) DC.,1.0,,272,,,,,,499.0,NL;PL
+380,Bryophyllum fedtschenkoi (Raym.-Hamet & H.Perrier) Lauz.-March.,,,,,,,,,299.0,PL
+381,Bryophyllum pinnatum (Lam.) Oken,,,,,,,,,349.0,PL
+383,Buddleja davidii Franch.,1.0,,15,,,,,,,NL
+384,Buddleja lindleyana Fortune,,,,,,,,,,
+387,Butia yatay (Mart.) Becc.,,,,,,,,,,
+388,Butomus umbellatus L.,,,,,,,,,,
+389,Buxus sempervirens L.,,,,,,,,,,
+390,Byrsonima verbascifolia (L.) DC.,,,,,,,,,,
+391,Cabomba caroliniana A.Gray,,,,,,,,,,
+392,Cabomba furcata Schult. & Schult.f.,,,,,,,,,,
+395,Caesalpinia gilliesii (Hook.) D.Dietr.,,,,,,,,,,
+401,Caladium bicolor (Aiton) Vent.,1.0,749.0,262,,,,,,299.0,NL;PL
+403,Calanthe striata R.Br. ex Lindl.,,,,,,,,,,
+404,Calathea ornata (Linden) Körn.,1.0,649.0,251,,,,,,299.0,NL;PL
+405,Calathea zebrina (Sims) Lindl.,1.0,399.0,1746,,,,,,399.0,NL;PL
+406,Calceolaria mexicana Benth.,,,,,,,,,,
+407,Calceolaria tripartita Ruiz & Pav.,,,,,,,,,,
+408,Calendula officinalis L.,,,,,,,,,,
+409,Callaeum macropterum (DC.) D.M.Johnson,,,,,,,,,,
+413,Calliandra inermis (L.) Druce,,,,,,,,,,
+414,Calliandra surinamensis Benth.,,,,,,,,,,
+415,Calliandra tergemina (L.) Benth.,,,,,,,,,,
+417,Callisia repens (Jacq.) L.,,,,,,,,,299.0,PL
+419,Callistemon citrinus (Curtis) Skeels,,,,1.0,1155.0,0.5,,274.0,349.0,NL;PL
+424,Callistemon salignus (Sm.) Colv. ex Sweet,,,,,,,,,,
+425,Callistemon viminalis (Sol. ex Gaertn.) G.Don,,,,,,,,,,
+428,Callitris rhomboidea R.Br. ex Rich. & A.Rich.,,,,,,,,,,
+429,Calluna vulgaris (L.) Hull,,,,,,,,,,
+431,Calopogonium mucunoides Desv.,,,,,,,,,,
+432,Calotropis gigantea (L.) Dryand.,1.0,199.0,182,,,,,,499.0,NL;PL
+433,Calotropis procera (Aiton) Dryand.,,,,,,,,,,
+435,Calyptocarpus vialis Less.,,,,,,,,,,
+437,Camellia sinensis (L.) Kuntze,1.0,,18,,,,,,499.0,NL;PL
+438,Campanula drabifolia Sm.,,,,,,,,,,
+439,Campanula medium L.,,,,,,,,,,
+440,Campanula rapunculoides L.,,,,,,,,,,
+444,Canarium vulgare Leenh.,,,,,,,,,,
+445,Canavalia africana Dunn,,,,,,,,,,
+450,Cannabis sativa L.,1.0,,246,,,,,,499.0,NL;PL
+451,Canscora diffusa (Vahl) R.Br. ex Roem. & Schult.,,,,,,,,,899.0,PL
+452,Capsella bursa-pastoris (L.) Medik.,,,,,,,,,,
+456,Cardamine africana L.,,,,,,,,,,
+457,Cardamine flexuosa With.,,,,,,,,,,
+458,Cardamine hirsuta L.,,,,,,,,,,
+459,Cardamine trichocarpa Hochst. ex A.Rich.,,,,,,,,,,
+460,Cardiospermum halicacabum L.,,,,,,,,,499.0,PL
+461,Carduus edelbergii Rech.f.,,,,,,,,,,
+462,Carduus nutans L.,,,,,,,,,,
+463,Carex diandra Schrank,,,,,,,,,,
+464,Carex diluta M.Bieb.,,,,,,,,,,
+470,Carpesium abrotanoides L.,,,,,,,,,,
+471,Carthamus lanatus L.,,,,,,,,,,
+472,Carthamus oxyacantha M.Bieb.,,,,,,,,,,
+473,Carthamus oxyacanthus M.Bieb.,,,,,,,,,,
+478,Cassia artemisioides DC.,,,,,,,,,,
+480,Cassia javanica L.,1.0,399.0,281,1.0,929.0,1,,224.0,299.0,NL;PL
+482,Cassia renigera Benth.,,,,1.0,,1,118.0,,399.0,NL;PL
+483,Cassytha filiformis L.,1.0,,133,,,,,,299.0,NL;PL
+484,Castanea crenata Siebold & Zucc.,,,,,,,,,,
+486,Castanospermum australe A.Cunn. & C.Fraser,1.0,,195,,,,,,399.0,NL;PL
+488,Casuarina equisetifolia L.,1.0,299.0,291,1.0,1911.0,0.5,,32.0,,NL
+489,Casuarina glauca Sieber ex Spreng.,,,,,,,,,,
+490,Catalpa bignonioides Walter,,,,,,,,,,
+492,Catha edulis (Vahl) Endl.,1.0,,183,,,,,,,NL
+493,Catharanthus pusillus (Murray) G.Don,,,,,,,,,399.0,PL
+494,Catharanthus roseus (L.) G.Don,,,,,,,,,399.0,PL
+499,Celosia argentea L.,,,,,,,,,399.0,PL
+500,Celtis australis L.,,,,,,,,,,
+501,Celtis sinensis Pers.,,,,,,,,,,
+502,Cenchrus clandestinus (Hochst. ex Chiov.) Morrone,,,,,,,,,,
+503,Cenchrus echinatus L.,,,,,,,,,,
+504,Centaurea calcitrapa L.,,,,,,,,,,
+505,Centaurea iberica Trevir. ex Spreng.,,,,,,,,,,
+506,Centaurea melitensis L.,,,,,,,,,,
+507,Centratherum punctatum Cass.,,,,,,,,,,
+509,Centrosema molle Benth.,,,,,,,,,,
+511,Centrosema pubescens Benth.,,,,,,,,,,
+512,Centrosema virginianum (L.) Benth.,,,,,,,,,,
+513,Centrostachys aquatica (R.Br.) Moq.,,,,,,,,,,
+515,Cerastium glomeratum Thuill.,,,,,,,,,,
+517,Ceratocephalus falcatus (L.) Pers.,,,,,,,,,,
+519,Ceratophyllum demersum L.,,,,,,,,,,
+520,Ceratotheca triloba (Bernh.) Hook.f.,,,,,,,,,,
+521,Cereus fernambucensis Lem.,,,,,,,,,,
+522,Cereus forbesii C.F.Först.,,,,,,,,,,
+523,Cereus hexagonus (L.) Mill.,1.0,,214,,,,,,,NL
+524,Cereus hildmannianus K.Schum.,,,,,,,,,,
+525,Cereus repandus Haw.,,,,,,,,,,
+526,Cestrum aurantiacum Lindl.,1.0,,275,,,,,,399.0,NL;PL
+527,Cestrum corymbosum Schltdl.,,,,,,,,,,
+528,Cestrum diurnum L.,1.0,,292,,,,,,499.0,NL;PL
+529,Cestrum elegans (Brongn. ex Neumann) Schltdl.,,,,,,,,,399.0,PL
+530,Cestrum fasciculatum (Schltdl.) Miers,,,,,,,,,,
+531,Cestrum nocturnum L.,1.0,,136,,,,,,499.0,NL;PL
+534,Chamaecrista absus (L.) H.S.Irwin & Barneby,,,,,,,,,899.0,PL
+535,Chamaecrista pumila (Lam.) K.Larsen,,,,,,,,,,
+536,Chamaecrista rotundifolia (Pers.) Greene,,,,,,,,,,
+538,Chenopodium album L.,,,,,,,,,,
+539,Chenopodium foliosum Asch.,,,,,,,,,,
+540,Chenopodium murale L.,,,,,,,,,,
+541,Chenopodium opulifolium Schrad. ex W.D.J.Koch & Ziz,,,,,,,,,,
+544,Chionochloa conspicua (G.Forst.) Zotov,,,,,,,,,,
+545,Chloris barbata Sw.,,,,,,,,,,
+546,Chloris gayana Kunth,,,,,,,,,,
+547,Chloris pycnothrix Trin.,,,,,,,,,,
+552,Christella dentata (Forssk.) Brownsey & Jermy,,,,,,,,,,
+554,Chromolaena corymbosa (Aubl.) R.M.King & H.Rob.,,,,,,,,,,
+555,Chromolaena odorata (L.) R.M.King & H.Rob.,,,,,,,,,,
+556,Chrozophora plicata (Vahl) A.Juss. ex Spreng.,,,,,,,,,,
+557,Chrozophora rottleri (Geiseler) A.Juss. ex Spreng.,1.0,,155,,,,,,,NL
+558,Chrysanthemoides monilifera (L.) Norl.,,,,,,,,,,
+560,Chrysobalanus icaco L.,,,,,,,,,,
+563,Chrysothemis pulchella (Donn ex Sims) Decne.,,,,,,,,,399.0,PL
+565,Cichorium endivia L.,,,,,,,,,,
+566,Cichorium intybus L.,,,,,,,,,,
+571,Cinnamomum camphora (L.) J.Presl,1.0,,147,1.0,115.0,0.5,,232.0,1499.0,NL;PL
+572,Cinnamomum cassia (L.) J.Presl,1.0,,271,,,,,,,NL
+574,Cipura paludosa Aubl.,,,,,,,,,,
+575,Cirsium arvense (L.) Scop.,,,,,,,,,,
+576,Cissampelos pareira L.,,,,,,,,,,
+577,Citharexylum spinosum L.,1.0,,12,,,,,,449.0,NL;PL
+578,Citrullus colocynthis (L.) Schrad.,,,,,,,,,899.0,PL
+579,Citrullus lanatus (Thunb.) Matsum. & Nakai,,,,,,,,,,
+585,Cladium mariscus (L.) Pohl,,,,,,,,,,
+588,Clarkia unguiculata Lindl.,,,,,,,,,,
+590,Clematis flammula L.,,,,,,,,,,
+591,Clematis recta L.,,,,,,,,,399.0,PL
+592,Clematis terniflora DC.,,,,,,,,,,
+593,Clematis vitalba L.,,,,,,,,,,
+594,Cleome chelidonii L.f.,,,,,,,,,,
+595,Cleome gynandra L.,,,,,,,,,,
+596,Cleome monophylla L.,,,,,,,,,499.0,PL
+597,Cleome rosea Vahl ex DC.,,,,,,,,,,
+598,Cleome rutidosperma DC.,,,,,,,,,,
+599,Cleome spinosa Jacq.,1.0,145.0,524,,,,,,,NL
+600,Cleome viscosa L.,1.0,,132,,,,,,,NL
+601,Cleoserrata speciosa (Raf.) Iltis,,,,,,,,,,
+603,Clerodendrum capitatum (Willd.) Schumach. & Thonn.,,,,,,,,,,
+604,Clerodendrum chinense (Osbeck) Mabb.,1.0,,117,,,,,,451.0,NL;PL
+606,Clerodendrum paniculatum L.,1.0,,126,,,,,,499.0,NL;PL
+609,Clerodendrum thomsoniae Balf.f.,1.0,499.0,NEW,,,,,,,NL
+610,Clethra arborea Aiton,,,,,,,,,,
+611,Clianthus puniceus (G.Don) Lindl.,,,,,,,,,,
+612,Clidemia hirta (L.) D.Don,,,,,,,,,299.0,PL
+613,Clinanthus coccineus (Ruiz & Pav.) Meerow,,,,,,,,,,
+614,Clinopodium vulgare L.,,,,,,,,,,
+615,Clitoria ternatea L.,1.0,299.0,541,1.0,4576.0,0.5,,265.0,262.0,NL;PL
+617,Cobaea scandens Cav.,,,,,,,,,,
+619,Coccothrinax barbadensis (Lodd. ex Mart.) Becc.,,,,,,,,,,
+620,Cocos nucifera L.,1.0,,226,,,,,,686.0,NL;PL
+626,Coix lacryma-jobi L.,,,,,,,,,,
+629,Coldenia procumbens L.,,,,,,,,,,
+630,Colea colei (Bojer ex Hook.) M.L.Green,,,,,,,,,,
+632,Colletia spinosissima J.F.Gmel.,,,,,,,,,,
+633,Colocasia esculenta (L.) Schott,,,,,,,,,,
+639,Combretum indicum (L.) DeFilipps,,,,,,,,,499.0,PL
+640,Commelina virginica L.,,,,,,,,,,
+641,Commiphora gileadensis (L.) C.Chr.,,,,,,,,,,
+643,Congea velutina Wight,,,,,,,,,899.0,PL
+645,Consolida regalis Gray,,,,,,,,,,
+646,Convolvulus arvensis L.,,,,,,,,,,
+647,Conyza sumatrensis (S.F.Blake) Pruski & G.Sancho,,,,,,,,,,
+648,Corchorus aestuans L.,,,,,,,,,,
+649,Corchorus capsularis L.,1.0,399.0,,,,,,,,NL
+650,Corchorus fascicularis Lam.,,,,,,,,,,
+651,Corchorus olitorius L.,,,,,,,,,499.0,PL
+652,Corchorus tridens L.,,,,,,,,,499.0,PL
+653,Corchorus trilocularis L.,,,,,,,,,499.0,PL
+656,Cordia cylindrostachya (Ruiz & Pav.) Roem. & Schult.,,,,,,,,,,
+659,Cordyline australis Hook.f.,,,,,,,,,,
+660,Cordyline fruticosa (L.) A.Chev.,1.0,449.0,,,,,,,399.0,NL;PL
+661,Cordyline pumilio Hook.f.,,,,,,,,,,
+662,Coreopsis grandiflora Hogg ex Sweet,,,,,,,,,399.0,PL
+666,Coriandrum sativum L.,,,,,,,,,,
+667,Cortaderia selloana (Schult. & Schult.f.) Asch. & Graebn.,1.0,399.0,554,,,,,,,NL
+669,Corymbia citriodora (Hook.) K.D.Hill & L.A.S.Johnson,,,,,,,,,499.0,PL
+672,Corymbia maculata (Hook.) K.D.Hill & L.A.S.Johnson,,,,,,,,,,
+675,Cosmos bipinnatus Cav.,,,,,,,,,,
+676,Cosmos sulphureus Cav.,,,,,,,,,,
+677,Costus erythrophyllus Loes.,1.0,,184,,,,,,499.0,NL;PL
+678,Costus malortieanus H.Wendl.,1.0,349.0,2354,,,,,,399.0,NL;PL
+679,Cotoneaster transens G.Klotz,,,,,,,,,,
+680,Cotula australis (Sieber ex Spreng.) Hook.f.,,,,,,,,,,
+682,Crassocephalum crepidioides (Benth.) S.Moore,,,,,,,,,,
+683,Crassocephalum vitellinum (Benth.) S.Moore,,,,,,,,,,
+684,Crassula coccinea L.,,,,,,,,,,
+685,Crassula multicava Lem.,,,,,,,,,,
+686,Crataegus monogyna Jacq.,,,,,,,,,,
+687,Craterostigma plantagineum Hochst.,,,,,,,,,,
+688,Crepis sancta (L.) Bornm.,,,,,,,,,,
+689,Crescentia alata Kunth,,,,,,,,,,
+691,Crinum moorei Hook.f.,,,,1.0,52.0,,,593.0,399.0,NL;PL
+692,Crocosmia pottsii (Baker) N.E.Br.,,,,,,,,,,
+694,Crossostephium artemisioides Less.,,,,,,,,,,
+696,Crotalaria goreensis Guill. & Perr.,,,,,,,,,,
+697,Crotalaria incana L.,,,,,,,,,,
+698,Crotalaria juncea L.,,,,1.0,85.0,0.5,,148.0,899.0,NL;PL
+699,Crotalaria medicaginea Lam.,,,,,,,,,,
+700,Crotalaria micans Link,,,,,,,,,,
+701,Crotalaria pallida Aiton,,,,,,,,,,
+703,Croton bonplandianus Baill.,,,,,,,,,,
+705,Croton hirtus L'Hér.,,,,,,,,,,
+707,Cryosophila nana (Kunth) Blume,,,,,,,,,,
+708,Cryptanthus zonatus (Vis.) Beer,,,,,,,,,399.0,PL
+710,Cryptostegia grandiflora Roxb. ex R.Br.,,,,,,,,,399.0,PL
+711,Cryptostegia madagascariensis Bojer ex Decne.,,,,,,,,,,
+718,Cuphea bustamanta Lex.,,,,,,,,,,
+719,Cuphea hyssopifolia Kunth,1.0,349.0,547,,,,,,291.0,NL;PL
+720,Cuphea ignea A.DC.,,,,,,,,,399.0,PL
+721,Cuphea lanceolata W.T.Aiton,,,,,,,,,,
+722,Cuphea llavea Lex.,,,,,,,,,399.0,PL
+723,Cuphea melvilla Lindl.,,,,,,,,,399.0,PL
+724,Cuphea micropetala Kunth,,,,,,,,,,
+726,Cupressus arizonica Greene,,,,,,,,,,
+728,Cupressus goveniana Gordon,,,,,,,,,,
+731,Curcuma zanthorrhiza Roxb.,,,,,,,,,,
+732,Cuscuta campestris Yunck.,,,,,,,,,,
+733,Cuscuta chinensis Lam.,,,,,,,,,,
+734,Cuscuta pentagona Engelm.,,,,,,,,,,
+735,Cuscuta planiflora Ten.,,,,,,,,,,
+737,Cyanus segetum Hill,,,,,,,,,,
+738,Cycas revoluta Thunb.,1.0,799.0,323,,,,,,554.0,NL;PL
+740,Cyclanthus bipartitus Poit. ex A.Rich.,,,,,,,,,,
+741,Cyclospermum leptophyllum (Pers.) Sprague,,,,,,,,,,
+742,Cylindropuntia ramosissima (Engelm.) F.M.Knuth,,,,,,,,,399.0,PL
+743,"Cymbalaria muralis P.Gaertn., B.Mey. & Scherb.",,,,,,,,,,
+744,Cymbopogon citratus (DC.) Stapf,,,,,,,,,499.0,PL
+746,Cymbopogon winterianus Jowitt ex Bor,,,,,,,,,,
+747,Cynara cardunculus L.,,,,,,,,,,
+748,Cynodon dactylon (L.) Pers.,,,,,,,,,499.0,PL
+749,Cynodon plectostachyus (K.Schum.) Pilg.,,,,,,,,,,
+751,Cynometra cauliflora L.,,,,,,,,,,
+752,Cyperus alopecuroides Rottb.,,,,,,,,,,
+753,Cyperus alternifolius L.,,,,,,,,,399.0,PL
+754,Cyperus arenarius Retz.,,,,,,,,,,
+755,Cyperus cruentus Rottb.,,,,,,,,,,
+756,Cyperus difformis L.,,,,,,,,,,
+757,Cyperus dubius Rottb.,,,,,,,,,,
+758,Cyperus esculentus L.,,,,,,,,,,
+759,Cyperus fuscus L.,,,,,,,,,,
+760,Cyperus glomeratus L.,,,,,,,,,,
+761,Cyperus hamulosus M.Bieb.,,,,,,,,,,
+762,Cyperus involucratus Rottb.,,,,,,,,,399.0,PL
+763,Cyperus iria L.,,,,,,,,,,
+764,Cyperus longus L.,,,,,,,,,,
+765,Cyperus michelianus (L.) Delile,,,,,,,,,,
+766,Cyperus papyrus L.,1.0,749.0,212,,,,,,399.0,NL;PL
+767,Cyperus prolifer Lam.,,,,,,,,,399.0,PL
+768,Cyperus rotundus L.,,,,,,,,,,
+769,Cyperus sphacelatus Rottb.,,,,,,,,,,
+770,Cyperus surinamensis Rottb.,,,,,,,,,,
+771,Cyrtostachys renda Blume,1.0,,125,,,,,,799.0,NL;PL
+772,Cytisus hirsutus L.,,,,,,,,,,
+773,Cytisus multiflorus (L'Her.) Sweet,,,,,,,,,,
+774,Cytisus proliferus L.f.,,,,,,,,,,
+775,Cytisus scoparius (L.) Link,,,,,,,,,,
+776,Daboecia cantabrica (Huds.) K.Koch,,,,,,,,,,
+777,Dactyliandra welwitschii Hook.f.,,,,,,,,,,
+778,Dactylis glomerata L.,,,,,,,,,,
+779,Dactyloctenium aegyptium (L.) Willd.,,,,,,,,,499.0,PL
+780,Dactyloctenium australe Steud.,,,,,,,,,,
+781,Dactyloctenium scindicum Boiss.,,,,,,,,,,
+782,Dahlia coccinea Cav.,,,,,,,,,,
+783,Dahlia imperialis Roezl ex Ortgies,,,,,,,,,479.0,PL
+784,Dahlia pinnata Cav.,,,,,,,,,,
+786,Dalbergia melanoxylon Guill. & Perr.,,,,,,,,,,
+787,Dalechampia tamifolia Lam.,,,,,,,,,,
+788,Daphnopsis anomala (Kunth) Domke,,,,,,,,,,
+789,Datura ferox L.,,,,,,,,,,
+790,Datura inoxia Mill.,,,,,,,,,,
+791,Datura metel L.,,,,1.0,,0.5,,141.0,499.0,NL;PL
+792,Datura quercifolia Kunth,,,,,,,,,,
+793,Datura stramonium L.,,,,,,,,,399.0,PL
+794,Daucus carota L.,,,,,,,,,499.0,PL
+795,Deeringia amaranthoides (Lam.) Merr.,,,,,,,,,,
+796,Delairea odorata Lem.,,,,,,,,,,
+798,Delonix regia (Hook.) Raf.,1.0,349.0,181,1.0,735.0,0.5,,267.0,699.0,NL;PL
+799,Delphinium elatum L.,,,,,,,,,,
+800,Dendrocalamus giganteus Munro,,,,,,,,,,
+803,Dendrocalamus strictus (Roxb.) Nees,,,,1.0,1975.0,0.5,,254.0,,NL
+804,Dentella repens (L.) J.R.Forst. & G.Forst.,,,,,,,,,,
+805,Desmanthus virgatus (L.) Willd.,,,,,,,,,,
+806,Desmodium microphyllum (Thunb.) DC.,,,,,,,,,,
+807,Desmodium neomexicanum A.Gray,,,,,,,,,,
+808,Desmodium scorpiurus (Sw.) Desv.,,,,,,,,,,
+809,Desmodium tortuosum (Sw.) DC.,,,,,,,,,,
+810,Desmodium triflorum (L.) DC.,,,,,,,,,429.0,PL
+811,Desmodium uncinatum (Jacq.) DC.,,,,,,,,,,
+815,Dianella tasmanica Hook.f.,1.0,,25,,,,,,349.0,NL;PL
+816,Dianthus barbatus L.,1.0,145.0,1553,,,,,,,NL
+817,Dianthus caryophyllus L.,1.0,549.0,228,,,,,,,NL
+818,Dianthus chinensis L.,,,,1.0,145.0,,5.0,1257.0,399.0,NL;PL
+819,Dicliptera heterostegia Nees,,,,,,,,,,
+820,Dicliptera paniculata (Forssk.) I.Darbysh.,,,,,,,,,,
+821,Dicoma incana (Baker) O.Hoffm.,,,,,,,,,,
+822,Dicoma tomentosa Cass.,,,,,,,,,,
+823,Dictyosperma album (Bory) Scheff.,1.0,,218,,,,,,499.0,NL;PL
+824,Dieffenbachia seguine (Jacq.) Schott,,,,,,,,,399.0,PL
+825,Dierama pulcherrimum (Hook.f.) Baker,,,,,,,,,,
+826,Dietes iridioides (L.) Sweet ex Klatt,,,,,,,,,,
+827,Digera muricata (L.) Mart.,,,,,,,,,,
+828,Digitalis grandiflora Mill.,,,,,,,,,,
+829,Digitalis purpurea L.,,,,1.0,145.0,,,654.0,,NL
+830,Digitaria ciliaris (Retz.) Koeler,,,,,,,,,,
+831,Digitaria eriantha Steud.,,,,,,,,,,
+832,Digitaria longiflora (Retz.) Pers.,,,,,,,,,,
+833,Digitaria sanguinalis (L.) Scop.,,,,,,,,,,
+834,Dignathia hirtella Stapf,,,,,,,,,,
+837,Dillenia suffruticosa (Griff.) Martelli,,,,,,,,,399.0,PL
+838,Dimeria ornithopoda Trin.,,,,,,,,,,
+839,Dimorphotheca pluvialis (L.) Moench,,,,,,,,,,
+841,Dinebra retroflexa (Vahl) Panz.,,,,,,,,,,
+842,Dioclea virgata (Rich.) Amshoff,,,,,,,,,,
+843,Diodella teres (Walter) Small,,,,,,,,,,
+845,Diospyros kaki L.f.,,,,,,,,,,
+846,Diplotaxis muralis (L.) DC.,,,,,,,,,,
+849,Dolichandra unguis-cati (L.) L.G.Lohmann,,,,,,,,,,
+850,Dolichandrone spathacea (L.f.) Seem.,,,,,,,,,,
+853,Dombeya mollis Hook.,,,,,,,,,,
+854,Dombeya platanifolia Bojer,,,,,,,,,,
+855,Dombeya spectabilis Bojer,,,,,,,,,,
+856,Dombeya tiliacea (Endl.) Planch.,,,,,,,,,,
+859,Dorstenia bahiensis Klotzsch ex Fisch. & C.A.Mey.,,,,,,,,,,
+860,Dorstenia contrajerva L.,,,,,,,,,,
+861,Dracaena draco (L.) L.,,,,,,,,,,
+865,Drymaria cordata (L.) Willd. ex Schult.,,,,,,,,,,
+866,Drymaria villosa Schltdl. & Cham.,,,,,,,,,,
+869,Duranta erecta L.,,,,,,,,,399.0,PL
+871,Dypsis decaryi (Jum.) Beentje & J.Dransf.,,,,,,,,,750.0,PL
+872,Dypsis lutescens (H.Wendl.) Beentje & J.Dransf.,,,,,,,,,399.0,PL
+873,Dypsis madagascariensis (Becc.) Beentje & J.Dransf.,,,,,,,,,799.0,PL
+874,Dysphania ambrosioides (L.) Mosyakin & Clemants,,,,,,,,,499.0,PL
+875,Dysphania botrys (L.) Mosyakin & Clemants,,,,,,,,,,
+876,Dysphania carinata (R.Br.) Mosyakin & Clemants,,,,,,,,,,
+877,Dysphania pumilio (R.Br.) Mosyakin & Clemants,,,,,,,,,,
+878,Dyssodia tenuiloba (DC.) B.L.Rob.,,,,,,,,,,
+879,Echeveria elegans Rose,1.0,649.0,686,,,,,,,NL
+880,Echinochloa colona (L.) Link,,,,,,,,,,
+881,Echinochloa crus-galli (L.) P.Beauv.,,,,,,,,,,
+882,Echinochloa crus-pavonis (Kunth) Schult.,,,,,,,,,,
+883,Echinopsis pachanoi (Britton & Rose) Friedrich & G.D.Rowley,,,,,,,,,,
+885,Echium vulgare L.,,,,,,,,,,
+886,Eclipta prostrata (L.) L.,1.0,399.0,135,1.0,,0.5,,228.0,499.0,NL;PL
+887,Ehretia microphylla Lam.,1.0,349.0,164,,,,,,,NL
+888,Ehrharta erecta Lam.,,,,,,,,,,
+889,Eichhornia crassipes (Mart.) Solms,,,,,,,,,,
+890,Elaeagnus umbellata Thunb.,,,,,,,,,,
+892,Elatine triandra Schkuhr,,,,,,,,,,
+893,Eleocharis acicularis (L.) Roem. & Schult.,,,,,,,,,,
+894,Eleocharis atropurpurea (Retz.) J.Presl & C.Presl,,,,,,,,,,
+895,Eleocharis parishii Britton,,,,,,,,,,
+896,Eleocharis quinqueflora (Hartmann) O.Schwarz,,,,,,,,,,
+897,Elephantopus scaber L.,,,,,,,,,499.0,PL
+899,Eleutheranthera ruderalis (Sw.) Sch.Bip.,,,,,,,,,,
+900,Eleutherine bulbosa (Mill.) Urb.,,,,,,,,,499.0,PL
+901,Elodea canadensis Michx.,,,,,,,,,,
+902,Emex australis Steinh.,,,,,,,,,,
+903,Emex spinosa (L.) Campd.,,,,,,,,,,
+904,Emilia coccinea (Sims) G.Don,,,,,,,,,,
+905,Emilia fosbergii Nicolson,,,,,,,,,,
+906,Emilia sonchifolia (L.) DC. ex DC.,,,,,,,,,,
+907,Enneapogon persicus Boiss.,,,,,,,,,,
+908,Ensete ventricosum (Welw.) Cheesman,1.0,,146,,,,,,599.0,NL;PL
+911,Epidendrum radicans Pav. ex Lindl.,1.0,,16,,,,,,1499.0,NL;PL
+912,Epiphyllum hookeri Haw.,,,,,,,,,,
+913,Epiphyllum macropterum (Lem.) Britton & Rose,,,,,,,,,,
+914,Epiphyllum oxypetalum (DC.) Haw.,1.0,399.0,3715,,,,,,899.0,NL;PL
+916,Epipremnum pinnatum (L.) Engl.,,,,,,,,,899.0,PL
+917,Episcia cupreata (Hook.) Hanst.,,,,,,,,,399.0,PL
+918,Episcia reptans Mart.,,,,,,,,,,
+919,Eragrostis amabilis (L.) Wight & Arn.,,,,,,,,,,
+920,Eragrostis atrovirens (Desf.) Trin. ex Steud.,,,,,,,,,,
+921,Eragrostis cilianensis (All.) Janch.,,,,,,,,,,
+922,Eragrostis curvula (Schrad.) Nees,,,,,,,,,,
+923,Eragrostis papposa (Desf. ex Roem. & Schult.) Steud.,,,,,,,,,,
+924,Eragrostis pilosa (L.) P.Beauv.,,,,,,,,,,
+925,Eragrostis superba Peyr.,,,,,,,,,,
+926,Eragrostis tef (Zucc.) Trotter,,,,,,,,,,
+928,Ercilla spicata (Vertero) Moq.,,,,,,,,,,
+929,Erechtites valerianifolia (Link ex Wolf) Less. ex DC.,,,,,,,,,,
+930,Eremochloa ophiuroides (Munro) Hack.,,,,,,,,,,
+931,Erica arborea L.,,,,,,,,,499.0,PL
+932,Erica caffra L.,,,,,,,,,,
+934,Erigeron annuus (L.) Pers.,,,,,,,,,,
+935,Erigeron bonariensis L.,,,,,,,,,,
+936,Erigeron canadensis L.,1.0,,156,,,,,,,NL
+937,Erigeron floribundus (Kunth) Sch.Bip.,,,,,,,,,,
+938,Erigeron karvinskianus DC.,,,,,,,,,,
+939,Erigeron sublyratus Roxb. ex DC.,,,,,,,,,,
+940,Erigeron sumatrensis Retz.,,,,,,,,,,
+942,Eriocaulon cinereum R.Br.,,,,,,,,,,
+943,Eriochloa fatmensis (Hochst. & Steud.) Clayton,,,,,,,,,,
+944,Erodium manescavi Coss.,,,,,,,,,,
+945,Erodium moschatum (L.) L'Hér.,,,,,,,,,,
+946,Erophila verna (L.) DC.,,,,,,,,,,
+947,Eruca vesicaria (L.) Cav.,,,,,,,,,,
+948,Eryngium foetidum L.,1.0,,125,,,,,,499.0,NL;PL
+951,Erythrina herbacea L.,,,,,,,,,,
+953,Escallonia bifida Link & Otto,,,,,,,,,,
+955,Escallonia rubra (Ruiz & Pav.) Pers.,,,,,,,,,,
+956,Eschscholzia californica Cham.,,,,,,,,,,
+957,Etlingera elatior (Jack) R.M.Sm.,,,,,,,,,1289.0,PL
+958,Eucalyptus alba Reinw. ex Blume,,,,,,,,,,
+959,Eucalyptus ambigua A.Cunn. ex DC.,,,,,,,,,,
+960,Eucalyptus amygdalina Labill.,,,,,,,,,,
+961,Eucalyptus baxteri (Benth.) J.M.Black,,,,,,,,,,
+963,Eucalyptus blakelyi Maiden,,,,,,,,,,
+964,Eucalyptus bosistoana F.Muell.,,,,,,,,,,
+966,Eucalyptus bridgesiana F.Muell. ex R.T.Baker,,,,,,,,,,
+968,Eucalyptus camaldulensis Dehnh.,,,,1.0,115.0,0.5,,29.0,,NL
+969,Eucalyptus cephalocarpa Blakely,,,,,,,,,,
+970,Eucalyptus cladocalyx F.Muell.,,,,,,,,,,
+971,Eucalyptus crebra F.Muell.,,,,,,,,,,
+972,Eucalyptus cypellocarpa L.A.S.Johnson,,,,,,,,,,
+974,Eucalyptus diversicolor F.Muell.,,,,,,,,,,
+976,Eucalyptus elata Dehnh.,,,,,,,,,,
+977,Eucalyptus eugenioides Sieber ex Spreng.,,,,,,,,,,
+978,Eucalyptus globulus Labill.,,,,,,,,,499.0,PL
+980,Eucalyptus leucoxylon F.Muell.,,,,,,,,,,
+982,Eucalyptus macarthurii H.Deane & Maiden,,,,,,,,,,
+983,Eucalyptus megacornuta C.A.Gardner,,,,,,,,,,
+984,Eucalyptus melliodora A.Cunn. ex Schauer,,,,,,,,,,
+987,Eucalyptus moluccana Wall. ex Roxb.,,,,,,,,,,
+989,Eucalyptus ovata Labill.,,,,,,,,,,
+991,Eucalyptus pauciflora Sieber ex Spreng.,,,,,,,,,,
+992,Eucalyptus pilularis Sm.,,,,1.0,,1,,218.0,,NL
+993,Eucalyptus piperita Sm.,,,,,,,,,,
+994,Eucalyptus polyanthemos Schauer,,,,,,,,,,
+997,Eucalyptus racemosa Cav.,,,,,,,,,,
+1002,Eucalyptus rummeryi Maiden,,,,,,,,,,
+1003,Eucalyptus saligna Sm.,,,,,,,,,,
+1004,Eucalyptus siderophloia Benth.,,,,,,,,,,
+1007,Eucalyptus staigeriana F.Muell. ex F.M.Bailey,,,,,,,,,,
+1010,Eucalyptus whitei Maiden & Blakely,,,,,,,,,,
+1011,Eucomis autumnalis (Mill.) Chitt.,,,,,,,,,,
+1012,Eucomis comosa (Houtt.) Wehrh.,,,,,,,,,,
+1013,Eugenia uniflora L.,,,,,,,,,,
+1014,Euonymus japonicus Thunb.,1.0,349.0,,,,,,,499.0,NL;PL
+1015,Eupatorium cannabinum L.,,,,,,,,,,
+1016,Eupatorium capillifolium (Lam.) Small ex Porter & Britton,,,,,,,,,,
+1017,Euphorbia chamaesyce L.,,,,,,,,,,
+1018,Euphorbia cotinifolia L.,,,,,,,,,399.0,PL
+1019,Euphorbia cyathophora Murray,,,,,,,,,,
+1020,Euphorbia graminea Jacq.,,,,,,,,,,
+1021,Euphorbia grandicornis Goebel ex N.E.Br.,,,,,,,,,,
+1022,Euphorbia helioscopia L.,,,,,,,,,,
+1023,Euphorbia heterophylla L.,,,,,,,,,,
+1024,Euphorbia hirta L.,,,,,,,,,,
+1025,Euphorbia hispida Boiss.,,,,,,,,,,
+1026,Euphorbia hypericifolia L.,,,,,,,,,,
+1027,Euphorbia hyssopifolia L.,,,,,,,,,,
+1028,Euphorbia indica Lam.,,,,,,,,,,
+1029,Euphorbia lacei Craib,,,,,,,,,,
+1031,Euphorbia marginata Pursh,,,,,,,,,,
+1032,Euphorbia mauritanica L.,,,,,,,,,,
+1034,Euphorbia peplus L.,,,,,,,,,,
+1035,Euphorbia prostrata Aiton,,,,,,,,,,
+1036,Euphorbia pulcherrima Willd. ex Klotzsch,,,,,,,,,,
+1037,Euphorbia serpens Kunth,,,,,,,,,,
+1038,Euphorbia thymifolia L.,,,,,,,,,,
+1039,Euphorbia tirucalli L.,1.0,399.0,342,,,,,,699.0,NL;PL
+1040,Euphorbia tithymaloides L.,1.0,349.0,166,,,,,,,NL
+1041,Euphorbia umbellata (Pax) Bruyns,,,,,,,,,,
+1042,Euryops pectinatus (L.) Cass.,,,,,,,,,419.0,PL
+1043,Euterpe edulis Mart.,,,,,,,,,,
+1044,Evolvulus glomeratus Nees & C.Mart.,,,,,,,,,399.0,PL
+1045,Evolvulus nummularius (L.) L.,,,,,,,,,,
+1047,Fagonia bruguieri DC.,,,,,,,,,,
+1048,Fagopyrum esculentum Moench,,,,,,,,,,
+1049,Fagus sylvatica L.,,,,,,,,,,
+1050,Falcataria moluccana (Miq.) Barneby & J.W.Grimes,,,,,,,,,,
+1051,Farfugium japonicum (L.) Kitam.,,,,,,,,,,
+1052,Farsetia heliophila Bunge ex Coss.,,,,,,,,,,
+1053,Felicia amelloides (L.) Voss,,,,,,,,,,
+1055,Felicia heterophylla (Cass.) Grau,,,,,,,,,,
+1056,Fernandoa adenophylla (Wall. ex G.Don) Steenis,,,,,,,,,499.0,PL
+1059,Ficus auriculata Lour.,,,,,,,,,,
+1060,Ficus carica L.,,,,,,,,,,
+1062,Ficus palmata Forssk.,,,,,,,,,,
+1063,Ficus pumila L.,1.0,249.0,647,,,,,,,NL
+1064,Ficus racemosa L.,,,,1.0,1267.0,0.5,,23.0,319.0,NL;PL
+1066,Fimbristylis cymosa R.Br.,,,,,,,,,,
+1067,Fimbristylis littoralis Gaudich.,,,,,,,,,,
+1069,Flaveria australasica Hook.,,,,,,,,,,
+1070,Flaveria bidentis (L.) Kuntze,,,,,,,,,,
+1071,Flaveria trinervia (Spreng.) C.Mohr,,,,,,,,,,
+1074,Fragaria vesca L.,,,,,,,,,,
+1076,Freesia refracta (Jacq.) Klatt,,,,,,,,,,
+1078,Fuchsia boliviana Carrière,,,,,,,,,899.0,PL
+1079,Fuchsia fulgens Moc. & Sessé ex DC.,,,,,,,,,,
+1080,Fuchsia magellanica Lam.,,,,,,,,,,
+1081,Fuchsia paniculata Lindl.,,,,,,,,,,
+1082,Fuchsia regia (Vand. ex Vell.) Munz,,,,,,,,,999.0,PL
+1083,Fumaria indica (Hausskn.) Pugsley,1.0,,14,,,,,,,NL
+1084,Fumaria officinalis L.,,,,,,,,,,
+1085,Funtumia africana (Benth.) Stapf,,,,,,,,,,
+1086,Furcraea foetida (L.) Haw.,,,,,,,,,,
+1088,Gaillardia aristata Pursh,,,,,,,,,,
+1091,Galinsoga parviflora Cav.,,,,,,,,,299.0,PL
+1092,Galinsoga quadriradiata Ruiz & Pav.,,,,,,,,,,
+1093,Galium palustre L.,,,,,,,,,,
+1097,Garcinia madruno (Kunth) Hammel,,,,,,,,,,
+1100,Gardenia thunbergia Thunb.,,,,,,,,,,
+1101,Gardenia volkensii K.Schum.,,,,,,,,,,
+1102,Gazania linearis (Thunb.) Druce,,,,,,,,,,
+1105,Genista canariensis L.,,,,,,,,,,
+1106,Genista monspessulana (L.) L.A.S.Johnson,,,,,,,,,,
+1107,Gentiana quadrifaria Blume,,,,,,,,,,
+1113,Gisekia pharnaceoides L.,1.0,,241,,,,,,,NL
+1114,Gladiolus dalenii Van Geel,,,,,,,,,499.0,PL
+1115,Gladiolus undulatus L.,,,,,,,,,,
+1116,Glandularia aristigera (S.Moore) Tronc.,,,,,,,,,,
+1117,Glandularia bipinnatifida (Schauer) Nutt.,,,,,,,,,,
+1118,Glandularia laciniata (L.) Schnack & Covas,,,,,,,,,,
+1120,Glebionis coronaria (L.) Cass. ex Spach,,,,,,,,,,
+1121,Glebionis segetum (L.) Fourr.,,,,,,,,,399.0,PL
+1122,Gleditsia macracantha Desf.,,,,,,,,,,
+1125,Glinus oppositifolius (L.) Aug.DC.,,,,,,,,,,
+1126,Gliricidia sepium (Jacq.) Walp.,,,,,,,,,,
+1127,Gloriosa superba L.,1.0,31.0,1559,1.0,4132.0,0.5,,171.0,,NL
+1128,Glossocardia bosvallia (L.f.) DC.,,,,,,,,,,
+1129,Gloxinia perennis (L.) Druce,,,,,,,,,499.0,PL
+1131,Gmelina asiatica L.,,,,,,,,,499.0,PL
+1133,Gnaphalium coarctatum Willd.,,,,,,,,,,
+1134,Gnaphalium pensylvanicum Willd.,,,,,,,,,,
+1135,Gnaphalium polycaulon Pers.,,,,,,,,,,
+1136,Gnaphalium purpureum L.,,,,,,,,,,
+1137,Gomphocarpus fruticosus (L.) W.T.Aiton,,,,,,,,,,
+1138,Gomphocarpus physocarpus E.Mey.,1.0,,171,,,,,,699.0,NL;PL
+1139,Gomphrena celosioides Mart.,,,,,,,,,,
+1140,Gomphrena globosa L.,,,,,,,,,399.0,PL
+1141,Gomphrena serrata L.,,,,,,,,,,
+1142,Goniocaulon indicum (Klein ex Willd.) Benth ex C.B.Clarke,,,,,,,,,,
+1146,Gossypium stocksii Mast.,,,,,,,,,,
+1147,Grangea maderaspatana (L.) Poir.,,,,,,,,,,
+1149,Grevillea banksii R.Br.,,,,,,,,,,
+1150,Grevillea bipinnatifida R.Br.,,,,,,,,,,
+1151,Grevillea hilliana F.Muell.,,,,,,,,,,
+1153,Grevillea speciosa (Knight) McGill.,,,,,,,,,,
+1157,Guizotia abyssinica (L.f.) Cass.,,,,,,,,,,
+1159,Gustavia gracillima Miers,,,,,,,,,,
+1162,Gymnocoronis spilanthoides (D.Don ex Hook. & Arn.) DC.,,,,,,,,,,
+1163,Gynatrix pulchella (Willd.) Alef.,,,,,,,,,,
+1165,Gypsophila muralis L.,,,,,,,,,,
+1166,Gypsophila paniculata L.,,,,,,,,,,
+1167,Gyrinops walla Gaertn.,,,,,,,,,,
+1169,Habranthus tubispathus (L'Hér.) Traub,,,,,,,,,,
+1170,Hackelochloa granularis (L.) Kuntze,,,,,,,,,,
+1173,Hakea laurina R.Br.,,,,,,,,,,
+1174,Hakea salicifolia (Vent.) B.L.Burtt,,,,,,,,,,
+1175,Hakea sericea Schrad.,,,,,,,,,,
+1176,Halopyrum mucronatum (L.) Stapf,,,,,,,,,,
+1181,Handroanthus serratifolius (Vahl) S.O.Grose,,,,,,,,,,
+1182,Hardenbergia comptoniana (Andrews) Benth.,,,,,,,,,,
+1183,Harrisia bonplandii (Parm.) Britton & Rose,,,,,,,,,,
+1184,Harrisia pomanensis (F.A.C.Weber ex K.Schum.) Britton & Rose,,,,,,,,,,
+1186,Hedera helix L.,1.0,249.0,2593,,,,,,249.0,NL;PL
+1188,Helianthus annuus L.,,,,1.0,55.0,,35.0,3438.0,399.0,NL;PL
+1189,Helianthus debilis Nutt.,,,,,,,,,,
+1190,Helianthus pauciflorus Nutt.,,,,,,,,,,
+1192,Helichrysum bracteatum (Venten.) Willd.,1.0,145.0,629,,,,,,499.0,NL;PL
+1193,Heliconia angusta Vell.,,,,,,,,,499.0,PL
+1194,Heliconia bihai (L.) L.,,,,,,,,,499.0,PL
+1195,Heliconia psittacorum L.f.,1.0,399.0,369,,,,,,375.0,NL;PL
+1196,Heliconia rostrata Ruiz & Pav.,1.0,399.0,33,,,,,,44.0,NL;PL
+1198,Heliotropium curassavicum L.,,,,,,,,,,
+1199,Heliotropium indicum L.,,,,,,,,,499.0,PL
+1200,Heliotropium subulatum Hochst. ex DC.,,,,,,,,,,
+1201,Hemerocallis fulva (L.) L.,1.0,399.0,27,,,,,,,NL
+1202,Hemerocallis lilioasphodelus L.,,,,,,,,,,
+1204,Herissantia crispa (L.) Brizicky,,,,,,,,,,
+1205,Herminium lanceum (Thunb. ex Sw.) Vuijk,,,,,,,,,,
+1206,Hesperis matronalis L.,,,,,,,,,,
+1211,Hibiscus cannabinus L.,,,,,,,,,,
+1214,Hibiscus micranthus L.f.,,,,,,,,,,
+1216,Hibiscus panduriformis Burm.f.,,,,,,,,,,
+1221,Hibiscus trionum L.,,,,,,,,,,
+1222,Hibiscus vitifolius L.,,,,,,,,,,
+1223,Hieracium crocatum Fr.,,,,,,,,,,
+1225,Hippeastrum reginae (L.) Herb.,,,,,,,,,,
+1228,Hippobroma longiflora (L.) G.Don,,,,,,,,,,
+1229,Hippuris vulgaris L.,,,,,,,,,,
+1233,Homalium ceylanicum (Gardner) Benth.,,,,,,,,,,
+1235,Hordeum vulgare L.,,,,,,,,,499.0,PL
+1236,Hovenia dulcis Thunb.,,,,,,,,,,
+1237,Howea forsteriana (F.Muell.) Becc.,,,,,,,,,,
+1238,Hoya carnosa (L.f.) R.Br.,1.0,699.0,26,,,,,,,NL
+1239,Humulus lupulus L.,1.0,,283,,,,,,,NL
+1241,Hydrangea macrophylla (Thunb.) Ser.,1.0,339.0,785,,,,,,549.0,NL;PL
+1242,Hydrocharis dubia (Blume) Backer,,,,,,,,,,
+1243,Hymenaea verrucosa Gaertn.,,,,,,,,,,
+1244,Hymenocallis littoralis (Jacq.) Salisb.,,,,1.0,46.0,,,1468.0,699.0,NL;PL
+1245,Hymenosporum flavum F.Muell.,1.0,,277,,,,,,499.0,NL;PL
+1246,Hyophorbe amaricaulis Mart.,,,,,,,,,,
+1247,Hyophorbe verschaffeltii H.Wendl.,1.0,,186,,,,,,899.0,NL;PL
+1248,Hyoscyamus niger L.,,,,,,,,,,
+1249,Hypericum androsaemum L.,,,,,,,,,,
+1250,Hypericum monogynum L.,,,,,,,,,,
+1251,Hypericum patulum Thunb.,,,,,,,,,,
+1252,Hyphaene thebaica (L.) Mart.,1.0,,222,,,,,,499.0,NL;PL
+1253,Hypochaeris glabra L.,,,,,,,,,,
+1254,Hypochaeris radicata L.,,,,,,,,,,
+1255,Hypoestes sanguinolenta (Van Houtte) Hook.f.,,,,,,,,,422.0,PL
+1256,Hyptis capitata Jacq.,,,,,,,,,,
+1257,Hyptis pectinata (L.) Poit.,,,,,,,,,,
+1258,Hyptis suaveolens (L.) Poit.,,,,,,,,,,
+1259,Iberis amara L.,,,,,,,,,,
+1260,Iberis umbellata L.,,,,,,,,,,
+1261,Ilex aquifolium L.,1.0,,172,,,,,,,NL
+1262,Ilex cornuta Lindl. & Paxton,,,,,,,,,,
+1264,Illicium cambodianum Hance,,,,,,,,,,
+1265,Impatiens balsamina L.,,,,,,,,,,
+1266,Impatiens repens Moon ex Wight,,,,,,,,,499.0,PL
+1267,Impatiens walleriana Hook.f.,,,,,,,,,499.0,PL
+1268,Imperata cylindrica (L.) Raeusch.,,,,,,,,,319.0,PL
+1269,Indigofera arrecta A.Rich.,,,,,,,,,,
+1270,Indigofera linnaei Ali,,,,,,,,,669.0,PL
+1271,Indigofera spicata Forssk.,,,,,,,,,,
+1272,Indigofera trita L.f.,,,,,,,,,,
+1273,Iochroma cyaneum (Lindl.) M.L.Green,,,,,,,,,,
+1275,Ipomoea aquatica Forssk.,,,,,,,,,419.0,PL
+1277,Ipomoea asarifolia (Desr.) Roem. & Schult.,,,,,,,,,,
+1279,Ipomoea cairica (L.) Sweet,,,,,,,,,499.0,PL
+1280,Ipomoea carnea Jacq.,,,,,,,,,,
+1281,Ipomoea coptica (L.) Roth ex Roem. & Schult.,,,,,,,,,,
+1282,Ipomoea eriocarpa R.Br.,,,,,,,,,,
+1283,Ipomoea fistulosa Mart. ex Choisy,,,,,,,,,,
+1284,Ipomoea grandifolia (Dammer) O'Donell,,,,,,,,,,
+1285,Ipomoea hederifolia L.,,,,,,,,,,
+1286,Ipomoea horsfalliae Hook.,,,,,,,,,499.0,PL
+1287,Ipomoea indica (Burm.) Merr.,,,,,,,,,499.0,PL
+1289,Ipomoea mauritiana Jacq.,,,,,,,,,419.0,PL
+1290,Ipomoea muricata (L.) Jacq.,,,,,,,,,,
+1291,Ipomoea nil (L.) Roth,,,,,,,,,,
+1292,Ipomoea obscura (L.) Ker Gawl.,,,,,,,,,399.0,PL
+1293,Ipomoea parasitica (Kunth) G.Don,,,,,,,,,,
+1294,Ipomoea pes-caprae (L.) R.Br.,,,,,,,,,399.0,PL
+1295,Ipomoea pes-tigridis L.,,,,,,,,,399.0,PL
+1296,Ipomoea purga (Wender.) Hayne,,,,,,,,,,
+1297,Ipomoea purpurea (L.) Roth,,,,,,,,,,
+1298,Ipomoea quamoclit L.,,,,,,,,,499.0,PL
+1299,Ipomoea rubriflora O'Donell,,,,,,,,,,
+1300,Ipomoea tricolor Cav.,,,,,,,,,,
+1301,Ipomoea triloba L.,,,,,,,,,,
+1303,Ipomoea wolcottiana Rose,,,,,,,,,,
+1305,Iris albicans Lange,,,,,,,,,,
+1306,Iris domestica (L.) Goldblatt & Mabb.,,,,,,,,,419.0,PL
+1307,Iris japonica Thunb.,,,,,,,,,,
+1308,Iris pallida Lam.,,,,,,,,,,
+1310,Iris reticulata M.Bieb.,,,,,,,,,,
+1311,Iris spuria L.,,,,,,,,,,
+1312,Iris tectorum Maxim.,,,,,,,,,,
+1313,Iris unguicularis Poir.,,,,,,,,,,
+1314,Iseilema laxum Hack.,,,,,,,,,,
+1315,Ixora casei Hance,,,,,,,,,,
+1317,Ixora finlaysoniana Wall. ex G.Don,,,,,,,,,499.0,PL
+1318,Ixora javanica (Blume) DC.,,,,,,,,,499.0,PL
+1322,Jacobaea maritima (L.) Pelser & Meijden,,,,,,,,,,
+1323,Jacobinia ghiesbreghtiana (Lem.) Hemsl.,,,,,,,,,,
+1324,Jacquemontia ovalifolia (Choisy) Hallier f.,,,,,,,,,,
+1328,Jacquinia armillaris Jacq.,,,,,,,,,,
+1331,Jasminum bignoniaceum Wall. & G.Don,,,,,,,,,499.0,PL
+1333,Jasminum laurifolium Roxb. ex Hornem.,,,,,,,,,499.0,PL
+1335,Jasminum odoratissimum L.,,,,,,,,,,
+1336,Jasminum polyanthum Franch.,,,,,,,,,,
+1337,Jatropha curcas L.,,,,1.0,945.0,0.5,,945.0,,NL
+1338,Jatropha glandulifera Roxb.,1.0,,131,,,,,,,NL
+1339,Jatropha gossypiifolia L.,,,,,,,,,399.0,PL
+1340,Jatropha hernandiifolia Vent.,,,,,,,,,,
+1345,Juglans regia L.,,,,1.0,1536.0,0.5,,173.0,,NL
+1346,Juncus maritimus Lam.,,,,,,,,,,
+1357,Justicia gendarussa Burm.f.,,,,,,,,,299.0,PL
+1359,Kaempferia elegans (Wall.) Baker,,,,,,,,,499.0,PL
+1360,Kalanchoe blossfeldiana Poelln.,,,,,,,,,449.0,PL
+1362,Kalanchoe integra (Medik.) Kuntze,,,,,,,,,,
+1364,Kalanchoe marmorata Baker,,,,,,,,,,
+1365,Kalanchoe velutina Welw. ex Britten,,,,,,,,,,
+1366,Kallstroemia pubescens (G.Don) Dandy,,,,,,,,,,
+1367,Kerria japonica (L.) DC.,,,,,,,,,,
+1368,Khaya grandifoliola C.DC.,,,,,,,,,,
+1372,Kniphofia uvaria (L.) Oken,,,,,,,,,,
+1373,Koeleria macrantha (Ledeb.) Schult.,,,,,,,,,,
+1377,Kyllinga polyphylla Willd. ex Kunth,,,,,,,,,,
+1380,Lafoensia vandelliana Cham. & Schltdl.,,,,,,,,,,
+1381,Lagascea mollis Cav.,,,,,,,,,,
+1382,Lagenaria siceraria (Molina) Standl.,,,,,,,,,499.0,PL
+1383,Lagerstroemia duperreana Pierre ex Gagnep.,,,,,,,,,,
+1390,Laggera aurita Sch.Bip.,,,,,,,,,,
+1391,Lagurus ovatus L.,,,,,,,,,,
+1392,Lampranthus spectabilis (Haw.) N.E.Br.,,,,,,,,,,
+1393,Lantana camara L.,1.0,339.0,325,1.0,1267.0,0.5,,186.0,249.0,NL;PL
+1394,Lantana canescens Kunth,,,,,,,,,,
+1395,Lantana involucrata L.,,,,,,,,,,
+1396,Lantana montevidensis (Spreng.) Briq.,,,,,,,,,249.0,PL
+1397,Lantana nivea Vent.,,,,,,,,,,
+1398,Lantana scabrida Aiton,,,,,,,,,,
+1399,Lantana splendens Medik.,,,,,,,,,249.0,PL
+1400,Lantana trifolia L.,,,,,,,,,,
+1401,Lantana veronicifolia Hayek,,,,,,,,,,
+1402,Laportea aestuans (L.) Chew,,,,,,,,,,
+1403,Latania lontaroides (Gaertn.) H.E.Moore,1.0,3849.0,134,,,,,,4922.0,NL;PL
+1404,Lathyrus aphaca L.,,,,,,,,,,
+1405,Lathyrus odoratus L.,,,,,,,,,,
+1406,Lathyrus sativus L.,1.0,399.0,,,,,,,,NL
+1407,Launaea intybacea (Jacq.) Beauverd,,,,,,,,,,
+1408,Laurus nobilis L.,1.0,,289,,,,,,,NL
+1409,Lavandula angustifolia Mill.,,,,,,,,,,
+1410,Lawsonia inermis L.,,,,1.0,875.0,0.5,,196.0,499.0,NL;PL
+1411,Leea guineense G.Don,,,,,,,,,,
+1412,Leersia hexandra Sw.,,,,,,,,,,
+1413,Lemna perpusilla Torr.,,,,,,,,,,
+1414,Lemna turionifera Landolt,,,,,,,,,,
+1416,Leonotis leonurus (L.) R.Br.,,,,,,,,,,
+1417,Leonotis nepetifolia (L.) R.Br.,,,,,,,,,,
+1418,Lepidium didymum L.,,,,,,,,,,
+1419,Lepidium ruderale L.,,,,,,,,,,
+1420,Lepidium sativum L.,,,,,,,,,499.0,PL
+1421,Lepidium virginicum L.,,,,,,,,,,
+1423,Leptospermum polygalifolium Salisb.,,,,,,,,,,
+1425,Leptospermum trinervium (Sm.) Joy Thomps.,,,,,,,,,,
+1426,Leptothrium senegalense (Kunth) Clayton,,,,,,,,,,
+1427,Lespedeza bicolor Turcz.,,,,,,,,,499.0,PL
+1428,Leucadendron argenteum (L.) R.Br.,,,,,,,,,,
+1429,Leucaena diversifolia (Schltdl.) Benth.,,,,,,,,,,
+1430,Leucaena leucocephala (Lam.) de Wit,1.0,999.0,251,1.0,85.0,0.5,18.0,,,NL
+1431,Leucanthemum vulgare (Vaill.) Lam.,,,,,,,,,499.0,PL
+1432,Leucas martinicensis (Jacq.) R.Br.,,,,,,,,,,
+1433,Leucojum aestivum L.,,,,,,,,,,
+1434,Leucophyllum frutescens (Berland.) I.M.Johnst.,1.0,,174,,,,,,499.0,NL;PL
+1437,Licuala spinosa Wurmb,1.0,,114,,,,,,499.0,NL;PL
+1439,Lilium lancifolium Thunb.,1.0,499.0,186,1.0,5.0,,,123.0,498.0,NL;PL
+1440,Limnanthes douglasii R.Br.,,,,,,,,,,
+1441,Limnocharis flava (L.) Buchenau,,,,,,,,,,
+1444,Linaria purpurea (L.) Mill.,,,,,,,,,,
+1446,Linum usitatissimum L.,,,,,,,,,,
+1447,Lippia alba (Mill.) N.E.Br. ex Britton & P.Wilson,,,,,,,,,,
+1454,Lobelia chinensis Lour.,,,,,,,,,,
+1458,Lolium multiflorum Lam.,,,,,,,,,,
+1459,Lolium perenne L.,,,,,,,,,,
+1460,Lolium temulentum L.,,,,,,,,,,
+1461,Lonchocarpus capassa Rolfe,,,,,,,,,,
+1463,Lonchocarpus guillemineanus (Tul.) Malme,,,,,,,,,,
+1464,Lonchocarpus sericeus (Poir.) DC.,,,,,,,,,,
+1465,Lonicera caprifolium L.,,,,,,,,,499.0,PL
+1466,Lonicera confusa DC.,,,,,,,,,,
+1467,Lonicera etrusca Santi,,,,,,,,,,
+1468,Lonicera japonica Thunb.,,,,,,,,,,
+1469,Lonicera periclymenum L.,1.0,299.0,311,,,,,,,NL
+1471,Lophospermum erubescens D.Don,,,,,,,,,,
+1472,Lophospermum scandens D.Don,,,,,,,,,,
+1474,Lotus jacobaeus L.,,,,,,,,,,
+1475,Ludwigia erecta (L.) H.Hara,,,,,,,,,,
+1476,Ludwigia hyssopifolia (G.Don) Exell,,,,,,,,,,
+1477,Ludwigia peruviana (L.) H.Hara,,,,,,,,,,
+1478,Ludwigia sedioides (Humb. & Bonpl.) H.Hara,,,,,,,,,499.0,PL
+1481,Lupinus perennis L.,,,,,,,,,,
+1482,Lupinus pilosus L.,,,,,,,,,,
+1483,Lupinus polyphyllus Lindl.,,,,,,,,,,
+1484,Lycianthes laevis (Dunal) Bitter,,,,,,,,,,
+1485,Lycium barbarum L.,,,,,,,,,,
+1486,Lycium europaeum L.,,,,,,,,,,
+1487,Lycopus europaeus L.,,,,,,,,,,
+1488,Lygeum spartum Loefl. ex L.,,,,,,,,,,
+1489,Lysiloma latisiliquum (L.) Benth.,,,,,,,,,,
+1490,Lythrum salicaria L.,,,,,,,,,,
+1492,Macroptilium atropurpureum (DC.) Urb.,,,,,,,,,,
+1493,Macroptilium lathyroides (L.) Urb.,,,,,,,,,,
+1495,Maesopsis eminii Engl.,,,,,,,,,,
+1497,Magnolia figo (Lour.) DC.,,,,,,,,,,
+1500,Magnolia liliiflora Desr.,,,,,,,,,,
+1502,Malachra capitata (L.) L.,,,,,,,,,,
+1508,"Malva multiflora (Cav.) Soldano, Banfi & Galasso",,,,,,,,,,
+1509,Malva neglecta Wallr.,,,,,,,,,,
+1510,Malva parviflora L.,,,,,,,,,,
+1511,Malva sylvestris L.,1.0,,264,,,,,,,NL
+1512,Malvastrum coromandelianum (L.) Garcke,,,,,,,,,,
+1515,Malvaviscus penduliflorus Moc. & Sessé ex DC.,,,,,,,,,,
+1517,Mandevilla boliviensis (Hook.f.) Woodson,,,,,,,,,629.0,PL
+1518,Mandevilla laxa (Ruiz & Pav.) Woodson,,,,,,,,,,
+1519,Manettia cordifolia Mart.,,,,,,,,,,
+1520,Manihot anomala Pohl,,,,,,,,,,
+1527,Mansoa hymenaea (DC.) A.H.Gentry,,,,,,,,,,
+1530,Markhamia stipulata (Wall.) Seem.,,,,,,,,,,
+1531,Marsilea quadrifolia L.,1.0,,265,,,,,,,NL
+1532,Martynia annua L.,,,,,,,,,499.0,PL
+1535,Maurandya barclayana Lindl.,,,,,,,,,,
+1536,Maurandya scandens (Cav.) Pers.,,,,,,,,,,
+1537,Mecardonia procumbens (Mill.) Small,,,,,,,,,,
+1538,Medicago lupulina L.,,,,,,,,,,
+1539,Medicago polymorpha L.,,,,,,,,,,
+1540,Medicago sativa L.,1.0,,248,1.0,1295.0,0.5,,271.0,,NL
+1541,Melaleuca alternifolia (Maiden & Betche) Cheel,,,,,,,,,,
+1542,Melaleuca armillaris (Sol. ex Gaertn.) Sm.,,,,,,,,,,
+1544,Melaleuca hypericifolia Sm.,,,,,,,,,,
+1546,Melaleuca nesophila F.Muell.,,,,,,,,,,
+1547,Melaleuca quinquenervia (Cav.) S.T.Blake,1.0,,252,,,,,,,NL
+1549,Melampodium divaricatum (Rich. ex Rich.) DC.,,,,,,,,,,
+1550,Melanthera micrantha (Nutt.) W.L.Wagner & H.Rob.,,,,,,,,,,
+1551,Melia azedarach L.,1.0,399.0,257,,,,,,281.0,NL;PL
+1552,Melianthus major L.,,,,,,,,,,
+1553,Melica minuta L.,,,,,,,,,,
+1554,Melicope denhamii (Seem.) T.G.Hartley,,,,,,,,,499.0,PL
+1555,Melilotus albus Medik.,,,,,,,,,,
+1556,Melilotus indicus (L.) All.,,,,,,,,,,
+1557,Melinis minutiflora P.Beauv.,,,,,,,,,,
+1558,Melinis repens (Willd.) Zizka,,,,,,,,,,
+1560,Melochia corchorifolia L.,,,,,,,,,,
+1561,Melochia nodiflora Sw.,,,,,,,,,,
+1562,Melochia pyramidata L.,,,,,,,,,,
+1563,Mentha aquatica L.,,,,,,,,,,
+1564,Mentha arvensis L.,1.0,399.0,214,,,,,,499.0,NL;PL
+1565,Mentha spicata L.,,,,,,,,,,
+1566,Meriandra dianthera (Roth ex Roem. & Schult.) Briq.,,,,,,,,,,
+1567,Merremia aegyptia (L.) Urb.,,,,,,,,,,
+1568,Merremia dissecta (Jacq.) Hallier f.,,,,,,,,,,
+1569,Merremia gangetica Cufod.,,,,,,,,,,
+1570,Merremia peltata (L.) Merr.,,,,,,,,,,
+1571,Merremia quinata (R.Br.) Ooststr.,,,,,,,,,,
+1572,Merremia quinquefolia (L.) Hallier f.,,,,,,,,,,
+1573,Merremia tuberosa (L.) Rendle,,,,,,,,,,
+1574,Mesembryanthemum cordifolium L.f.,,,,,,,,,,
+1575,Mesembryanthemum crystallinum L.,,,,,,,,,,
+1576,Micrococca mercurialis (L.) Benth.,,,,,,,,,,
+1577,Micromelum falcatum (Lour.) Tanaka,,,,,,,,,,
+1578,Mikania cordata (Burm.f.) B.L.Rob.,,,,,,,,,,
+1579,Mikania micrantha Kunth,,,,,,,,,,
+1580,Milicia excelsa (Welw.) C.C.Berg,,,,,,,,,,
+1584,Mimosa diplotricha Sauvalle,,,,,,,,,,
+1585,Mimosa distachya Cav.,,,,,,,,,,
+1586,Mimosa invisa Colla,,,,,,,,,,
+1587,Mimosa pigra L.,,,,,,,,,,
+1588,Mimosa pudica L.,1.0,449.0,468,1.0,945.0,0.5,,215.0,299.0,NL;PL
+1590,Mirabilis jalapa L.,,,,,,,,,499.0,PL
+1591,Mirabilis longiflora L.,,,,,,,,,,
+1592,Mirabilis viscosa Cav.,,,,,,,,,,
+1593,Mitracarpus hirtus (L.) DC.,,,,,,,,,,
+1594,Mitracarpus scaberulus Urb.,,,,,,,,,,
+1595,Modiola caroliniana (L.) G.Don,,,,,,,,,,
+1596,Molineria capitulata (Lour.) Herb.,,,,,,,,,499.0,PL
+1598,Monarda fistulosa L.,1.0,,291,,,,,,,NL
+1599,Monechma debile (Forssk.) Nees,,,,,,,,,,
+1600,Monochoria vaginalis (Burm.f.) C.Presl,1.0,,145,,,,,,499.0,NL;PL
+1602,Montanoa bipinnatifida (Kunth) K.Koch,,,,,,,,,,
+1604,Moringa oleifera Lam.,1.0,399.0,146,1.0,115.0,3 seeds,,1314.0,328.0,NL;PL
+1605,Morus alba L.,1.0,,289,,,,,,349.0,NL;PL
+1608,Muntingia calabura L.,1.0,,115,,,,,,499.0,NL;PL
+1609,Muraltia juniperifolia DC.,,,,,,,,,,
+1610,Musa basjoo Siebold & Zucc. ex Iinuma,,,,,,,,,,
+1616,Myosotis laxa Lehm.,,,,,,,,,,
+1617,Myosotis scorpioides L.,,,,,,,,,,
+1618,Myriophyllum aquaticum (Vell.) Verdc.,,,,,,,,,499.0,PL
+1624,Narcissus pseudonarcissus L.,,,,,,,,,,
+1625,Narcissus tazetta L.,,,,1.0,52.0,,,19.0,,NL
+1626,Nasturtium officinale R.Br.,,,,,,,,,,
+1631,Neomarica gracilis (Herb.) Sprague,,,,,,,,,499.0,PL
+1633,Neptunia plena (L.) Benth.,,,,,,,,,,
+1634,Nerine undulata (L.) Herb.,,,,,,,,,,
+1635,Nerium oleander L.,1.0,399.0,23,1.0,2133.0,0.5,,267.0,375.0,NL;PL
+1636,Nicandra physalodes (L.) Gaertn.,,,,,,,,,,
+1638,Nicotiana glauca Graham,,,,,,,,,,
+1639,Nicotiana plumbaginifolia Viv.,,,,,,,,,,
+1641,Nicotiana tabacum L.,,,,,,,,,,
+1642,Nierembergia linariifolia Graham,,,,,,,,,,
+1645,Noltea africana (L.) Rchb.f.,,,,,,,,,,
+1646,Nopalea cochenillifera (L.) Salm-Dyck,,,,,,,,,499.0,PL
+1647,Nothosaerva brachiata (L.) Wight,,,,,,,,,,
+1648,Nuphar japonica DC.,,,,,,,,,999.0,PL
+1650,Nymphaea alba L.,,,,,,,,,,
+1651,Nymphaea lotus L.,1.0,199.0,256,,,,,,899.0,NL;PL
+1652,Nymphaea mexicana Zucc.,,,,,,,,,,
+1653,Nymphaea nouchali Burm.f.,,,,,,,,,,
+1654,Nymphaea odorata Aiton,,,,,,,,,,
+1655,Nymphoides indica (L.) Kuntze,,,,,,,,,1899.0,PL
+1657,Ochna kirkii Oliv.,,,,,,,,,,
+1658,Ochna serrulata Walp.,,,,,,,,,,
+1662,Ocimum americanum L.,,,,,,,,,,
+1663,Ocimum basilicum L.,1.0,249.0,943,,,,,,249.0,NL;PL
+1664,Ocimum gratissimum L.,,,,,,,,,899.0,PL
+1667,Oenothera biennis L.,1.0,,172,,,,,,,NL
+1668,Oenothera drummondii Hook.,,,,,,,,,,
+1669,Oenothera glazioviana Micheli,,,,,,,,,,
+1670,Oenothera laciniata Hill,,,,,,,,,,
+1671,Oenothera odorata Jacq.,,,,,,,,,,
+1673,Oenothera rosea L'Hér. ex Aiton,,,,,,,,,,
+1674,Oenothera stricta Ledeb. ex Link,,,,,,,,,,
+1675,Oenothera tetraptera Cav.,,,,,,,,,,
+1676,Oldenlandia corymbosa L.,,,,,,,,,899.0,PL
+1677,Oldenlandia ovatifolia (Cav.) DC.,,,,,,,,,,
+1678,Oldenlandia tenelliflora (Blume) Kuntze,,,,,,,,,,
+1679,Olea europaea L.,1.0,399.0,234,,,,,,3982.0,NL;PL
+1681,Onopordum acanthium L.,,,,,,,,,,
+1682,Ophiopogon jaburan (Siebold) Lodd.,1.0,299.0,,,,,,,,NL
+1683,Opilia amentacea Roxb.,,,,,,,,,,
+1684,Opuntia cochenillifera DC.,,,,,,,,,499.0,PL
+1685,Opuntia dillenii (Ker Gawl.) Haw.,1.0,,232,,,,,,,NL
+1686,Opuntia elatior Mill.,,,,,,,,,499.0,PL
+1687,Opuntia ficus-indica (L.) Mill.,,,,,,,,,,
+1688,Opuntia monacantha (Willd.) Haw.,1.0,399.0,177,,,,,,,NL
+1689,Opuntia stricta (Haw.) Haw.,,,,,,,,,,
+1690,Origanum majorana L.,1.0,349.0,2157,,,,,,272.0,NL;PL
+1691,Origanum vulgare L.,,,,,,,,,44.0,PL
+1693,Ornithogalum arabicum L.,,,,,,,,,,
+1694,Ornithogalum conicum Jacq.,,,,,,,,,,
+1695,Orobanche crenata Forssk.,,,,,,,,,,
+1696,Oryza barthii A.Chev.,,,,,,,,,,
+1697,Oryza latifolia Desv.,,,,,,,,,,
+1698,Oryza punctata Kotschy ex Steud.,,,,,,,,,,
+1699,Osmoxylon lineare (Merr.) Philipson,1.0,,247,,,,,,499.0,NL;PL
+1700,Osteospermum ecklonis (DC.) Norl.,,,,,,,,,,
+1701,Ottelia alismoides (L.) Pers.,,,,,,,,,,
+1702,Oxalis corniculata L.,1.0,449.0,14,,,,,,499.0,NL;PL
+1703,Oxalis debilis Kunth,,,,,,,,,,
+1704,Oxalis dehradunensis Raizada,,,,,,,,,,
+1705,Oxalis deppei Lodd. ex Sweet,,,,,,,,,,
+1706,Oxalis latifolia Kunth,,,,,,,,,,
+1707,Oxalis pes-caprae L.,,,,,,,,,,
+1708,Oxalis purpurea L.,,,,,,,,,,
+1709,Oxalis rosea Jacq.,,,,,,,,,,
+1710,Oxalis spiralis Ruiz & Pav. ex G.Don,,,,,,,,,,
+1711,Oxalis tetraphylla Cav.,,,,,,,,,,
+1712,Oxalis triangularis A.St.-Hil.,1.0,599.0,37,,,,,,499.0,NL;PL
+1713,Oxalis variabilis Jacq.,,,,,,,,,,
+1714,Oxalis violacea L.,,,,,,,,,,
+1715,Oxygonum sinuatum (Hochst. & Steud ex Meisn.) Dammer,,,,,,,,,,
+1717,Pachira aquatica Aubl.,,,,,,,,,,
+1718,Pachyrhizus erosus (L.) Urb.,,,,,,,,,,
+1720,Pachystachys lutea Nees,,,,,,,,,499.0,PL
+1722,Pandorea jasminoides (Lindl.) K.Schum.,,,,,,,,,499.0,PL
+1723,Panicum coloratum L.,,,,,,,,,,
+1724,Panicum hippothrix K.Schum. ex Engl.,,,,,,,,,,
+1725,Panicum maximum Jacq.,,,,,,,,,,
+1726,Panicum turgidum Forssk.,,,,,,,,,,
+1727,Papaver fugax Poir.,,,,,,,,,,
+1728,Papaver macrostomum Boiss. & A.Huet,,,,,,,,,,
+1729,Papaver rhoeas L.,,,,,,,,,,
+1730,Papaver somniferum L.,,,,,,,,,,
+1732,Paraserianthes lophantha (Willd.) I.C.Nielsen,,,,,,,,,,
+1733,Parinari excelsa Sabine,,,,,,,,,,
+1735,Parkinsonia aculeata L.,,,,1.0,1473.0,0.5,,249.0,,NL
+1737,Parthenium hysterophorus L.,1.0,,265,,,,,,,NL
+1738,Pascalia glauca Ortega,,,,,,,,,,
+1739,Paspalum conjugatum P.J.Bergius,,,,,,,,,,
+1740,Paspalum dilatatum Poir.,,,,,,,,,,
+1741,Paspalum distichum L.,,,,,,,,,,
+1743,Paspalum notatum Flüggé,,,,,,,,,,
+1744,Paspalum plicatulum Michx.,,,,,,,,,,
+1745,Paspalum urvillei Steud.,,,,,,,,,,
+1747,Passiflora biflora Lam.,,,,,,,,,,
+1749,Passiflora calcarata Mast.,,,,,,,,,,
+1750,Passiflora ciliata Aiton,,,,,,,,,,
+1751,Passiflora coccinea Aubl.,,,,,,,,,499.0,PL
+1752,Passiflora edulis Sims,,,,,,,,,199.0,PL
+1753,Passiflora foetida L.,,,,,,,,,,
+1754,Passiflora gracilis J.Jacq. ex Link,,,,,,,,,,
+1755,Passiflora holosericea L.,,,,,,,,,,
+1756,Passiflora kermesina Link & Otto,,,,,,,,,,
+1757,Passiflora laurifolia L.,,,,,,,,,,
+1758,Passiflora ligularis Juss.,,,,,,,,,,
+1759,Passiflora mollissima (Kunth) L.H.Bailey,,,,,,,,,999.0,PL
+1760,Passiflora morifolia Mast.,,,,,,,,,,
+1762,Passiflora racemosa Brot.,,,,,,,,,,
+1763,Passiflora stipulata Aubl.,,,,,,,,,,
+1764,Passiflora suberosa L.,,,,,,,,,,
+1765,Passiflora subpeltata Ortega,,,,,,,,,499.0,PL
+1766,Passiflora vitifolia Kunth,1.0,549.0,187,,,,,,499.0,NL;PL
+1767,Paulownia tomentosa Steud.,,,,,,,,,,
+1769,Pedalium murex L.,,,,,,,,,499.0,PL
+1770,Pelargonium capitatum (L.) L'Hér.,,,,,,,,,,
+1771,Pelargonium cucullatum (L.) L'Hér.,,,,,,,,,,
+1772,Pelargonium graveolens L'Hér.,1.0,,169,,,,,,,NL
+1773,Pelargonium grossularioides (L.) L'Hér.,,,,,,,,,,
+1774,Pelargonium inquinans (L.) L'Hér.,,,,,,,,,,
+1775,Pelargonium peltatum (L.) L'Hér.,,,,,,,,,,
+1776,Pelargonium quercifolium (L.f.) L'Hér.,,,,,,,,,,
+1777,Pelargonium radens H.E.Moore,,,,,,,,,,
+1778,Pelargonium zonale (L.) L'Hér. ex Aiton,,,,,,,,,,
+1782,Pennisetum clandestinum Hochst. ex Chiov.,,,,,,,,,,
+1783,Pennisetum glaucum (L.) R.Br.,,,,,,,,,,
+1784,Pennisetum pedicellatum Trin.,,,,,,,,,,
+1785,Pennisetum polystachyon Schult.,,,,,,,,,,
+1786,Pennisetum purpureum Schumach.,,,,,,,,,,
+1787,Penstemon azureus Benth.,,,,,,,,,,
+1788,Penstemon campanulatus (Cav.) Willd.,,,,,,,,,,
+1789,Penstemon rubicundus D.D.Keck,,,,,,,,,499.0,PL
+1790,Pentalinon luteum (L.) B.F.Hansen & Wunderlin,1.0,499.0,1249,,,,,,499.0,NL;PL
+1791,Pentapetes phoenicea L.,,,,,,,,,499.0,PL
+1793,Pentas zanzibarica (Klotzsch) Vatke,,,,,,,,,,
+1794,Peperomia argyreia (Hook.f.) E.Morren,,,,,,,,,,
+1795,Peperomia pellucida (L.) Kunth,1.0,,243,,,,,,,NL
+1797,Pereskia bleo (Kunth) DC.,,,,,,,,,499.0,PL
+1799,Peristeria elata Hook.,,,,,,,,,999.0,PL
+1800,Peristrophe salicifolia Hassk.,,,,,,,,,,
+1802,Persea macrantha (Nees) Kosterm.,,,,,,,,,499.0,PL
+1803,Persicaria barbata (L.) H.Hara,,,,,,,,,,
+1805,Persicaria hydropiper (L.) Delarbre,,,,,,,,,,
+1806,Petiveria alliacea L.,,,,,,,,,,
+1811,Petunia integrifolia (Hook.) Schinz & Thell.,,,,,,,,,,
+1812,Phaedranassa dubia (Kunth) J.F.Macbr.,,,,,,,,,,
+1813,Phalaris aquatica L.,,,,,,,,,,
+1814,Phalaris arundinacea L.,1.0,299.0,1164,,,,,,,NL
+1815,Phalaris minor Retz.,,,,,,,,,,
+1823,Phoenix reclinata Jacq.,,,,,,,,,,
+1825,Phormium tenax J.R.Forst. & G.Forst.,,,,,,,,,,
+1826,Phragmites australis (Cav.) Trin. ex Steud.,,,,,,,,,,
+1828,Phyllanthus angustifolius (Sw.) Sw.,,,,,,,,,,
+1829,Phyllanthus arbuscula (Sw.) J.F.Gmel.,,,,,,,,,,
+1830,Phyllanthus asperulatus Hutch.,,,,,,,,,,
+1831,Phyllanthus emblica L.,,,,1.0,18.0,0.5,,165.0,249.0,NL;PL
+1832,Phyllanthus myrtifolius (Wight) Müll.Arg.,1.0,,142,,,,,,499.0,NL;PL
+1833,Phyllanthus tenellus Roxb.,,,,,,,,,499.0,PL
+1834,Phyllarthron bojeranum DC.,,,,,,,,,,
+1835,Phyllarthron comorense DC.,,,,,,,,,,
+1836,Phyllostachys edulis (Carrière) J.Houz.,,,,,,,,,,
+1837,Physalis angulata L.,,,,,,,,,499.0,PL
+1838,Physalis lagascae Roem. & Schult.,,,,,,,,,,
+1839,Physalis peruviana L.,,,,,,,,,499.0,PL
+1840,Physalis philadelphica Lam.,,,,,,,,,,
+1841,Physalis pubescens L.,,,,,,,,,,
+1842,Phytolacca dioica L.,,,,,,,,,,
+1843,Phytolacca octandra L.,,,,,,,,,,
+1844,Pilea microphylla (L.) Liebm.,1.0,349.0,126,,,,,,,NL
+1845,Pilea serpyllifolia (Poir.) Wedd.,,,,,,,,,,
+1858,Pinus radiata D.Don,,,,,,,,,,
+1859,Piper betle L.,,,,,,,,,47.0,PL
+1860,Piper divaricatum G.Mey.,,,,,,,,,,
+1862,Pistacia terebinthus L.,,,,,,,,,,
+1863,Pistia stratiotes L.,,,,,,,,,,
+1865,Pithecellobium dulce (Roxb.) Benth.,1.0,399.0,245,1.0,1155.0,0.5,,268.0,749.0,NL;PL
+1866,Pithecellobium unguis-cati (L.) Benth.,,,,,,,,,,
+1867,Pittosporum bicolor Hook.,,,,,,,,,,
+1868,Pittosporum crassifolium Banks & Sol. ex A.Cunn.,,,,,,,,,,
+1869,Pittosporum tobira (Thunb.) W.T.Aiton,1.0,449.0,259,,,,,,,NL
+1870,Pittosporum umbellatum Banks & Soland ex Gaertn.,,,,,,,,,,
+1871,Pittosporum undulatum Vent.,,,,,,,,,,
+1872,Pittosporum viridiflorum Sims,,,,,,,,,,
+1873,Plantago lanceolata L.,,,,,,,,,,
+1874,Plantago major L.,1.0,,284,,,,,,,NL
+1875,Plantago ovata Forssk.,,,,,,,,,,
+1878,Platostoma africanum P.Beauv.,,,,,,,,,,
+1880,Plectranthus scutellarioides (L.) R.Br.,,,,,,,,,,
+1881,Pleonotoma jasminifolia (Kunth) Miers,,,,,,,,,,
+1883,Plumbago zeylanica L.,,,,,,,,,499.0,PL
+1886,Plumeria pudica Jacq.,,,,,,,,,366.0,PL
+1887,Plumeria rubra L.,1.0,499.0,158,,,,,,999.0,NL;PL
+1888,Poa annua L.,,,,,,,,,,
+1889,Poa pratensis L.,,,,,,,,,,
+1890,Podocarpus latifolius (Thunb.) R.Br. ex Mirb.,,,,,,,,,,
+1893,Podranea ricasoliana (Tanfani) Sprague,,,,,,,,,899.0,PL
+1895,Polyalthia longifolia (Sonn.) Thwaites,1.0,399.0,618,1.0,18.0,0.5,,244.0,3.0,NL;PL
+1896,Polycarpaea corymbosa (L.) Lam.,,,,,,,,,499.0,PL
+1897,Polycarpon tetraphyllum (L.) L.,,,,,,,,,,
+1898,Polygala lancifolia A.St.-Hil. & Moq.,,,,,,,,,,
+1899,Polygala myrtifolia L.,,,,,,,,,,
+1900,Polygonum aviculare L.,,,,,,,,,,
+1901,Polygonum maritimum L.,,,,,,,,,,
+1902,Polypogon monspeliensis (L.) Desf.,,,,,,,,,,
+1905,Polyscias cumingiana (C.Presl) Fern.-Vill.,,,,,,,,,,
+1911,Polytrias indica (Houtt.) Veldkamp,,,,,,,,,,
+1912,Pomaderris apetala Labill.,,,,,,,,,,
+1914,Pontederia cordata L.,,,,,,,,,,
+1915,Populus alba L.,,,,,,,,,,
+1919,Portulaca oleracea L.,1.0,299.0,559,,,,,,19.0,NL;PL
+1920,Portulaca pilosa L.,,,,,,,,,,
+1921,Portulaca quadrifida L.,1.0,,247,,,,,,,NL
+1923,Potamogeton berchtoldii Fieber,,,,,,,,,,
+1924,Potamogeton crispus L.,,,,,,,,,,
+1925,Potamogeton pusillus L.,,,,,,,,,,
+1926,Potamogeton trichoides Cham. & Schltdl.,,,,,,,,,,
+1928,Primula malacoides Franch.,,,,,,,,,,
+1929,Primula obconica Hance,,,,,,,,,,
+1930,Pritchardia pacifica Seem. & H.Wendl.,1.0,1849.0,14,,,,,,297.0,NL;PL
+1931,Proiphys amboinensis (L.) Herb.,,,,,,,,,499.0,PL
+1932,Prosopis chilensis (Molina) Stuntz,,,,,,,,,,
+1933,Prosopis glandulosa Torr.,,,,,,,,,,
+1934,Prosopis juliflora (Sw.) DC.,,,,1.0,85.0,0.5,,288.0,499.0,NL;PL
+1935,Prosopis pallida (Willd.) Kunth,,,,,,,,,,
+1936,Prosopis velutina Wooton,,,,,,,,,,
+1938,Prunus armeniaca L.,,,,,,,,,,
+1939,Prunus avium (L.) L.,,,,,,,,,,
+1940,Prunus campanulata Maxim.,,,,,,,,,,
+1942,Prunus laurocerasus L.,,,,,,,,,,
+1943,Prunus mahaleb L.,1.0,,28,,,,,,,NL
+1946,Pseudelephantopus spicatus (Juss.) R.Br.,,,,,,,,,,
+1947,Pseuderanthemum carruthersii (Seem.) Guillaumin,,,,,,,,,,
+1948,Pseuderanthemum cinnabarinum (Wall.) Radlk. ex Lindau,,,,,,,,,,
+1950,Pseudofumaria lutea (L.) Borkh.,,,,,,,,,,
+1954,Psidium guajava L.,1.0,449.0,844,1.0,93.0,0.5,,138.0,349.0,NL;PL
+1956,Psophocarpus scandens (Endl.) Verdc.,,,,,,,,,,
+1958,Psoralea pinnata L.,,,,,,,,,,
+1962,Pterocymbium tinctorium Merr.,,,,,,,,,,
+1965,Ptychosperma elegans (R.Br.) Blume,1.0,,224,,,,,,1149.0,NL;PL
+1967,Pueraria montana (Lour.) Merr.,,,,,,,,,,
+1968,Punica granatum L.,1.0,,284,1.0,742.0,0.5,,181.0,399.0,NL;PL
+1969,Pupalia lappacea (L.) Juss.,,,,,,,,,,
+1970,Pycnostachys speciosa Gürke,,,,,,,,,,
+1971,Pycreus pumilus (L.) Nees,,,,,,,,,,
+1972,"Pyrolirion arvense (F.Dietr.) Erhardt, Götz & Seybold",,,,,,,,,,
+1977,Quercus baloot Griff.,,,,,,,,,,
+1978,Quercus coccifera L.,,,,,,,,,,
+1979,Quercus ilex L.,,,,1.0,1295.0,0.5,,133.0,,NL
+1980,Quercus robur L.,,,,,,,,,,
+1981,Quillaja saponaria Poir.,,,,,,,,,,
+1982,Ranunculus aquatilis L.,,,,,,,,,,
+1983,Raphanus raphanistrum L.,,,,,,,,,,
+1984,Raphionacme hirsuta (E.Mey.) R.A.Dyer,,,,,,,,,,
+1985,Rauvolfia tetraphylla L.,,,,,,,,,499.0,PL
+1989,Reseda luteola L.,,,,,,,,,,
+1991,Reynoutria sachalinensis (F.Schmidt) Nakai,,,,,,,,,,
+1992,Rhamnus cathartica L.,,,,,,,,,,
+1993,Rhamnus persica P.Lawson,,,,,,,,,,
+1995,Rheum rhaponticum L.,,,,,,,,,,
+1996,Rhodanthe chlorocephala (Turcz.) Paul G.Wilson,,,,,,,,,,
+1997,Rhodanthe manglesii Lindl.,,,,,,,,,,
+2002,Rhynchosia minima (L.) DC.,,,,,,,,,,
+2003,Richardia brasiliensis Gomes,,,,,,,,,,
+2004,Richardia scabra L.,,,,,,,,,,
+2005,Ricinus communis L.,,,,1.0,185.0,0.5,223.0,,499.0,NL;PL
+2006,Rivina humilis L.,1.0,,239,,,,,,,NL
+2007,Robinia pseudoacacia L.,,,,1.0,1912.0,0.5,338.0,,,NL
+2008,Romneya coulteri Harv.,,,,,,,,,,
+2010,Rorippa dubia (Pers.) H.Hara,,,,,,,,,,
+2011,Rorippa islandica (Oeder) Borbás,,,,,,,,,,
+2013,Rosa canina L.,,,,,,,,,,
+2014,Rosa cathayensis (Rehder & E.H.Wilson) L.H.Bailey,,,,,,,,,,
+2016,Rosa chinensis Jacq.,,,,,,,,,,
+2017,Rosa cymosa Tratt.,,,,,,,,,,
+2018,Rosa laevigata Michx.,,,,,,,,,,
+2019,Rosa moschata Mill.,,,,,,,,,,
+2020,Rosa multiflora Sims,,,,,,,,,499.0,PL
+2021,Rosa sempervirens L.,,,,,,,,,,
+2022,Rosa setigera Michx.,,,,,,,,,,
+2023,Rotala densiflora (Roth) Koehne,,,,,,,,,,
+2024,Rotala indica (Willd.) Koehne,,,,,,,,,,
+2028,Rubus buergeri Miq.,,,,,,,,,,
+2029,Rubus moluccanus L.,,,,,,,,,,
+2030,Rubus ulmifolius Schott,,,,,,,,,,
+2031,Rudbeckia maxima Nutt.,,,,,,,,,,
+2032,Ruellia elegans Poir.,,,,,,,,,399.0,PL
+2033,Ruellia simplex C.Wright,,,,,,,,,,
+2034,Ruellia tuberosa L.,,,,,,,,,,
+2035,Ruellia tweediana Griseb.,,,,,,,,,499.0,PL
+2036,Rumex acetosella L.,,,,,,,,,,
+2037,Rumex aquaticus L.,,,,,,,,,,
+2038,Rumex conglomeratus Murray,,,,,,,,,,
+2039,Rumex crispus L.,1.0,,198,,,,,,,NL
+2040,Rumex obtusifolius L.,,,,,,,,,,
+2041,Rumex paulsenianus Rech.f.,,,,,,,,,,
+2044,Russelia floribunda Kunth,,,,,,,,,,
+2050,Sabal minor (Jacq.) Pers.,,,,,,,,,,
+2053,Saccharum spontaneum L.,1.0,,184,,,,,,299.0,NL;PL
+2054,Sagina procumbens L.,,,,,,,,,,
+2055,Sagina saginoides (L.) H.Karst.,,,,,,,,,899.0,PL
+2056,Sagittaria latifolia Willd.,,,,,,,,,,
+2057,Sagittaria sagittifolia L.,,,,,,,,,,
+2058,Salix alba L.,,,,,,,,,,
+2059,Salix babylonica L.,1.0,,292,,,,,,,NL
+2060,Salix cinerea L.,,,,,,,,,,
+2062,Salvia elegans Vahl,,,,,,,,,,
+2064,Salvia glechomifolia Kunth,,,,,,,,,,
+2065,Salvia involucrata Cav.,,,,,,,,,,
+2067,Salvia melissodora Lag.,,,,,,,,,,
+2069,Salvia patens Cav.,,,,,,,,,,
+2070,Salvia plebeia R.Br.,1.0,,233,,,,,,,NL
+2071,Salvia sclarea L.,1.0,,256,,,,,,,NL
+2073,Salvia uliginosa Benth.,,,,,,,,,,
+2074,Salvia verbenaca L.,,,,,,,,,,
+2075,Salvinia adnata Desv.,,,,,,,,,,
+2076,Salvinia natans (L.) All.,1.0,,272,,,,,,,NL
+2077,Sambucus nigra L.,1.0,549.0,134,,,,,,249.0,NL;PL
+2079,Sanchezia parvibracteata Sprague & Hutch.,,,,,,,,,,
+2080,Sandoricum koetjape (Burm.f.) Merr.,1.0,,266,,,,,,,NL
+2083,Sansevieria hyacinthoides (L.) Druce,,,,,,,,,,
+2085,Sansevieria zeylanica (L.) Willd.,1.0,399.0,3117,,,,,,,NL
+2086,Santolina chamaecyparissus L.,,,,,,,,,,
+2088,Sapindus saponaria L.,,,,,,,,,,
+2089,Saponaria officinalis L.,,,,,,,,,,
+2093,Satureja hortensis L.,,,,,,,,,,
+2094,Saxifraga stolonifera Curtis,1.0,,286,,,,,,,NL
+2096,Scadoxus puniceus (L.) Friis & Nordal,,,,,,,,,,
+2097,Scaevola taccada (Gaertn.) Roxb.,,,,,,,,,,
+2098,Scandix stellata Banks & Sol.,,,,,,,,,,
+2099,Schaueria calicotricha (Link & Otto) Nees,,,,,,,,,,
+2101,Schefflera arboricola (Hayata) Merr.,,,,,,,,,499.0,PL
+2102,Schefflera elegantissima (Veitch ex Mast.) Lowry & Frodin,,,,,,,,,46.0,PL
+2105,Schizanthus pinnatus Ruiz & Pav.,,,,,,,,,,
+2107,Schotia brachypetala Sond.,1.0,,256,,,,,,,NL
+2108,Schouwia purpurea (Forssk.) Schweinf.,,,,,,,,,,
+2109,Scleranthus annuus L.,,,,,,,,,,
+2110,Sclerocarpus africanus Jacq. ex Murray,,,,,,,,,,
+2111,Scoparia dulcis L.,,,,,,,,,899.0,PL
+2112,Scorzonera hispanica L.,,,,,,,,,,
+2113,Scrophularia peregrina L.,,,,,,,,,,
+2114,Searsia lancea (L.f.) F.A.Barkley,,,,,,,,,,
+2115,Searsia tomentosa (L.) F.A.Barkley,,,,,,,,,,
+2117,Sedum acre L.,,,,,,,,,,
+2119,Sedum mexicanum Britton,,,,,,,,,,
+2120,Sedum sarmentosum Bunge,,,,,,,,,,
+2121,Seemannia sylvatica (Kunth) Baill.,,,,,,,,,,
+2123,Selenicereus testudo (Karw. ex Zucc.) Buxb.,,,,,,,,,,
+2124,Senecio articulatus (L.f.) Sch.Bip.,,,,,,,,,,
+2126,Senecio sempervivus Sch.Bip.,,,,,,,,,,
+2127,Senecio vestitus Sweet ex Steud.,,,,,,,,,,
+2128,Senecio vulgaris L.,,,,,,,,,,
+2129,Senegalia mellifera (Benth.) Seigler & Ebinger,,,,,,,,,,
+2130,Senna alata (L.) Roxb.,,,,,,,,,686.0,PL
+2133,Senna bicapsularis (L.) Roxb.,,,,,,,,,,
+2135,Senna didymobotrya (Fresen.) H.S.Irwin & Barneby,,,,,,,,,499.0,PL
+2136,Senna fruticosa (Mill.) H.S.Irwin & Barneby,,,,,,,,,,
+2137,Senna hirsuta (L.) H.S.Irwin & Barneby,,,,,,,,,,
+2138,Senna insularis (Britton & Rose) H.S.Irwin & Ba,,,,,,,,,,
+2139,Senna multiglandulosa (Jacq.) H.S.Irwin & Barneby,,,,,,,,,,
+2141,Senna obtusifolia (L.) H.S.Irwin & Barneby,,,,,,,,,,
+2142,Senna occidentalis (L.) Link,,,,,,,,,,
+2144,Senna planitiicola (Domin) Randell,,,,,,,,,,
+2145,Senna polyphylla (Jacq.) H.S.Irwin & Barneby,,,,,,,,,499.0,PL
+2146,Senna septemtrionalis (Viv.) H.S.Irwin & Barneby,,,,,,,,,,
+2148,Senna sophera (L.) Roxb.,,,,,,,,,,
+2149,Senna spectabilis (DC.) H.S.Irwin & Barneby,,,,,,,,,499.0,PL
+2153,Senna tora (L.) Roxb.,1.0,,12,,,,,,,NL
+2154,Senna uniflora (Mill.) H.S.Irwin & Barneby,,,,,,,,,,
+2157,Sesamum radiatum Schumach. & Thonn.,,,,,,,,,,
+2158,Sesbania bispinosa (Jacq.) W.Wight,,,,,,,,,,
+2159,Sesbania cinerascens Baker,,,,,,,,,,
+2161,Sesbania sesban (L.) Merr.,,,,,,,,,,
+2162,Sesbania speciosa Taub.,,,,,,,,,,
+2163,Sesuvium portulacastrum (L.) L.,,,,,,,,,,
+2165,Setaria palmifolia (J.Koenig) Stapf,,,,,,,,,,
+2166,Setaria parviflora (Poir.) M.Kerguelen,,,,,,,,,,
+2167,Setaria poiretiana (Schult.) Kunth,,,,,,,,,,
+2168,Setaria sphacelata (Schumach.) Stapf & C.E.Hubb. ex Moss,,,,,,,,,,
+2169,Setaria verticillata (L.) P.Beauv.,,,,,,,,,,
+2170,Sida acuta Burm.f.,,,,,,,,,899.0,PL
+2171,Sida cordata (Burm.f.) Borss.Waalk.,,,,,,,,,899.0,PL
+2172,Sida cordifolia L.,1.0,,182,1.0,1155.0,0.5,,21.0,899.0,NL;PL
+2173,Sida linifolia Juss. ex Cav.,,,,,,,,,,
+2174,Sida rhombifolia L.,,,,,,,,,899.0,PL
+2175,Sida spinosa L.,,,,,,,,,,
+2176,Sidastrum micranthum (A.St.-Hil.) Fryxell,,,,,,,,,,
+2177,Sigesbeckia orientalis L.,,,,,,,,,899.0,PL
+2178,Silene armeria L.,,,,,,,,,,
+2180,Silene conoidea L.,,,,,,,,,,
+2181,Silene coronaria (Desr.) Clairv. ex Rchb.,,,,,,,,,,
+2182,Silene gallica L.,,,,,,,,,,
+2183,Silene latifolia Poir.,,,,,,,,,,
+2184,Silene noctiflora L.,,,,,,,,,,
+2185,Silene vulgaris (Moench) Garcke,,,,,,,,,,
+2186,Silybum marianum (L.) Gaertn.,1.0,,251,,,,,,,NL
+2189,Sinapis arvensis L.,,,,,,,,,,
+2190,Sinningia cardinalis (Lehm.) H.E.Moore,,,,,,,,,,
+2191,Sinningia douglasii (Lindl.) Chautems,,,,,,,,,,
+2192,Sinningia speciosa (Lodd.) Hiern,1.0,449.0,117,,,,,,,NL
+2193,Sinningia tubiflora (Hook.) Fritsch,,,,,,,,,,
+2194,Sisymbrium loeselii L.,,,,,,,,,,
+2195,Sisymbrium officinale (L.) Scop.,,,,,,,,,,
+2196,Sisymbrium volgense M.Bieb. ex E.Fourn.,,,,,,,,,,
+2197,Sisyrinchium palmifolium L.,,,,,,,,,,
+2198,Sisyrinchium rosulatum E.P.Bicknell,,,,,,,,,,
+2199,Sixalix atropurpurea (L.) Greuter & Burdet,,,,,,,,,,
+2200,Smithiantha zebrina (Regel) Kuntze,,,,,,,,,,
+2201,Solandra grandiflora Sw.,,,,,,,,,,
+2203,Solandra maxima (Sessé & Moc.) P.S.Green,,,,,,,,,,
+2204,Solanum aethiopicum L.,,,,,,,,,,
+2205,Solanum americanum Mill.,,,,,,,,,899.0,PL
+2206,Solanum anguivi Lam.,,,,,,,,,,
+2207,Solanum asperolanatum Ruiz & Pav.,,,,,,,,,,
+2208,Solanum aureitomentosum Bitter,,,,,,,,,,
+2209,Solanum barbisetum Nees,,,,,,,,,,
+2211,Solanum bonariense L.,,,,,,,,,,
+2212,Solanum carolinense L.,,,,,,,,,,
+2213,Solanum dulcamara L.,1.0,,122,,,,,,,NL
+2214,Solanum elaeagnifolium Cav.,,,,,,,,,,
+2215,Solanum erianthum D.Don,,,,,,,,,,
+2216,Solanum flaccidum Vell.,,,,,,,,,,
+2217,Solanum glaucophyllum Desf.,,,,,,,,,,
+2219,Solanum laxum Spreng.,,,,,,,,,499.0,PL
+2221,Solanum mammosum L.,,,,,,,,,499.0,PL
+2222,Solanum marginatum L.f.,,,,,,,,,,
+2223,Solanum mauritianum Scop.,,,,,,,,,,
+2225,Solanum myriacanthum Dunal,,,,,,,,,,
+2226,Solanum nigrum L.,1.0,399.0,,,,,,,,NL
+2227,Solanum pseudocapsicum L.,,,,,,,,,,
+2228,Solanum seaforthianum Andrews,,,,,,,,,499.0,PL
+2229,Solanum sisymbriifolium Lam.,,,,,,,,,,
+2230,Solanum torvum Sw.,,,,,,,,,899.0,PL
+2231,Solanum triquetrum Cav.,,,,,,,,,,
+2232,Solanum tuberosum L.,,,,,,,,,,
+2233,Solanum viarum Dunal,,,,,,,,,899.0,PL
+2236,Solidago canadensis L.,,,,,,,,,499.0,PL
+2237,Solidago chilensis Meyen,,,,,,,,,,
+2238,Solidago gigantea Aiton,,,,,,,,,,
+2239,Solidago nemoralis Aiton,1.0,,214,,,,,,,NL
+2240,Soliva anthemifolia (Juss.) Sweet,,,,,,,,,,
+2241,Sonchus arvensis L.,,,,,,,,,,
+2242,Sonchus asper (L.) Hill,,,,,,,,,,
+2243,Sonchus oleraceus (L.) L.,,,,,,,,,899.0,PL
+2244,Sonchus wightianus DC.,,,,,,,,,,
+2245,Sophora davidii (Franch.) Pavol.,,,,,,,,,,
+2246,Sophora secundiflora (Ortega) DC.,,,,,,,,,,
+2247,Sorbus domestica L.,,,,,,,,,,
+2248,Sorghum arundinaceum (Desv.) Stapf,,,,,,,,,,
+2249,Sorghum bicolor (L.) Moench,,,,,,,,,,
+2250,Sorghum halepense (L.) Pers.,,,,,,,,,,
+2251,Sorghum purpureosericeum (A.Rich.) Schweinf. & Asch.,,,,,,,,,,
+2252,Sparganium erectum L.,,,,,,,,,,
+2253,Spartina alterniflora Loisel.,,,,,,,,,,
+2256,Spergula arvensis L.,,,,,,,,,,
+2257,Spermacoce alata Aubl.,,,,,,,,,,
+2258,Spermacoce articularis L.f.,,,,,,,,,,
+2259,Spermacoce pusilla Wall.,,,,,,,,,,
+2260,Spermacoce remota Lam.,,,,,,,,,,
+2261,Spermacoce verticillata L.,,,,,,,,,,
+2262,Sphaeranthus africanus L.,,,,,,,,,,
+2263,Sphaeranthus senegalensis DC.,,,,,,,,,,
+2264,Sphagneticola calendulacea (L.) Pruski,1.0,,127,,,,,,,NL
+2265,Sphagneticola trilobata (L.) Pruski,1.0,349.0,2761,,,,,,,NL
+2266,Spigelia anthelmia L.,,,,,,,,,,
+2268,Spiraea cantoniensis Lour.,,,,,,,,,,
+2269,Spiraea japonica L.f.,,,,,,,,,,
+2270,Spiraea nipponica Maxim.,,,,,,,,,,
+2273,Sporobolus africanus (Poir.) Robyns & Tournay,,,,,,,,,,
+2274,Sporobolus diandrus (Retz.) P.Beauv.,,,,,,,,,,
+2275,Sprekelia formosissima (L.) Herb.,,,,,,,,,,
+2276,Stachytarpheta cayennensis (Rich.) Vahl,1.0,349.0,41,,,,,,,NL
+2277,Stachytarpheta jamaicensis (L.) Vahl,,,,,,,,,,
+2278,Stachytarpheta mutabilis (Jacq.) Vahl,,,,,,,,,499.0,PL
+2279,Stachytarpheta urticifolia (Salisb.) Sims,1.0,349.0,43,,,,,,,NL
+2280,Stapelia gigantea N.E.Br.,,,,,,,,,,
+2281,Stapelia grandiflora Masson,,,,,,,,,,
+2283,Stellaria media (L.) Vill.,,,,,,,,,,
+2284,Stemodia verticillata (Mill.) Hassl.,,,,,,,,,,
+2285,Stenocarpus salignus R.Br.,,,,,,,,,,
+2286,Stenotaphrum secundatum (Walter) Kuntze,,,,,,,,,,
+2288,Steriphoma paradoxum (Jacq.) Endl.,,,,,,,,,,
+2289,Stewartia pseudocamellia Maxim.,,,,,,,,,,
+2290,Stigmaphyllon ciliatum (Lam.) A.Juss.,,,,,,,,,,
+2291,Stigmaphyllon emarginatum (Cav.) A.Juss.,,,,,,,,,,
+2292,Stipagrostis hirtigluma (Steud. ex Trin. & Rupr.) De Winter,,,,,,,,,,
+2293,Stipagrostis plumosa Munro ex T.Anderson,,,,,,,,,,
+2294,Stokesia laevis (Hill) Greene,,,,,,,,,499.0,PL
+2295,Strelitzia reginae Banks,,,,,,,,,,
+2296,Streptosolen jamesonii (Benth.) Miers,1.0,,19,,,,,,499.0,NL;PL
+2297,Striga gesnerioides (Willd.) Vatke,,,,,,,,,,
+2298,Strobilanthes lanata Nees,,,,,,,,,,
+2299,Strophanthus gratus (Wall. & Hook.) Baill.,1.0,,255,,,,,,999.0,NL;PL
+2301,Struchium sparganophorum (L.) Kuntze,,,,,,,,,,
+2303,Stuckenia filiformis (Pers.) Börner,,,,,,,,,,
+2305,Stuckenia pectinata (L.) Börner,,,,,,,,,,
+2306,Stylosanthes fruticosa (Retz.) Alston,,,,,,,,,,
+2307,Stylosanthes guianensis (Aubl.) Sw.,,,,,,,,,,
+2308,Stylosanthes hamata (L.) Taub.,,,,1.0,945.0,0.5,,146.0,,NL
+2309,Stylosanthes humilis Kunth,,,,,,,,,,
+2312,Swietenia mahagoni (L.) Jacq.,,,,,,,,,,
+2313,Syagrus romanzoffiana (Cham.) Glassman,1.0,,27,,,,,,,NL
+2314,Symphyotrichum cordifolium (L.) G.L.Nesom,,,,,,,,,,
+2315,Symphyotrichum laeve (L.) Á.Löve & D.Löve,,,,,,,,,499.0,PL
+2316,Symphytum officinale L.,,,,,,,,,,
+2318,Synedrella nodiflora (L.) Gaertn.,,,,,,,,,,
+2321,Syzygium jambos (L.) Alston,,,,,,,,,,
+2329,Tabernaemontana amygdalifolia Jacq.,,,,,,,,,,
+2330,Tabernaemontana citrifolia L.,,,,,,,,,,
+2331,Tagetes erecta L.,1.0,55.0,378,,,,,,299.0,NL;PL
+2332,Tagetes lucida Cav.,,,,,,,,,,
+2333,Tagetes minuta L.,,,,,,,,,,
+2335,Talinum fruticosum (L.) Juss.,,,,,,,,,,
+2336,Talinum paniculatum (Jacq.) Gaertn.,1.0,,28,,,,,,,NL
+2338,Tamarindus indica L.,1.0,349.0,189,1.0,,1,,1.0,,NL
+2339,Tanacetum cinerariifolium (Trevir.) Sch.Bip.,,,,,,,,,,
+2340,Tanacetum parthenium (L.) Sch.Bip.,,,,,,,,,499.0,PL
+2341,Taraxacum campylodes G.E.Haglund,,,,,,,,,,
+2342,"Tarlmounia elliptica (DC.) H.Rob., S.C.Keeley, Skvarla & R.Chan",,,,,,,,,,
+2343,Taxillus tomentosus Tiegh.,,,,,,,,,,
+2346,Tecoma capensis (Thunb.) Lindl.,1.0,339.0,298,,,,,,,NL
+2348,Tecoma stans Griseb.,1.0,349.0,174,1.0,1724.0,0.5,,168.0,419.0,NL;PL
+2349,Tephrosia purpurea (L.) Pers.,1.0,149.0,22,,,,,,499.0,NL;PL
+2351,Teramnus labialis (L.f.) Spreng.,,,,,,,,,,
+2357,Tetradenia riparia (Hochst.) Codd,,,,,,,,,,
+2358,Tetragonia tetragonioides (Pall.) Kuntze,,,,,,,,,,
+2360,Teucrium fruticans L.,,,,,,,,,,
+2361,Thalia geniculata L.,,,,,,,,,499.0,PL
+2363,Thrinax parviflora Sw.,1.0,,16,,,,,,499.0,NL;PL
+2365,Thunbergia alata Bojer ex Sims,1.0,299.0,51,,,,,,194.0,NL;PL
+2366,Thunbergia erecta (Benth.) T.Anderson,1.0,349.0,619,,,,,,3.0,NL;PL
+2367,Thymophylla tenuifolia (Cass.) Rydb.,,,,,,,,,,
+2368,Thymophylla tenuiloba (DC.) Small,,,,,,,,,,
+2369,Thymus serpyllum L.,,,,,,,,,,
+2373,Tibouchina urvilleana (DC.) Cogn.,,,,,,,,,499.0,PL
+2375,Tithonia diversifolia (Hemsl.) A.Gray,,,,,,,,,499.0,PL
+2376,Tithonia rotundifolia (Mill.) S.F.Blake,,,,,,,,,385.0,PL
+2377,Tococa platyphylla Benth.,,,,,,,,,,
+2378,Torenia fournieri Linden ex E.Fourn.,,,,,,,,,499.0,PL
+2379,Torilis japonica (Houtt.) DC.,,,,,,,,,,
+2383,Tradescantia fluminensis Vell.,1.0,,165,,,,,,,NL
+2386,Tradescantia zebrina Bosse,,,,,,,,,399.0,PL
+2387,Tragopogon porrifolius L.,,,,,,,,,,
+2388,Triadica sebifera (L.) Small,,,,1.0,1295.0,0.5,,117.0,,NL
+2389,Tribulus cistoides L.,,,,,,,,,,
+2390,Tribulus pentandrus Forssk.,,,,,,,,,,
+2391,Tribulus terrestris L.,1.0,,185,,,,,,499.0,NL;PL
+2392,Tridax procumbens (L.) L.,,,,,,,,,,
+2393,Trifolium alexandrinum L.,,,,,,,,,,
+2394,Trifolium cernuum Brot.,,,,,,,,,,
+2395,Trifolium dubium Sibth.,,,,,,,,,,
+2396,Trifolium fragiferum L.,,,,,,,,,,
+2397,Trifolium hybridum L.,,,,,,,,,,
+2398,Trifolium incarnatum L.,,,,,,,,,,
+2399,Trifolium pratense L.,,,,,,,,,,
+2400,Trifolium repens L.,,,,,,,,,,
+2401,Trifolium resupinatum L.,,,,,,,,,,
+2402,Trifolium subterraneum L.,,,,,,,,,,
+2403,Trifolium tomentosum L.,,,,,,,,,,
+2406,Triplaris americana L.,,,,,,,,,44.0,PL
+2407,Tripsacum laxum Nash,,,,,,,,,,
+2409,Triumfetta rhomboidea Jacq.,,,,,,,,,,
+2411,Tropaeolum minus L.,,,,,,,,,,
+2412,Tropaeolum pentaphyllum Lam.,,,,,,,,,,
+2413,Tropaeolum peregrinum L.,,,,,,,,,,
+2414,Turbina corymbosa (L.) Raf.,,,,,,,,,,
+2415,Turnera subulata Sm.,,,,,,,,,499.0,PL
+2416,Turnera ulmifolia L.,1.0,199.0,289,,,,,,499.0,NL;PL
+2417,Typha angustifolia L.,,,,,,,,,,
+2418,Typha domingensis Pers.,,,,,,,,,,
+2419,Ulex europaeus L.,,,,,,,,,,
+2420,Umbilicus rupestris (Salisb.) Dandy,,,,,,,,,,
+2421,Urena lobata L.,,,,,,,,,,
+2422,Urochloa mosambicensis (Hack.) Dandy,,,,,,,,,,
+2423,Urochloa panicoides P.Beauv.,,,,,,,,,,
+2424,Urochondra setulosa (Trin.) C.E.Hubb.,,,,,,,,,,
+2425,Utricularia aurea Lour.,,,,,,,,,,
+2426,Vaccaria hispanica (Mill.) Rauschert,,,,,,,,,,
+2427,Vachellia caven (Molina) Seigler & Ebinger,,,,,,,,,,
+2428,Vachellia karroo (Hayne) Banfi & Galasso,,,,,,,,,,
+2429,Vachellia tortilis (Forssk.) Galasso & Banfi,,,,,,,,,,
+2430,Vallisneria spiralis L.,,,,,,,,,,
+2431,Vangueria madagascariensis J.F.Gmel.,,,,,,,,,,
+2433,Verbascum arcturus L.,,,,,,,,,,
+2434,Verbascum thapsus L.,,,,,,,,,,
+2435,Verbascum virgatum Stokes,,,,,,,,,,
+2437,Verbena bonariensis L.,,,,,,,,,499.0,PL
+2438,Verbena officinalis L.,,,,,,,,,,
+2439,Verbena rigida Spreng.,,,,,,,,,44.0,PL
+2440,Verbesina encelioides (Cav.) Benth. & Hook.f. ex A.Gray,,,,,,,,,,
+2443,Vernicia montana Lour.,,,,,,,,,,
+2444,Vernonia arborescens Pers.,,,,,,,,,,
+2445,Veronica anagallis-aquatica L.,,,,,,,,,,
+2446,Veronica persica Poir.,,,,,,,,,,
+2447,Veronica polita Fr.,,,,,,,,,,
+2448,Veronica speciosa R.Cunn. ex A.Cunn.,,,,,,,,,,
+2449,Veronica wyomingensis (A.Nelson) M.M.Mart.Ort. & Albach,,,,,,,,,,
+2451,Vicia hirsuta (L.) Gray,,,,,,,,,,
+2452,Vicia sativa L.,,,,,,,,,,
+2453,Vicia villosa Roth,,,,,,,,,,
+2456,Vigna adenantha (G.Mey.) Marechal & al.,,,,,,,,,,
+2457,Vigna hosei (Craib) Backer,,,,,,,,,,
+2458,Vigna trilobata (L.) Verdc.,,,,,,,,,,
+2459,Vigna umbellata (Thunb.) Ohwi & H.Ohashi,,,,,,,,,,
+2461,Vinca major L.,,,,,,,,,499.0,PL
+2462,Viola odorata L.,,,,,,,,,499.0,PL
+2463,Viola thomsonii Oudem.,,,,,,,,,,
+2464,Viola tricolor L.,,,,,,,,,,
+2465,Virgilia oroboides (Bergius) Salter,,,,,,,,,,
+2466,Vitex agnus-castus L.,,,,,,,,,,
+2467,Vitex megapotamica (Spreng.) Moldenke,,,,,,,,,,
+2468,Vitex negundo L.,1.0,399.0,18,1.0,694.0,0.5,,143.0,,NL
+2469,Vitex parviflora A.Juss.,,,,,,,,,,
+2471,Vitis vinifera L.,,,,,,,,,249.0,PL
+2472,Vittadinia australis A.Rich.,,,,,,,,,,
+2473,Vittadinia cuneata DC.,,,,,,,,,,
+2476,Volkameria aculeata L.,,,,,,,,,,
+2477,Volkameria glabra (E.Mey.) Mabb. & Y.W.Yuan,,,,,,,,,,
+2478,Volkameria heterophylla Poir.,,,,,,,,,,
+2479,Vulpia bromoides (L.) Gray,,,,,,,,,,
+2480,Waltheria indica L.,,,,,,,,,,
+2482,Washingtonia robusta H.Wendl.,,,,,,,,,,
+2483,Watsonia borbonica (Pourr.) Goldblatt,,,,,,,,,,
+2484,Weigela florida (Bunge) A.DC.,,,,,,,,,,
+2485,Wigandia urens (Ruiz & Pav.) Kunth,,,,,,,,,,
+2486,Wissadula contracta (Link) R.E.Fr.,,,,,,,,,,
+2487,Wissadula periplocifolia C.Presl,,,,,,,,,,
+2488,Wisteria sinensis (Sims) Sweet,,,,,,,,,,
+2489,Withania somnifera (L.) Dunal,,,,,,,,,,
+2490,Wolffia columbiana H.Karst.,,,,,,,,,,
+2492,Xanthium spinosum L.,,,,,,,,,,
+2493,Xanthium strumarium L.,,,,,,,,,,
+2494,Xerochrysum bracteatum (Vent.) Tzvelev,,,,,,,,,499.0,PL
+2495,Youngia japonica (L.) DC.,,,,,,,,,,
+2497,Zamia furfuracea L.f. ex Aiton,1.0,549.0,24,,,,,,1999.0,NL;PL
+2498,Zannichellia palustris L.,,,,,,,,,,
+2499,Zantedeschia aethiopica (L.) Spreng.,1.0,5.0,214,,,,,,,NL
+2502,Zea mexicana (Schrad.) Kuntze,,,,,,,,,,
+2504,Zephyranthes carinata Herb.,,,,,,,,,,
+2507,Zephyranthes rosea Lindl.,,,,,,,,,,
+2508,Zinnia angustifolia Kunth,,,,,,,,,,
+2509,Zinnia elegans L.,,,,1.0,145.0,,3.0,216.0,46.0,NL;PL
+2510,Zinnia peruviana (L.) L.,,,,,,,,,,
+2512,Ziziphus jujuba Mill.,1.0,,195,1.0,1225.0,0.5,,134.0,,NL
+2513,Zornia gibbosa Span.,,,,,,,,,,
+2514,Zoysia japonica Steud.,,,,,,,,,,

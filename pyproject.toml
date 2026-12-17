@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bhasha-ilora"
+version = "0.2.0"
+description = "Cross-lingual alien and invasive flora decision support powered solely by Param 2 Embedding."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.12"
+dependencies = [
+    "pandas==3.1.2",
+    "numpy==2.5.5",
+    "faiss-cpu==1.16.1",
+    "gradio==6.33.1",
+    "requests==2.34.2",
+    "tqdm==4.70.2",
+    "python-dotenv==1.2.4",
+]
+
+[tool.ruff]
+line-length = 115
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP"]
+ignore = ["E501"]
+
+[tool.mypy]
+python_version = "3.12"
+explicit_package_bases = true
+ignore_missing_imports = true
+warn_return_any = false
+check_untyped_defs = true

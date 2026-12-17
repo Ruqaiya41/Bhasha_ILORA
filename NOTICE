@@ -1,0 +1,14 @@
+Bhasha-ILORA
+Copyright (c) 2026 Bhasha-ILORA Contributors (MIT License; see LICENSE)
+
+Third-Party Data & Model Notices:
+
+1. ILORA (Indian Alien Flora Information) Database
+   Pant, V., Patwardhan, C., Patil, K., Bhowmick, A. R., Mukherjee, A., & Banerjee, A. K. (2021).
+   "ILORA: A database of alien vascular flora of India."
+   Ecological Solutions and Evidence, 2(2), e12105.
+   Website: https://iloradb.wixsite.com/alienflora/data (also cited as https://ilora2020.wixsite.com)
+
+2. BharatGen Param 2 Embedding (`param2-embedding`)
+   Used via the official BharatGen Embeddathon 2026 API (https://techfest26.bharatgen.com/).
+   Subject to BharatGen Embeddathon 2026 terms of use.

@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+title: "Bhasha-ILORA: Cross-Lingual Alien & Invasive Flora Decision Support"
+message: "If you use this software, please cite both this repository and the underlying ILORA database."
+type: software
+authors:
+  - name: "Bhasha-ILORA Contributors"
+license: MIT
+references:
+  - type: article
+    title: "ILORA: A database of alien vascular flora of India"
+    authors:
+      - family-names: Pant
+        given-names: Vidushi
+      - family-names: Patwardhan
+        given-names: Chinmay
+      - family-names: Patil
+        given-names: Kiran
+      - family-names: Bhowmick
+        given-names: Amiya Ranjan
+      - family-names: Mukherjee
+        given-names: Abhishek
+      - family-names: Banerjee
+        given-names: Achyut Kumar
+    journal: "Ecological Solutions and Evidence"
+    volume: 2
+    issue: 2
+    year: 2021
+    notes: "Article e12105"

@@ -1,0 +1,1748 @@
+acc_species_id,Acc_Species_Name,Sp.Categorisation,General.Information,Native.Range,Introduction,Economic.Uses,Market.Dynamics,Habitat,Naturalized.Range,Occurrence,Distribution,LULC,Anthromes,Ecoregions,Climate
+2,Abelmoschus manihot (L.) Medik.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+3,Abutilon auritum (Wall. ex Link) Sweet,1,1,,,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+5,Acacia auriculiformis Benth.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+7,Acacia balfourii Woodrow,1,1,,,,,,,,,,,,
+8,Acacia concurrens Pedley,1,1,1.0,,,,,,,,,,,
+10,Acacia cornigera (L.) Willd.,1,1,1.0,,,,,,,,,,,
+11,Acacia cultriformis G.Don,1,1,1.0,,1.0,,,1.0,,,,,,
+12,Acacia dealbata Link,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+13,Acacia decora Rchb.f.,1,1,1.0,,,,,,,,,,,
+16,Acacia farnesiana (L.) Willd.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,,,,,,
+17,Acacia holosericea G.Don,1,1,1.0,,1.0,1.0,,1.0,,,,,,
+19,Acacia linifolia (Vent.) Willd.,1,1,1.0,,,,,,,,,,,
+20,Acacia longifolia (Andrews) Willd.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+23,Acacia mearnsii De Wild.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+24,Acacia melanoxylon R.Br.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+25,Acacia myrtifolia (Sm.) Willd.,1,1,1.0,1.0,,,,,,,,,,
+26,Acacia neriifolia Benth.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+27,Acacia nilotica (L.) Delile,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+28,Acacia omalophylla Benth.,1,1,1.0,,,,,,,,,,,
+29,Acacia paradoxa DC.,1,1,1.0,,1.0,,,1.0,,,,,,
+31,Acacia pulchella R.Br.,1,1,1.0,1.0,,,,1.0,,,,,,
+32,Acacia pycnantha Benth.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+33,Acacia retinodes Schltdl.,1,1,,,1.0,,,1.0,,,,,,
+34,Acacia richii A.Gray,1,1,1.0,,,,,,,,,,,
+36,Acacia saligna (Labill.) H.L.Wendl.,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+37,Acacia senegal (L.) Willd.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+38,Acacia sphaerocephala Cham. & Schltdl.,1,1,1.0,,,,,,,,,,,
+40,Acacia truncata Hoffmanns.,1,1,1.0,,,,,,,,,,,
+41,Acacia verticillata (L'Her.) Willd.,1,1,1.0,,1.0,,,1.0,,,,,,
+46,Acalypha ciliata Forssk.,1,1,,1.0,,,,,1.0,1.0,1.0,1.0,1.0,1.0
+49,Acanthospermum hispidum DC.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+50,Acanthus mollis L.,1,1,1.0,,1.0,,,1.0,,,,,,
+51,Acanthus montanus (Nees) T.Anderson,1,1,1.0,,,1.0,,1.0,,,,,,
+53,Acer pseudoplatanus L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+54,Achetaria azurea (Linden) V.C.Souza,1,1,,,,,,1.0,,,,,,
+55,Achillea millefolium L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+57,Achimenes longiflora DC.,1,1,1.0,,1.0,,,,,,,,,
+58,Achyranthes aspera L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+59,Acmella ciliata (Kunth) Cass.,1,1,,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+60,Acmella radicans (Jacq.) R.K.Jansen,1,1,,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+61,Acmella uliginosa (Sw.) Cass.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+66,Adenophyllum cooperi (A.Gray) Strother,1,1,1.0,,,,,,,,,,,
+67,Adenostemma lavenia (L.) Kuntze,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+68,Adonidia merrillii (Becc.) Becc.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+69,Aechmea nudicaulis (L.) Griseb.,1,1,1.0,1.0,,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+70,Aeluropus lagopoides (L.) Thwaites,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+71,Aeonium arboreum Webb & Berthel.,1,1,1.0,,1.0,1.0,,1.0,,,,,,
+72,Aerva javanica (Burm.f.) Juss. ex Schult.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+73,Aeschynomene americana L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+74,Aeschynomene brasiliana (Poir.) DC.,1,1,1.0,,,,,,,,,,,
+75,Aeschynomene indica L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+78,Agapanthus africanus (L.) Hoffmanns.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+79,Agapanthus praecox Willd.,1,1,1.0,,1.0,,,1.0,,,,,,
+82,Agave americana L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+83,Agave cantala (Haw.) Roxb. ex Salm-Dyck,1,1,,,,,,1.0,,,,,,
+85,Agave salmiana Otto ex Salm-Dyck,1,1,1.0,,,1.0,,1.0,,,,,,
+87,Agave vera-cruz Mill.,1,1,,,,,,1.0,,,,,,
+89,Agave vivipara L.,1,1,1.0,,,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+90,Ageratina adenophora (Spreng.) R.M.King & H.Rob.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+91,Ageratina ligustrina (DC.) R.M.King & H.Rob.,1,1,1.0,,,,,1.0,,,,,,
+92,Ageratina riparia (Regel) R.M.King & H.Rob.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+93,Ageratum conyzoides (L.) L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+94,Ageratum houstonianum Mill.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+96,Agonis flexuosa (Muhl. ex Willd.) Sweet,1,1,1.0,,1.0,,,,,,,,,
+97,Agrostemma githago L.,1,1,1.0,,1.0,,,1.0,,,,,,
+98,Agrostis idahoensis Nash,1,1,1.0,,1.0,,,1.0,,,,,,
+99,Aidia cochinchinensis Lour.,1,1,1.0,1.0,,,,,,,,,,
+100,Ailanthus altissima (Mill.) Swingle,1,1,,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+101,Aiphanes horrida (Jacq.) Burret,1,1,1.0,,1.0,,,,,,,,,
+102,Albizia lebbeck (L.) Benth.,1,1,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+103,Albizia niopoides (Benth.) Burkart,1,1,1.0,1.0,4.0,,1.0,1.0,,,,,,
+105,Alcea rosea L.,1,1,,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+107,Aleurites rockinghamensis (Baill.) P.I.Forst.,1,1,1.0,,,,,,,,,,,
+108,Alisma gramineum Lej.,1,1,,,,,,1.0,,,,,,
+109,Alisma lanceolatum With.,1,1,1.0,,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+111,Allamanda cathartica L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,,,,,,1.0
+113,Alliaria petiolata (M.Bieb.) Cavara & Grande,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+114,Allium ampeloprasum L.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+117,Allocasuarina acuaria (F.Muell.) L.A.S.Johnson,1,1,1.0,,,,,,,,,,,
+118,Allocasuarina littoralis (Salisb.) L.A.S.Johnson,1,1,1.0,,,,,1.0,,,,,,
+119,Allocasuarina torulosa (Aiton) L.A.S.Johnson,1,1,1.0,,1.0,,,,,,,,,
+120,Allocasuarina verticillata (Lam.) L.A.S.Johnson,1,1,1.0,,,,,1.0,,,,,,
+121,Alnus glutinosa (L.) Gaertn.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+125,Aloe vera (L.) Burm.f.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+126,Alopecurus aequalis Sobol.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+127,Alopecurus arundinaceus Poir.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+128,Aloysia citriodora Palau,1,1,1.0,1.0,1.0,,,1.0,,,,,,
+129,Alphitonia excelsa (Fenzl) Reissek ex Benth.,1,1,1.0,,1.0,,,,,,,,,
+131,Alpinia oceanica Burkill,1,1,,,,,,,,,,,,
+132,Alpinia purpurata (Vieill.) K.Schum.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+133,Alpinia vittata W.Bull,1,1,,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0
+135,Alstonia neriifolia D.Don,1,1,,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0
+136,Alstroemeria aurea Graham,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+137,Alternanthera bettzickiana (Regel) G.Nicholson,1,1,,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+138,Alternanthera brasiliana (L.) Kuntze,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+139,Alternanthera caracasana Kunth,1,1,1.0,,,,,1.0,,,,,,
+140,Alternanthera ficoidea (L.) Sm.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+141,Alternanthera littoralis P.Beauv.,1,1,1.0,,,,,1.0,,,,,,
+142,Alternanthera paronychioides A.St.-Hil.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+143,Alternanthera philoxeroides (Mart.) Griseb.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+144,Alternanthera pungens Kunth,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+145,Alternanthera sessilis (L.) R.Br. ex DC.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+146,Alternanthera spinosa (Hornem.) Schult.,1,1,,,,,,,,,,,,
+147,Althaea ludwigii L.,1,1,,1.0,,,,1.0,,,,,,
+148,Althaea officinalis L.,1,1,1.0,,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+149,Alysicarpus vaginalis (L.) DC.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+150,Amaranthus blitum L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+151,Amaranthus caudatus L.,1,1,,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+152,Amaranthus cruentus L.,1,1,,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+153,Amaranthus hybridus L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+154,Amaranthus palmeri S.Watson,1,1,1.0,,1.0,,,1.0,,,,,,
+155,Amaranthus polygonoides L.,1,1,1.0,,,,,1.0,,,,,,
+156,Amaranthus retroflexus L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+157,Amaranthus spinosus L.,1,1,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+158,Amaranthus tricolor L.,1,1,,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+159,Amaranthus viridis L.,1,1,,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+160,Amaryllis belladonna L.,1,1,1.0,,1.0,1.0,,1.0,,,,,,
+162,Ambrosia artemisiifolia L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+163,Ambrosia polystachya DC.,1,1,,,,,,,,,,,,
+166,Amphilophium buccinatorium (DC.) L.G.Lohmann,1,1,1.0,1.0,1.0,,,1.0,,,,,,
+167,Anacardium occidentale L.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+168,Anacyclus australis Sieber,1,1,1.0,,,,,,,,,,,
+169,Anagallis arvensis L.,1,1,,1.0,1.0,,1.0,1.0,,,,,,
+173,Andropogon hallii Hack.,1,1,1.0,,,,,1.0,,,,,,
+174,Anemone hupehensis (É.Lemoine) É.Lemoine,1,1,1.0,,,,,1.0,,,,,,
+175,Anethum graveolens L.,1,1,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+176,Angelonia biflora Benth.,1,1,,,,,,1.0,,,,,,
+177,Angelonia gardneri Hook.,1,1,,1.0,,,,1.0,,,,,,
+179,Angophora floribunda (Sm.) Sweet,1,1,,,,,,,,,,,,
+180,Angophora subvelutina F.Muell.,1,1,1.0,,,,,,,,,,,
+181,Anigozanthos flavidus DC.,1,1,1.0,,1.0,,,1.0,,,,,,
+183,Annona glabra L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+188,Anoda cristata (L.) Schltdl.,1,1,1.0,1.0,1.0,,,1.0,,,,,,
+189,Anredera baselloides (Kunth) Baill.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+190,Anredera cordifolia (Ten.) Steenis,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+191,Anthemis cotula L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+192,Anthoxanthum odoratum L.,1,1,1.0,,1.0,,1.0,1.0,,,,1.0,,
+194,Anthurium andraeanum Linden ex André,1,1,1.0,1.0,1.0,,,,1.0,1.0,1.0,,1.0,1.0
+195,Anthurium spathiphyllum N.E.Br.,1,1,,,,,,,,,,,,
+196,Antigonon leptopus Hook. & Arn.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+197,Antirrhinum majus L.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+198,Aphelandra arborea (Mill.) M.R.Almeida,1,1,,,,,,,,,,,,
+199,Aphelandra aurantiaca (Scheidw.) Lindl.,1,1,1.0,,1.0,,,,,,,,,
+201,Aphelandra scabra (Vahl) Sm.,1,1,1.0,,,,,,,,,,,
+202,Aphloia theiformis (Vahl) Benn.,1,1,,1.0,,,,,1.0,1.0,1.0,1.0,1.0,1.0
+203,Apium graveolens L.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+204,Aponogeton abyssinicus Hochst. ex A.Rich.,1,1,1.0,,,,,,,,,,,
+205,Aponogeton distachyos L.f.,1,1,1.0,1.0,1.0,,,1.0,,,,,,
+206,Aquilegia vulgaris L.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+207,Arachis glabrata Benth.,1,1,1.0,,1.0,1.0,,1.0,,,,,,
+209,Arachis pintoi Krapov. & W.C.Greg.,1,1,1.0,,1.0,1.0,,1.0,,,,,,
+214,Araucaria heterophylla (Salisb.) Franco,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+215,Arceuthobium minutissimum Hook.f.,1,1,,1.0,,,1.0,,1.0,1.0,1.0,1.0,1.0,1.0
+216,Arceuthobium oxycedri (DC.) M.Bieb.,1,1,1.0,1.0,,,1.0,,,,,,,
+217,Archontophoenix cunninghamiana (H.Wendl.) H.Wendl. & Drude,1,1,1.0,,1.0,,,1.0,,,,,,
+218,Arctium lappa L.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+221,Ardisia crenata Sims,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+222,Areca catechu L.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+223,Arenaria serpyllifolia L.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+224,Arenga obtusifolia Mart.,1,1,1.0,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0
+227,Argemone mexicana L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+228,Argemone ochroleuca Sweet,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+229,Argemone subfusiformis Ownbey,1,1,1.0,,1.0,,,1.0,,,,,,
+231,Aristea ecklonii Baker,1,1,1.0,,,1.0,,1.0,,,,,,
+232,Aristida adscensionis L.,1,1,,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+233,Aristida mutabilis Trin. & Rupr.,1,1,,1.0,,,,,1.0,1.0,1.0,1.0,1.0,1.0
+237,Aristolochia inflata Kunth,1,1,,,,,,,,,,,,
+244,"Armoracia rusticana P.Gaertn., B.Mey. & Scherb.",1,1,1.0,,,1.0,,1.0,,,,,,
+246,Artemisia dracunculus L.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+247,Artemisia siversiana Ehrh. ex Willd.,1,1,,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+249,Arundo donax L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+250,Asclepias curassavica L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+251,Asparagus africanus Lam.,1,1,1.0,,1.0,,,1.0,,,,,,
+252,Asparagus densiflorus (Kunth) Jessop,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+253,Asparagus officinalis L.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+255,Asphodelus tenuifolius Cav.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+256,Aster amellus L.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+258,Atriplex hortensis L.,1,1,,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+259,Atriplex vesicaria Heward ex Benth.,1,1,1.0,,,,,,,,,,,
+260,Attalea speciosa Mart.,1,1,1.0,,1.0,,,,,,,,,
+261,Avena sativa L.,1,1,,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+262,Avena sterilis L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+265,Axonopus compressus (Sw.) P.Beauv.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+266,Axonopus fissifolius (Raddi) Kuhlm.,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+267,Ayapana triplinervis (Vahl) R.M.King & H.Rob.,1,1,1.0,,1.0,,,1.0,,,,,,
+268,Azadirachta indica A.Juss.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+269,Azolla filiculoides Lam.,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+270,Babiana stricta (Aiton) Ker Gawl.,1,1,1.0,,1.0,,,1.0,,,,,,
+271,Babiana villosa (Aiton) Ker Gawl.,1,1,,,,,,,,,,,,
+272,Bacopa monnieri (L.) Wettst.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+276,Bambusa vulgaris Schrad.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+278,Banksia marginata Cav.,1,1,1.0,,1.0,,,,,,,,,
+281,Barbarea intermedia Boreau,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+282,Barbarea verna (Mill.) Asch.,1,1,1.0,,,,,1.0,,,,,,
+283,Barleria cristata L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+286,Bartlettina sordida (Less.) R.M.King & H.Rob.,1,1,1.0,,,,,1.0,,,,,,
+294,Bauhinia purpurea L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+295,Bauhinia rufescens Lam.,1,1,1.0,1.0,1.0,,,,,,,,,
+298,Beaucarnea recurvata Lem.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+300,Begonia cucullata Willd.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+301,Begonia hirtella Link,1,1,1.0,,,,,1.0,,,,,,
+303,Bellis annua L.,1,1,,,,,,,,,,,,
+304,Bellis perennis L.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+308,Bidens aristosa (Michx.) Britton,1,1,1.0,,,,,1.0,,,,,,
+309,Bidens biternata (Lour.) Merr. & Sherff,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+310,Bidens cernua L.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+311,Bidens pilosa L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+312,Bidens triplinervia Kunth,1,1,1.0,1.0,,,,,,,,,,
+313,Bignonia binata Thunb.,1,1,1.0,,,,,,,,,,,
+314,Bignonia callistegioides Cham.,1,1,1.0,,,,,,,,,,,
+317,Billardiera heterophylla (Lindl.) L.W.Cayzer & Crisp,1,1,1.0,,1.0,,,1.0,,,,,,
+318,Biophytum sensitivum (L.) DC.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+320,Blainvillea acmella (L.) Philipson,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+322,Blumea eriantha DC.,1,1,,1.0,,,,,,,,,,
+323,Blumea lacera (Burm.f.) DC.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+324,Blumea obliqua (L.) Druce,1,1,,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+326,Boerhavia diffusa L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+327,Boerhavia erecta L.,1,1,1.0,1.0,,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+328,Boesenbergia rotunda (L.) Mansf.,1,1,1.0,1.0,,,,,,,,,,
+330,Bomarea multiflora (L.f.) Mirb.,1,1,1.0,,,,,1.0,,,,,,
+331,Borago officinalis L.,1,1,1.0,,1.0,1.0,,1.0,,,,,,
+332,Borassus flabellifer L.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+333,Bougainvillea glabra Choisy,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+334,Bougainvillea spectabilis Willd.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+335,Brachiaria brizantha (A.Rich.) Stapf,1,1,1.0,,1.0,,,1.0,,,,,,
+336,Brachiaria decumbens Stapf,1,1,1.0,,1.0,,1.0,1.0,,,,,,
+337,Brachiaria mutica (Forssk.) Stapf,1,1,,1.0,1.0,,1.0,1.0,,,,,,
+338,Brachiaria ramosa (L.) Stapf,1,1,1.0,,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+339,Brachiaria villosa (Lam.) A.Camus,1,1,,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+341,Brachychiton discolor F.Muell.,1,1,1.0,,1.0,,,,,,,,,
+345,Brassica juncea (L.) Czern.,1,1,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+349,Brassica rapa L.,1,1,,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+350,Brassica tournefortii Gouan,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+351,Brexia madagascariensis (Lam.) Thouars ex Ker Gawl.,1,1,,,,,,,,,,,,
+352,Breynia disticha J.R.Forst. & G.Forst.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+353,Briza maxima L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+354,Briza minor L.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+355,Bromus arvensis L.,1,1,1.0,1.0,1.0,,,1.0,,,,,,
+356,Bromus catharticus Vahl,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+357,Bromus diandrus Roth,1,1,1.0,,,,1.0,1.0,,,,,,
+358,Bromus inermis Leyss.,1,1,1.0,,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+359,Bromus tectorum L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+361,Broussonetia papyrifera (L.) L'Hér. ex Vent.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+363,Browallia speciosa Hook.,1,1,1.0,,1.0,,,,,,,,,
+369,Brugmansia suaveolens (Willd.) Sweet,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+370,Brugmansia versicolor Lagerh.,1,1,1.0,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0
+371,Brunfelsia americana L.,1,1,1.0,1.0,1.0,1.0,,1.0,,,,,,
+373,Brunfelsia grandiflora D.Don,1,1,1.0,,1.0,1.0,,,,,,,,
+376,Brunfelsia undulata Sw.,1,1,,,,,,,,,,,,
+378,Brya ebenus (L.) DC.,1,1,1.0,1.0,,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+380,Bryophyllum fedtschenkoi (Raym.-Hamet & H.Perrier) Lauz.-March.,1,1,,,,1.0,,1.0,,,,,,
+381,Bryophyllum pinnatum (Lam.) Oken,1,1,1.0,1.0,1.0,1.0,1.0,1.0,,,,,,
+383,Buddleja davidii Franch.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,,,,,,
+384,Buddleja lindleyana Fortune,1,1,1.0,,1.0,,,1.0,,,,,,
+387,Butia yatay (Mart.) Becc.,1,1,1.0,,1.0,,,,,,,,,
+388,Butomus umbellatus L.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+389,Buxus sempervirens L.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+390,Byrsonima verbascifolia (L.) DC.,1,1,1.0,1.0,,,,,1.0,1.0,1.0,1.0,1.0,1.0
+391,Cabomba caroliniana A.Gray,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+392,Cabomba furcata Schult. & Schult.f.,1,1,1.0,,,,,1.0,,,,,,
+395,Caesalpinia gilliesii (Hook.) D.Dietr.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+401,Caladium bicolor (Aiton) Vent.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+403,Calanthe striata R.Br. ex Lindl.,1,1,1.0,,1.0,,,,,,,,,
+404,Calathea ornata (Linden) Körn.,1,1,1.0,,1.0,1.0,,,,,,,,
+405,Calathea zebrina (Sims) Lindl.,1,1,1.0,,1.0,1.0,,1.0,,,,,,
+406,Calceolaria mexicana Benth.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+407,Calceolaria tripartita Ruiz & Pav.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+408,Calendula officinalis L.,1,1,,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+409,Callaeum macropterum (DC.) D.M.Johnson,1,1,1.0,,1.0,,,,,,,,,
+413,Calliandra inermis (L.) Druce,1,1,,,,,,,,,,,,
+414,Calliandra surinamensis Benth.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+415,Calliandra tergemina (L.) Benth.,1,1,1.0,1.0,,,,,1.0,1.0,1.0,1.0,1.0,1.0
+417,Callisia repens (Jacq.) L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,,,,,,
+419,Callistemon citrinus (Curtis) Skeels,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+424,Callistemon salignus (Sm.) Colv. ex Sweet,1,1,1.0,,1.0,,,1.0,,,,,,
+425,Callistemon viminalis (Sol. ex Gaertn.) G.Don,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+428,Callitris rhomboidea R.Br. ex Rich. & A.Rich.,1,1,1.0,1.0,1.0,,,1.0,,,,,,
+429,Calluna vulgaris (L.) Hull,1,1,1.0,,1.0,,,1.0,,,,,,
+431,Calopogonium mucunoides Desv.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+432,Calotropis gigantea (L.) Dryand.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+433,Calotropis procera (Aiton) Dryand.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+435,Calyptocarpus vialis Less.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+437,Camellia sinensis (L.) Kuntze,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+438,Campanula drabifolia Sm.,1,1,1.0,,,,,,,,,,,
+439,Campanula medium L.,1,1,1.0,,1.0,,,1.0,,,,,,
+440,Campanula rapunculoides L.,1,1,1.0,,1.0,,,1.0,,,,,,
+444,Canarium vulgare Leenh.,1,1,1.0,,1.0,,,1.0,,,,,,
+445,Canavalia africana Dunn,1,1,1.0,,,,,,,,,,,
+450,Cannabis sativa L.,1,1,,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+451,Canscora diffusa (Vahl) R.Br. ex Roem. & Schult.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+452,Capsella bursa-pastoris (L.) Medik.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+456,Cardamine africana L.,1,1,1.0,1.0,,,,1.0,,,,,,
+457,Cardamine flexuosa With.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+458,Cardamine hirsuta L.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+459,Cardamine trichocarpa Hochst. ex A.Rich.,1,1,,1.0,,,,1.0,,,,,,
+460,Cardiospermum halicacabum L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+461,Carduus edelbergii Rech.f.,1,1,,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+462,Carduus nutans L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+463,Carex diandra Schrank,1,1,1.0,,,,,,1.0,1.0,1.0,1.0,1.0,1.0
+464,Carex diluta M.Bieb.,1,1,,,,,,,1.0,1.0,1.0,1.0,1.0,1.0
+470,Carpesium abrotanoides L.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+471,Carthamus lanatus L.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+472,Carthamus oxyacantha M.Bieb.,1,1,1.0,1.0,,,,1.0,,,,,,
+473,Carthamus oxyacanthus M.Bieb.,1,1,,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+478,Cassia artemisioides DC.,1,1,1.0,,1.0,,,,,,,,,
+480,Cassia javanica L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+482,Cassia renigera Benth.,1,1,1.0,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0
+483,Cassytha filiformis L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+484,Castanea crenata Siebold & Zucc.,1,1,1.0,1.0,1.0,,,1.0,,,,,,
+486,Castanospermum australe A.Cunn. & C.Fraser,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+488,Casuarina equisetifolia L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+489,Casuarina glauca Sieber ex Spreng.,1,1,1.0,,1.0,,1.0,1.0,,,,,,
+490,Catalpa bignonioides Walter,1,1,1.0,,1.0,,,1.0,,,,,,
+492,Catha edulis (Vahl) Endl.,1,1,1.0,,1.0,1.0,,,,,,,,
+493,Catharanthus pusillus (Murray) G.Don,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+494,Catharanthus roseus (L.) G.Don,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+499,Celosia argentea L.,1,1,,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+500,Celtis australis L.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+501,Celtis sinensis Pers.,1,1,1.0,,1.0,,,1.0,,,,,,
+502,Cenchrus clandestinus (Hochst. ex Chiov.) Morrone,1,1,1.0,1.0,1.0,,,1.0,,,,,,
+503,Cenchrus echinatus L.,1,1,1.0,1.0,,,1.0,1.0,,,,,,
+504,Centaurea calcitrapa L.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+505,Centaurea iberica Trevir. ex Spreng.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+506,Centaurea melitensis L.,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+507,Centratherum punctatum Cass.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+509,Centrosema molle Benth.,1,1,1.0,1.0,1.0,,,1.0,,,,,,
+511,Centrosema pubescens Benth.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+512,Centrosema virginianum (L.) Benth.,1,1,1.0,,1.0,,,1.0,,,,,,
+513,Centrostachys aquatica (R.Br.) Moq.,1,1,1.0,,,,,1.0,,,,,,
+515,Cerastium glomeratum Thuill.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+517,Ceratocephalus falcatus (L.) Pers.,1,1,,,,,,1.0,,,,,,
+519,Ceratophyllum demersum L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+520,Ceratotheca triloba (Bernh.) Hook.f.,1,1,1.0,,1.0,,,,,,,,,
+521,Cereus fernambucensis Lem.,1,1,1.0,1.0,,,,,,,,,,
+522,Cereus forbesii C.F.Först.,1,1,,,,,,,,,,,,
+523,Cereus hexagonus (L.) Mill.,1,1,1.0,,1.0,1.0,,1.0,,,,,,
+524,Cereus hildmannianus K.Schum.,1,1,1.0,,1.0,,,1.0,,,,,,
+525,Cereus repandus Haw.,1,1,1.0,1.0,1.0,,,1.0,,,,,,
+526,Cestrum aurantiacum Lindl.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+527,Cestrum corymbosum Schltdl.,1,1,,,,,,,,,,,,
+528,Cestrum diurnum L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+529,Cestrum elegans (Brongn. ex Neumann) Schltdl.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+530,Cestrum fasciculatum (Schltdl.) Miers,1,1,1.0,1.0,1.0,,,1.0,,,,,,
+531,Cestrum nocturnum L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+534,Chamaecrista absus (L.) H.S.Irwin & Barneby,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+535,Chamaecrista pumila (Lam.) K.Larsen,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+536,Chamaecrista rotundifolia (Pers.) Greene,1,1,1.0,,1.0,,,1.0,,,,,,
+538,Chenopodium album L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+539,Chenopodium foliosum Asch.,1,1,1.0,1.0,,,,1.0,,,,,,
+540,Chenopodium murale L.,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+541,Chenopodium opulifolium Schrad. ex W.D.J.Koch & Ziz,1,1,1.0,1.0,,,,1.0,,,,,,
+544,Chionochloa conspicua (G.Forst.) Zotov,1,1,1.0,,,,,,,,,,,
+545,Chloris barbata Sw.,1,1,,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+546,Chloris gayana Kunth,1,1,1.0,,1.0,,,1.0,,,,,,
+547,Chloris pycnothrix Trin.,1,1,1.0,,1.0,,,1.0,,,,,,
+552,Christella dentata (Forssk.) Brownsey & Jermy,1,1,,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+554,Chromolaena corymbosa (Aubl.) R.M.King & H.Rob.,1,1,,1.0,,,,,1.0,1.0,1.0,1.0,1.0,1.0
+555,Chromolaena odorata (L.) R.M.King & H.Rob.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+556,Chrozophora plicata (Vahl) A.Juss. ex Spreng.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+557,Chrozophora rottleri (Geiseler) A.Juss. ex Spreng.,1,1,,1.0,,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0
+558,Chrysanthemoides monilifera (L.) Norl.,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+560,Chrysobalanus icaco L.,1,1,1.0,1.0,1.0,,,1.0,,,,,,
+563,Chrysothemis pulchella (Donn ex Sims) Decne.,1,1,,1.0,,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+565,Cichorium endivia L.,1,1,,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+566,Cichorium intybus L.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+571,Cinnamomum camphora (L.) J.Presl,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+572,Cinnamomum cassia (L.) J.Presl,1,1,1.0,1.0,1.0,1.0,,,,,,,,
+574,Cipura paludosa Aubl.,1,1,1.0,,,,,1.0,,,,,,
+575,Cirsium arvense (L.) Scop.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+576,Cissampelos pareira L.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+577,Citharexylum spinosum L.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+578,Citrullus colocynthis (L.) Schrad.,1,1,1.0,,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+579,Citrullus lanatus (Thunb.) Matsum. & Nakai,1,1,1.0,,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+585,Cladium mariscus (L.) Pohl,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+588,Clarkia unguiculata Lindl.,1,1,1.0,,1.0,,,1.0,,,,,,
+590,Clematis flammula L.,1,1,1.0,,1.0,,,1.0,,,,,,
+591,Clematis recta L.,1,1,1.0,,1.0,1.0,,1.0,1.0,1.0,1.0,,1.0,1.0
+592,Clematis terniflora DC.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+593,Clematis vitalba L.,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+594,Cleome chelidonii L.f.,1,1,,1.0,1.0,,,,,,,,,
+595,Cleome gynandra L.,1,1,1.0,1.0,1.0,,,1.0,,,,,,
+596,Cleome monophylla L.,1,1,,,,1.0,,1.0,,,,,,
+597,Cleome rosea Vahl ex DC.,1,1,,,,,,,,,,,,
+598,Cleome rutidosperma DC.,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+599,Cleome spinosa Jacq.,1,1,,,,1.0,,1.0,,,,,,
+600,Cleome viscosa L.,1,1,,1.0,1.0,1.0,1.0,1.0,,,,,,
+601,Cleoserrata speciosa (Raf.) Iltis,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+603,Clerodendrum capitatum (Willd.) Schumach. & Thonn.,1,1,,,,,,,,,,,,
+604,Clerodendrum chinense (Osbeck) Mabb.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+606,Clerodendrum paniculatum L.,1,1,1.0,,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+609,Clerodendrum thomsoniae Balf.f.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+610,Clethra arborea Aiton,1,1,1.0,,,,,,,,,,,
+611,Clianthus puniceus (G.Don) Lindl.,1,1,1.0,,1.0,,,1.0,,,,,,
+612,Clidemia hirta (L.) D.Don,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+613,Clinanthus coccineus (Ruiz & Pav.) Meerow,1,1,1.0,,,,,,,,,,,
+614,Clinopodium vulgare L.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+615,Clitoria ternatea L.,1,1,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+617,Cobaea scandens Cav.,1,1,1.0,,1.0,,,1.0,,,,,,
+619,Coccothrinax barbadensis (Lodd. ex Mart.) Becc.,1,1,1.0,,1.0,,,,,,,,,
+620,Cocos nucifera L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+626,Coix lacryma-jobi L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+629,Coldenia procumbens L.,1,1,1.0,1.0,,,,,1.0,1.0,1.0,1.0,1.0,1.0
+630,Colea colei (Bojer ex Hook.) M.L.Green,1,1,,,,,,,,,,,,
+632,Colletia spinosissima J.F.Gmel.,1,1,1.0,,,,,,,,,,,
+633,Colocasia esculenta (L.) Schott,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+639,Combretum indicum (L.) DeFilipps,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+640,Commelina virginica L.,1,1,1.0,,,,,1.0,,,,,,
+641,Commiphora gileadensis (L.) C.Chr.,1,1,1.0,,1.0,,,,,,,,,
+643,Congea velutina Wight,1,1,1.0,,,1.0,,1.0,,,,,,
+645,Consolida regalis Gray,1,1,1.0,,1.0,,,1.0,,,,,,
+646,Convolvulus arvensis L.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+647,Conyza sumatrensis (S.F.Blake) Pruski & G.Sancho,1,1,1.0,1.0,,,1.0,1.0,1.0,1.0,,1.0,1.0,1.0
+648,Corchorus aestuans L.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+649,Corchorus capsularis L.,1,1,,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+650,Corchorus fascicularis Lam.,1,1,,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+651,Corchorus olitorius L.,1,1,1.0,,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+652,Corchorus tridens L.,1,1,1.0,1.0,,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+653,Corchorus trilocularis L.,1,1,1.0,,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+656,Cordia cylindrostachya (Ruiz & Pav.) Roem. & Schult.,1,1,,,,,,1.0,,,,,,
+659,Cordyline australis Hook.f.,1,1,1.0,,1.0,,,1.0,,,,,,
+660,Cordyline fruticosa (L.) A.Chev.,1,1,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+661,Cordyline pumilio Hook.f.,1,1,1.0,,,,,1.0,,,,,,
+662,Coreopsis grandiflora Hogg ex Sweet,1,1,1.0,,1.0,1.0,,1.0,1.0,1.0,,1.0,1.0,1.0
+666,Coriandrum sativum L.,1,1,,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+667,Cortaderia selloana (Schult. & Schult.f.) Asch. & Graebn.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,,,,,,
+669,Corymbia citriodora (Hook.) K.D.Hill & L.A.S.Johnson,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+672,Corymbia maculata (Hook.) K.D.Hill & L.A.S.Johnson,1,1,1.0,,1.0,,,1.0,,,,,,
+675,Cosmos bipinnatus Cav.,1,1,1.0,,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+676,Cosmos sulphureus Cav.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+677,Costus erythrophyllus Loes.,1,1,1.0,1.0,,1.0,,,,,,,,
+678,Costus malortieanus H.Wendl.,1,1,1.0,,,1.0,,1.0,,,,,,
+679,Cotoneaster transens G.Klotz,1,1,,,,,,1.0,,,,,,
+680,Cotula australis (Sieber ex Spreng.) Hook.f.,1,1,1.0,,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+682,Crassocephalum crepidioides (Benth.) S.Moore,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+683,Crassocephalum vitellinum (Benth.) S.Moore,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+684,Crassula coccinea L.,1,1,1.0,,,,,1.0,,,,,,
+685,Crassula multicava Lem.,1,1,1.0,1.0,,,,1.0,,,,,,
+686,Crataegus monogyna Jacq.,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+687,Craterostigma plantagineum Hochst.,1,1,1.0,,,,,1.0,,,,,,
+688,Crepis sancta (L.) Bornm.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+689,Crescentia alata Kunth,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+691,Crinum moorei Hook.f.,1,1,1.0,,1.0,1.0,,1.0,,,,,,
+692,Crocosmia pottsii (Baker) N.E.Br.,1,1,1.0,,,,,1.0,,,,,,
+694,Crossostephium artemisioides Less.,1,1,,,,,,1.0,,,,,,
+696,Crotalaria goreensis Guill. & Perr.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+697,Crotalaria incana L.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+698,Crotalaria juncea L.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+699,Crotalaria medicaginea Lam.,1,1,1.0,1.0,,,,,1.0,1.0,1.0,1.0,1.0,1.0
+700,Crotalaria micans Link,1,1,1.0,,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+701,Crotalaria pallida Aiton,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+703,Croton bonplandianus Baill.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+705,Croton hirtus L'Hér.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+707,Cryosophila nana (Kunth) Blume,1,1,1.0,,,,,,,,,,,
+708,Cryptanthus zonatus (Vis.) Beer,1,1,1.0,,1.0,1.0,,,,,,,,
+710,Cryptostegia grandiflora Roxb. ex R.Br.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+711,Cryptostegia madagascariensis Bojer ex Decne.,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+718,Cuphea bustamanta Lex.,1,1,1.0,,,,,,,,,,,
+719,Cuphea hyssopifolia Kunth,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+720,Cuphea ignea A.DC.,1,1,1.0,1.0,1.0,1.0,,1.0,,,,,,
+721,Cuphea lanceolata W.T.Aiton,1,1,1.0,,1.0,,,,,,,,,
+722,Cuphea llavea Lex.,1,1,1.0,,1.0,1.0,,,,,,,,
+723,Cuphea melvilla Lindl.,1,1,1.0,,1.0,1.0,,,,,,,,
+724,Cuphea micropetala Kunth,1,1,1.0,,1.0,,,1.0,,,,,,
+726,Cupressus arizonica Greene,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+728,Cupressus goveniana Gordon,1,1,1.0,,,,,1.0,,,,,,
+731,Curcuma zanthorrhiza Roxb.,1,1,1.0,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0
+732,Cuscuta campestris Yunck.,1,1,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+733,Cuscuta chinensis Lam.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+734,Cuscuta pentagona Engelm.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+735,Cuscuta planiflora Ten.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+737,Cyanus segetum Hill,1,1,1.0,,1.0,,,1.0,,,,,,
+738,Cycas revoluta Thunb.,1,1,1.0,,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+740,Cyclanthus bipartitus Poit. ex A.Rich.,1,1,,,1.0,,,,,,,,,
+741,Cyclospermum leptophyllum (Pers.) Sprague,1,1,1.0,,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+742,Cylindropuntia ramosissima (Engelm.) F.M.Knuth,1,1,1.0,,,1.0,,,,,,,,
+743,"Cymbalaria muralis P.Gaertn., B.Mey. & Scherb.",1,1,1.0,,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+744,Cymbopogon citratus (DC.) Stapf,1,1,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+746,Cymbopogon winterianus Jowitt ex Bor,1,1,,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0
+747,Cynara cardunculus L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,,1.0
+748,Cynodon dactylon (L.) Pers.,1,1,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+749,Cynodon plectostachyus (K.Schum.) Pilg.,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+751,Cynometra cauliflora L.,1,1,,,1.0,,,1.0,,,,,,
+752,Cyperus alopecuroides Rottb.,1,1,1.0,,1.0,,,1.0,,,,,,
+753,Cyperus alternifolius L.,1,1,1.0,1.0,,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+754,Cyperus arenarius Retz.,1,1,1.0,,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0
+755,Cyperus cruentus Rottb.,1,1,,1.0,,,,,,,,,,
+756,Cyperus difformis L.,1,1,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+757,Cyperus dubius Rottb.,1,1,,,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+758,Cyperus esculentus L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+759,Cyperus fuscus L.,1,1,,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+760,Cyperus glomeratus L.,1,1,,,,,,1.0,,,,,,
+761,Cyperus hamulosus M.Bieb.,1,1,,,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+762,Cyperus involucratus Rottb.,1,1,1.0,,1.0,1.0,,1.0,,,,,,
+763,Cyperus iria L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+764,Cyperus longus L.,1,1,1.0,1.0,1.0,,,1.0,,,,,,
+765,Cyperus michelianus (L.) Delile,1,1,,,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+766,Cyperus papyrus L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,,,,,,
+767,Cyperus prolifer Lam.,1,1,1.0,,1.0,1.0,,1.0,,,,,,
+768,Cyperus rotundus L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+769,Cyperus sphacelatus Rottb.,1,1,1.0,1.0,,,,1.0,,,,,,
+770,Cyperus surinamensis Rottb.,1,1,1.0,,,,,1.0,,,,,,
+771,Cyrtostachys renda Blume,1,1,1.0,,1.0,1.0,,1.0,,,,,,
+772,Cytisus hirsutus L.,1,1,1.0,,,,,1.0,,,,,,
+773,Cytisus multiflorus (L'Her.) Sweet,1,1,1.0,,1.0,,,1.0,,,,,,
+774,Cytisus proliferus L.f.,1,1,1.0,,1.0,,,1.0,,,,,,
+775,Cytisus scoparius (L.) Link,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+776,Daboecia cantabrica (Huds.) K.Koch,1,1,1.0,,1.0,,,1.0,,,,,,
+777,Dactyliandra welwitschii Hook.f.,1,1,1.0,1.0,,,,1.0,,,,,,
+778,Dactylis glomerata L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+779,Dactyloctenium aegyptium (L.) Willd.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+780,Dactyloctenium australe Steud.,1,1,1.0,,1.0,,,1.0,,,,,,
+781,Dactyloctenium scindicum Boiss.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+782,Dahlia coccinea Cav.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+783,Dahlia imperialis Roezl ex Ortgies,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+784,Dahlia pinnata Cav.,1,1,,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+786,Dalbergia melanoxylon Guill. & Perr.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+787,Dalechampia tamifolia Lam.,1,1,,,,,,,,,,,,
+788,Daphnopsis anomala (Kunth) Domke,1,1,,,,,,,,,,,,
+789,Datura ferox L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+790,Datura inoxia Mill.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+791,Datura metel L.,1,1,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+792,Datura quercifolia Kunth,1,1,1.0,,1.0,,,,,,,,,
+793,Datura stramonium L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+794,Daucus carota L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+795,Deeringia amaranthoides (Lam.) Merr.,1,1,1.0,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0
+796,Delairea odorata Lem.,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+798,Delonix regia (Hook.) Raf.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+799,Delphinium elatum L.,1,1,1.0,1.0,1.0,,,1.0,,,,,,
+800,Dendrocalamus giganteus Munro,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+803,Dendrocalamus strictus (Roxb.) Nees,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+804,Dentella repens (L.) J.R.Forst. & G.Forst.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+805,Desmanthus virgatus (L.) Willd.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+806,Desmodium microphyllum (Thunb.) DC.,1,1,1.0,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0
+807,Desmodium neomexicanum A.Gray,1,1,1.0,,,,,,,,,,,
+808,Desmodium scorpiurus (Sw.) Desv.,1,1,1.0,,,,,1.0,,,,,,
+809,Desmodium tortuosum (Sw.) DC.,1,1,1.0,,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+810,Desmodium triflorum (L.) DC.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+811,Desmodium uncinatum (Jacq.) DC.,1,1,1.0,,1.0,,,1.0,,,,,,
+815,Dianella tasmanica Hook.f.,1,1,1.0,,,1.0,,,,,,,,
+816,Dianthus barbatus L.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+817,Dianthus caryophyllus L.,1,1,,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+818,Dianthus chinensis L.,1,1,1.0,1.0,1.0,1.0,,1.0,,,,,,
+819,Dicliptera heterostegia Nees,1,1,,,,,,,,,,,,
+820,Dicliptera paniculata (Forssk.) I.Darbysh.,1,1,,1.0,,,,,1.0,1.0,1.0,1.0,1.0,1.0
+821,Dicoma incana (Baker) O.Hoffm.,1,1,,,,,,,,,,,,
+822,Dicoma tomentosa Cass.,1,1,,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+823,Dictyosperma album (Bory) Scheff.,1,1,1.0,,1.0,1.0,,,,,,,,
+824,Dieffenbachia seguine (Jacq.) Schott,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+825,Dierama pulcherrimum (Hook.f.) Baker,1,1,1.0,,1.0,,,1.0,,,,,,
+826,Dietes iridioides (L.) Sweet ex Klatt,1,1,1.0,,1.0,,,1.0,,,,,,
+827,Digera muricata (L.) Mart.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+828,Digitalis grandiflora Mill.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+829,Digitalis purpurea L.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+830,Digitaria ciliaris (Retz.) Koeler,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+831,Digitaria eriantha Steud.,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+832,Digitaria longiflora (Retz.) Pers.,1,1,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+833,Digitaria sanguinalis (L.) Scop.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+834,Dignathia hirtella Stapf,1,1,,1.0,,,,,,,,,,
+837,Dillenia suffruticosa (Griff.) Martelli,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+838,Dimeria ornithopoda Trin.,1,1,,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+839,Dimorphotheca pluvialis (L.) Moench,1,1,1.0,,1.0,,,1.0,,,,,,
+841,Dinebra retroflexa (Vahl) Panz.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+842,Dioclea virgata (Rich.) Amshoff,1,1,1.0,,,,,,,,,,,
+843,Diodella teres (Walter) Small,1,1,1.0,,,,,1.0,,,,,,
+845,Diospyros kaki L.f.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+846,Diplotaxis muralis (L.) DC.,1,1,1.0,,1.0,,,1.0,,,,,,
+849,Dolichandra unguis-cati (L.) L.G.Lohmann,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+850,Dolichandrone spathacea (L.f.) Seem.,1,1,1.0,1.0,,,,,1.0,1.0,1.0,1.0,1.0,1.0
+853,Dombeya mollis Hook.,1,1,1.0,,1.0,,,,,,,,,
+854,Dombeya platanifolia Bojer,1,1,,,,,,,,,,,,
+855,Dombeya spectabilis Bojer,1,1,1.0,1.0,,,,,1.0,1.0,1.0,1.0,1.0,1.0
+856,Dombeya tiliacea (Endl.) Planch.,1,1,1.0,,,,,,,,,,,
+859,Dorstenia bahiensis Klotzsch ex Fisch. & C.A.Mey.,1,1,,,,,,,,,,,,
+860,Dorstenia contrajerva L.,1,1,1.0,,1.0,,,1.0,,,,,,
+861,Dracaena draco (L.) L.,1,1,1.0,,1.0,,,1.0,,,,,,
+865,Drymaria cordata (L.) Willd. ex Schult.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+866,Drymaria villosa Schltdl. & Cham.,1,1,,1.0,,,,1.0,,,,,,
+869,Duranta erecta L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+871,Dypsis decaryi (Jum.) Beentje & J.Dransf.,1,1,1.0,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0
+872,Dypsis lutescens (H.Wendl.) Beentje & J.Dransf.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+873,Dypsis madagascariensis (Becc.) Beentje & J.Dransf.,1,1,1.0,,1.0,1.0,,1.0,,,,,,
+874,Dysphania ambrosioides (L.) Mosyakin & Clemants,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+875,Dysphania botrys (L.) Mosyakin & Clemants,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+876,Dysphania carinata (R.Br.) Mosyakin & Clemants,1,1,1.0,,1.0,,,,,,,,,
+877,Dysphania pumilio (R.Br.) Mosyakin & Clemants,1,1,1.0,,,,,1.0,,,,,,
+878,Dyssodia tenuiloba (DC.) B.L.Rob.,1,1,1.0,,,,,,,,,,,
+879,Echeveria elegans Rose,1,1,1.0,,1.0,1.0,,,,,,,,
+880,Echinochloa colona (L.) Link,1,1,,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+881,Echinochloa crus-galli (L.) P.Beauv.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+882,Echinochloa crus-pavonis (Kunth) Schult.,1,1,1.0,,1.0,,1.0,1.0,,,,,,
+883,Echinopsis pachanoi (Britton & Rose) Friedrich & G.D.Rowley,1,1,1.0,,1.0,,,1.0,,,,,,
+885,Echium vulgare L.,1,1,1.0,,1.0,,,1.0,,,,,,
+886,Eclipta prostrata (L.) L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+887,Ehretia microphylla Lam.,1,1,1.0,,1.0,1.0,,1.0,,,,,,
+888,Ehrharta erecta Lam.,1,1,1.0,,1.0,,1.0,1.0,,,,,,
+889,Eichhornia crassipes (Mart.) Solms,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+890,Elaeagnus umbellata Thunb.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+892,Elatine triandra Schkuhr,1,1,,1.0,,,,1.0,,,,,,
+893,Eleocharis acicularis (L.) Roem. & Schult.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+894,Eleocharis atropurpurea (Retz.) J.Presl & C.Presl,1,1,,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+895,Eleocharis parishii Britton,1,1,1.0,,,,,,,,,,,
+896,Eleocharis quinqueflora (Hartmann) O.Schwarz,1,1,1.0,1.0,,,,,1.0,1.0,1.0,1.0,1.0,1.0
+897,Elephantopus scaber L.,1,1,1.0,1.0,1.0,1.0,,1.0,,,,,,
+899,Eleutheranthera ruderalis (Sw.) Sch.Bip.,1,1,1.0,,,,,1.0,,,,,,
+900,Eleutherine bulbosa (Mill.) Urb.,1,1,1.0,,1.0,1.0,,1.0,,,,,,
+901,Elodea canadensis Michx.,1,1,1.0,,1.0,,1.0,1.0,,,,,,
+902,Emex australis Steinh.,1,1,1.0,,1.0,,1.0,1.0,,,,,,
+903,Emex spinosa (L.) Campd.,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+904,Emilia coccinea (Sims) G.Don,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+905,Emilia fosbergii Nicolson,1,1,,1.0,,,1.0,1.0,,,,,,
+906,Emilia sonchifolia (L.) DC. ex DC.,1,1,1.0,,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+907,Enneapogon persicus Boiss.,1,1,1.0,1.0,,,,,1.0,1.0,1.0,1.0,1.0,1.0
+908,Ensete ventricosum (Welw.) Cheesman,1,1,1.0,,1.0,1.0,,1.0,,,,,,
+911,Epidendrum radicans Pav. ex Lindl.,1,1,1.0,1.0,,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+912,Epiphyllum hookeri Haw.,1,1,1.0,,,,,1.0,,,,,,
+913,Epiphyllum macropterum (Lem.) Britton & Rose,1,1,,,,,,,,,,,,
+914,Epiphyllum oxypetalum (DC.) Haw.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+916,Epipremnum pinnatum (L.) Engl.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+917,Episcia cupreata (Hook.) Hanst.,1,1,1.0,,1.0,1.0,,1.0,,,,,,
+918,Episcia reptans Mart.,1,1,1.0,,1.0,,,,,,,,,
+919,Eragrostis amabilis (L.) Wight & Arn.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+920,Eragrostis atrovirens (Desf.) Trin. ex Steud.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+921,Eragrostis cilianensis (All.) Janch.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+922,Eragrostis curvula (Schrad.) Nees,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+923,Eragrostis papposa (Desf. ex Roem. & Schult.) Steud.,1,1,1.0,1.0,,,,,,,,,,
+924,Eragrostis pilosa (L.) P.Beauv.,1,1,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+925,Eragrostis superba Peyr.,1,1,1.0,,1.0,,,1.0,,,,,,
+926,Eragrostis tef (Zucc.) Trotter,1,1,1.0,1.0,1.0,,,1.0,,,,,,
+928,Ercilla spicata (Vertero) Moq.,1,1,,,,,,,,,,,,
+929,Erechtites valerianifolia (Link ex Wolf) Less. ex DC.,1,1,,,1.0,,1.0,1.0,,,,,,
+930,Eremochloa ophiuroides (Munro) Hack.,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+931,Erica arborea L.,1,1,1.0,,1.0,1.0,,1.0,,,,,,
+932,Erica caffra L.,1,1,,,,,,1.0,,,,,,
+934,Erigeron annuus (L.) Pers.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+935,Erigeron bonariensis L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+936,Erigeron canadensis L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+937,Erigeron floribundus (Kunth) Sch.Bip.,1,1,1.0,1.0,,,1.0,1.0,,,,,,
+938,Erigeron karvinskianus DC.,1,1,1.0,1.0,1.0,,1.0,,1.0,1.0,1.0,1.0,1.0,1.0
+939,Erigeron sublyratus Roxb. ex DC.,1,1,1.0,,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+940,Erigeron sumatrensis Retz.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+942,Eriocaulon cinereum R.Br.,1,1,,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+943,Eriochloa fatmensis (Hochst. & Steud.) Clayton,1,1,1.0,,,,,1.0,,,,,,
+944,Erodium manescavi Coss.,1,1,1.0,,,,,1.0,,,,,,
+945,Erodium moschatum (L.) L'Hér.,1,1,1.0,,1.0,,,1.0,,,,,,
+946,Erophila verna (L.) DC.,1,1,1.0,,,,,1.0,,,,,,
+947,Eruca vesicaria (L.) Cav.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+948,Eryngium foetidum L.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+951,Erythrina herbacea L.,1,1,1.0,,1.0,,,,,,,,,
+953,Escallonia bifida Link & Otto,1,1,,,1.0,,,1.0,,,,,,
+955,Escallonia rubra (Ruiz & Pav.) Pers.,1,1,1.0,1.0,1.0,,,1.0,,,,,,
+956,Eschscholzia californica Cham.,1,1,1.0,1.0,1.0,,,1.0,,,,,,
+957,Etlingera elatior (Jack) R.M.Sm.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+958,Eucalyptus alba Reinw. ex Blume,1,1,1.0,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0
+959,Eucalyptus ambigua A.Cunn. ex DC.,1,1,1.0,,,,,,,,,,,
+960,Eucalyptus amygdalina Labill.,1,1,1.0,1.0,,,,,,,,,,
+961,Eucalyptus baxteri (Benth.) J.M.Black,1,1,1.0,,,,,,,,,,,
+963,Eucalyptus blakelyi Maiden,1,1,1.0,,,,,,,,,,,
+964,Eucalyptus bosistoana F.Muell.,1,1,1.0,,1.0,,,,,,,,,
+966,Eucalyptus bridgesiana F.Muell. ex R.T.Baker,1,1,1.0,,1.0,,,,,,,,,
+968,Eucalyptus camaldulensis Dehnh.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+969,Eucalyptus cephalocarpa Blakely,1,1,1.0,,,,,,,,,,,
+970,Eucalyptus cladocalyx F.Muell.,1,1,1.0,,1.0,,1.0,1.0,,,,,,
+971,Eucalyptus crebra F.Muell.,1,1,1.0,1.0,1.0,,,,,,,,,
+972,Eucalyptus cypellocarpa L.A.S.Johnson,1,1,1.0,,1.0,,,,,,,,,
+974,Eucalyptus diversicolor F.Muell.,1,1,1.0,1.0,1.0,,,,,,,,,
+976,Eucalyptus elata Dehnh.,1,1,1.0,,1.0,,,,,,,,,
+977,Eucalyptus eugenioides Sieber ex Spreng.,1,1,1.0,,,,,1.0,,,,,,
+978,Eucalyptus globulus Labill.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+980,Eucalyptus leucoxylon F.Muell.,1,1,1.0,,1.0,,,1.0,,,,,,
+982,Eucalyptus macarthurii H.Deane & Maiden,1,1,1.0,,1.0,,,1.0,,,,,,
+983,Eucalyptus megacornuta C.A.Gardner,1,1,1.0,,,,,1.0,,,,,,
+984,Eucalyptus melliodora A.Cunn. ex Schauer,1,1,1.0,,1.0,,,1.0,,,,,,
+987,Eucalyptus moluccana Wall. ex Roxb.,1,1,1.0,,1.0,,,,,,,,,
+989,Eucalyptus ovata Labill.,1,1,1.0,,1.0,,,1.0,,,,,,
+991,Eucalyptus pauciflora Sieber ex Spreng.,1,1,1.0,,1.0,,,1.0,,,,,,
+992,Eucalyptus pilularis Sm.,1,1,1.0,,1.0,1.0,,1.0,,,,,,
+993,Eucalyptus piperita Sm.,1,1,1.0,,1.0,,,,,,,,,
+994,Eucalyptus polyanthemos Schauer,1,1,1.0,,1.0,,,1.0,,,,,,
+997,Eucalyptus racemosa Cav.,1,1,1.0,,1.0,,,,,,,,,
+1002,Eucalyptus rummeryi Maiden,1,1,1.0,,,,,,,,,,,
+1003,Eucalyptus saligna Sm.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,,1.0,1.0,1.0
+1004,Eucalyptus siderophloia Benth.,1,1,1.0,,,,,,,,,,,
+1007,Eucalyptus staigeriana F.Muell. ex F.M.Bailey,1,1,1.0,1.0,,,,,,,,,,
+1010,Eucalyptus whitei Maiden & Blakely,1,1,,,,,,,,,,,,
+1011,Eucomis autumnalis (Mill.) Chitt.,1,1,1.0,,1.0,,,,,,,,,
+1012,Eucomis comosa (Houtt.) Wehrh.,1,1,1.0,,,,,1.0,,,,,,
+1013,Eugenia uniflora L.,1,1,1.0,,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1014,Euonymus japonicus Thunb.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,,,,,,
+1015,Eupatorium cannabinum L.,1,1,,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1016,Eupatorium capillifolium (Lam.) Small ex Porter & Britton,1,1,1.0,,,,,1.0,,,,,,
+1017,Euphorbia chamaesyce L.,1,1,,,,,,1.0,,,,,,
+1018,Euphorbia cotinifolia L.,1,1,1.0,,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1019,Euphorbia cyathophora Murray,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1020,Euphorbia graminea Jacq.,1,1,1.0,,,,,,,,,,,
+1021,Euphorbia grandicornis Goebel ex N.E.Br.,1,1,1.0,,,,,,,,,,,
+1022,Euphorbia helioscopia L.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1023,Euphorbia heterophylla L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1024,Euphorbia hirta L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1025,Euphorbia hispida Boiss.,1,1,,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1026,Euphorbia hypericifolia L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1027,Euphorbia hyssopifolia L.,1,1,1.0,,1.0,,,1.0,,,,,,
+1028,Euphorbia indica Lam.,1,1,,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1029,Euphorbia lacei Craib,1,1,1.0,,1.0,,,1.0,,,,,,
+1031,Euphorbia marginata Pursh,1,1,1.0,,1.0,,,1.0,,,,,,
+1032,Euphorbia mauritanica L.,1,1,1.0,,1.0,,,1.0,,,,,,
+1034,Euphorbia peplus L.,1,1,1.0,,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1035,Euphorbia prostrata Aiton,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1036,Euphorbia pulcherrima Willd. ex Klotzsch,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1037,Euphorbia serpens Kunth,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1038,Euphorbia thymifolia L.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1039,Euphorbia tirucalli L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1040,Euphorbia tithymaloides L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1041,Euphorbia umbellata (Pax) Bruyns,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1042,Euryops pectinatus (L.) Cass.,1,1,1.0,,,1.0,,,,,,,,
+1043,Euterpe edulis Mart.,1,1,1.0,,1.0,,,,,,,,,
+1044,Evolvulus glomeratus Nees & C.Mart.,1,1,1.0,,,1.0,,1.0,,,,,,
+1045,Evolvulus nummularius (L.) L.,1,1,,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1047,Fagonia bruguieri DC.,1,1,,1.0,,,,,,,,,,
+1048,Fagopyrum esculentum Moench,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1049,Fagus sylvatica L.,1,1,1.0,,1.0,,,1.0,,,,,,
+1050,Falcataria moluccana (Miq.) Barneby & J.W.Grimes,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+1051,Farfugium japonicum (L.) Kitam.,1,1,1.0,,1.0,,,1.0,,,,,,
+1052,Farsetia heliophila Bunge ex Coss.,1,1,,,,,,1.0,,,,,,
+1053,Felicia amelloides (L.) Voss,1,1,1.0,,1.0,,,,,,,,,
+1055,Felicia heterophylla (Cass.) Grau,1,1,1.0,,,,,,,,,,,
+1056,Fernandoa adenophylla (Wall. ex G.Don) Steenis,1,1,1.0,1.0,,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0
+1059,Ficus auriculata Lour.,1,1,1.0,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0
+1060,Ficus carica L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1062,Ficus palmata Forssk.,1,1,1.0,1.0,,,,,1.0,1.0,1.0,1.0,1.0,1.0
+1063,Ficus pumila L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1064,Ficus racemosa L.,1,1,1.0,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0
+1066,Fimbristylis cymosa R.Br.,1,1,1.0,1.0,1.0,,1.0,,1.0,1.0,1.0,1.0,1.0,1.0
+1067,Fimbristylis littoralis Gaudich.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1069,Flaveria australasica Hook.,1,1,,1.0,,,,1.0,,,,,,
+1070,Flaveria bidentis (L.) Kuntze,1,1,1.0,,1.0,,,1.0,,,,,,
+1071,Flaveria trinervia (Spreng.) C.Mohr,1,1,1.0,1.0,,,,1.0,,,,,,
+1074,Fragaria vesca L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1076,Freesia refracta (Jacq.) Klatt,1,1,1.0,,,,,1.0,,,,,,
+1078,Fuchsia boliviana Carrière,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1079,Fuchsia fulgens Moc. & Sessé ex DC.,1,1,1.0,1.0,1.0,,,,,,,,,
+1080,Fuchsia magellanica Lam.,1,1,1.0,,1.0,,,1.0,,,,,,
+1081,Fuchsia paniculata Lindl.,1,1,1.0,,1.0,,,,,,,,,
+1082,Fuchsia regia (Vand. ex Vell.) Munz,1,1,1.0,,1.0,1.0,,1.0,,,,,,
+1083,Fumaria indica (Hausskn.) Pugsley,1,1,1.0,1.0,,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1084,Fumaria officinalis L.,1,1,1.0,,1.0,,,1.0,,,,,,
+1085,Funtumia africana (Benth.) Stapf,1,1,1.0,,1.0,,,1.0,,,,,,
+1086,Furcraea foetida (L.) Haw.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1088,Gaillardia aristata Pursh,1,1,1.0,,1.0,,,1.0,,,,,,
+1091,Galinsoga parviflora Cav.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1092,Galinsoga quadriradiata Ruiz & Pav.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1093,Galium palustre L.,1,1,,,,,,1.0,,,,,,
+1097,Garcinia madruno (Kunth) Hammel,1,1,1.0,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0
+1100,Gardenia thunbergia Thunb.,1,1,1.0,,1.0,,,,,,,,,
+1101,Gardenia volkensii K.Schum.,1,1,1.0,,,,,,,,,,,
+1102,Gazania linearis (Thunb.) Druce,1,1,1.0,,1.0,,,1.0,,,,,,
+1105,Genista canariensis L.,1,1,1.0,1.0,,,,1.0,,,,,,
+1106,Genista monspessulana (L.) L.A.S.Johnson,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1107,Gentiana quadrifaria Blume,1,1,,1.0,,,,,1.0,1.0,1.0,1.0,1.0,1.0
+1113,Gisekia pharnaceoides L.,1,1,1.0,1.0,,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1114,Gladiolus dalenii Van Geel,1,1,1.0,,1.0,1.0,,1.0,,,,,,
+1115,Gladiolus undulatus L.,1,1,1.0,,1.0,,,1.0,,,,,,
+1116,Glandularia aristigera (S.Moore) Tronc.,1,1,1.0,,,,,1.0,,,,,,
+1117,Glandularia bipinnatifida (Schauer) Nutt.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1118,Glandularia laciniata (L.) Schnack & Covas,1,1,1.0,,,,,,,,,,,
+1120,Glebionis coronaria (L.) Cass. ex Spach,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1121,Glebionis segetum (L.) Fourr.,1,1,1.0,,1.0,1.0,,1.0,,,,,,
+1122,Gleditsia macracantha Desf.,1,1,1.0,1.0,1.0,,,,,,,,,
+1125,Glinus oppositifolius (L.) Aug.DC.,1,1,,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1126,Gliricidia sepium (Jacq.) Walp.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1127,Gloriosa superba L.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1128,Glossocardia bosvallia (L.f.) DC.,1,1,1.0,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0
+1129,Gloxinia perennis (L.) Druce,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1131,Gmelina asiatica L.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1133,Gnaphalium coarctatum Willd.,1,1,1.0,,,,,1.0,,,,,,
+1134,Gnaphalium pensylvanicum Willd.,1,1,1.0,1.0,,,,1.0,,,,,,
+1135,Gnaphalium polycaulon Pers.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1136,Gnaphalium purpureum L.,1,1,1.0,1.0,,,,1.0,,,,,,
+1137,Gomphocarpus fruticosus (L.) W.T.Aiton,1,1,1.0,,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1138,Gomphocarpus physocarpus E.Mey.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1139,Gomphrena celosioides Mart.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1140,Gomphrena globosa L.,1,1,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1141,Gomphrena serrata L.,1,1,1.0,1.0,,,,,1.0,1.0,1.0,1.0,1.0,1.0
+1142,Goniocaulon indicum (Klein ex Willd.) Benth ex C.B.Clarke,1,1,,1.0,,,,,1.0,1.0,1.0,1.0,1.0,1.0
+1146,Gossypium stocksii Mast.,1,1,1.0,1.0,,,,,1.0,1.0,,,1.0,1.0
+1147,Grangea maderaspatana (L.) Poir.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1149,Grevillea banksii R.Br.,1,1,1.0,,1.0,,,1.0,,,,,,
+1150,Grevillea bipinnatifida R.Br.,1,1,1.0,,,,,,,,,,,
+1151,Grevillea hilliana F.Muell.,1,1,1.0,,,,,,,,,,,
+1153,Grevillea speciosa (Knight) McGill.,1,1,1.0,,,,,,,,,,,
+1157,Guizotia abyssinica (L.f.) Cass.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1159,Gustavia gracillima Miers,1,1,1.0,,,,,,,,,,,
+1162,Gymnocoronis spilanthoides (D.Don ex Hook. & Arn.) DC.,1,1,1.0,,1.0,,1.0,1.0,,,,,,
+1163,Gynatrix pulchella (Willd.) Alef.,1,1,,,,,,,,,,,,
+1165,Gypsophila muralis L.,1,1,,1.0,1.0,,,1.0,,,,,,
+1166,Gypsophila paniculata L.,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+1167,Gyrinops walla Gaertn.,1,1,1.0,1.0,,,,,1.0,1.0,1.0,1.0,1.0,1.0
+1169,Habranthus tubispathus (L'Hér.) Traub,1,1,1.0,,,,,1.0,,,,,,
+1170,Hackelochloa granularis (L.) Kuntze,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1173,Hakea laurina R.Br.,1,1,1.0,,1.0,,,1.0,,,,,,
+1174,Hakea salicifolia (Vent.) B.L.Burtt,1,1,1.0,,1.0,,,1.0,,,,,,
+1175,Hakea sericea Schrad.,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+1176,Halopyrum mucronatum (L.) Stapf,1,1,,1.0,,,,,,,,,,
+1181,Handroanthus serratifolius (Vahl) S.O.Grose,1,1,1.0,,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1182,Hardenbergia comptoniana (Andrews) Benth.,1,1,1.0,,,,,1.0,,,,,,
+1183,Harrisia bonplandii (Parm.) Britton & Rose,1,1,,,,,,,,,,,,
+1184,Harrisia pomanensis (F.A.C.Weber ex K.Schum.) Britton & Rose,1,1,1.0,,1.0,,,1.0,,,,,,
+1186,Hedera helix L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1188,Helianthus annuus L.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1189,Helianthus debilis Nutt.,1,1,1.0,,,,,1.0,,,,,,
+1190,Helianthus pauciflorus Nutt.,1,1,1.0,,1.0,,,1.0,,,,,,
+1192,Helichrysum bracteatum (Venten.) Willd.,1,1,1.0,,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1193,Heliconia angusta Vell.,1,1,,,,1.0,,,,,,,,
+1194,Heliconia bihai (L.) L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,,,,,,
+1195,Heliconia psittacorum L.f.,1,1,,,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1196,Heliconia rostrata Ruiz & Pav.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1198,Heliotropium curassavicum L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1199,Heliotropium indicum L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1200,Heliotropium subulatum Hochst. ex DC.,1,1,,,,,,,,,,,,
+1201,Hemerocallis fulva (L.) L.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1202,Hemerocallis lilioasphodelus L.,1,1,1.0,,1.0,,,1.0,,,,,,
+1204,Herissantia crispa (L.) Brizicky,1,1,,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1205,Herminium lanceum (Thunb. ex Sw.) Vuijk,1,1,,1.0,,,,,1.0,1.0,1.0,1.0,1.0,1.0
+1206,Hesperis matronalis L.,1,1,1.0,,1.0,,,1.0,,,,,,
+1211,Hibiscus cannabinus L.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1214,Hibiscus micranthus L.f.,1,1,,1.0,,,,,1.0,1.0,1.0,1.0,1.0,1.0
+1216,Hibiscus panduriformis Burm.f.,1,1,1.0,1.0,,,,,1.0,1.0,1.0,1.0,1.0,1.0
+1221,Hibiscus trionum L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1222,Hibiscus vitifolius L.,1,1,,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1223,Hieracium crocatum Fr.,1,1,,1.0,,,,1.0,,,,,,
+1225,Hippeastrum reginae (L.) Herb.,1,1,1.0,,1.0,,,1.0,,,,,,
+1228,Hippobroma longiflora (L.) G.Don,1,1,1.0,1.0,1.0,,,1.0,,,,,,
+1229,Hippuris vulgaris L.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1233,Homalium ceylanicum (Gardner) Benth.,1,1,,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0
+1235,Hordeum vulgare L.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1236,Hovenia dulcis Thunb.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1237,Howea forsteriana (F.Muell.) Becc.,1,1,1.0,,1.0,,,1.0,,,,,,
+1238,Hoya carnosa (L.f.) R.Br.,1,1,1.0,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0
+1239,Humulus lupulus L.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1241,Hydrangea macrophylla (Thunb.) Ser.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1242,Hydrocharis dubia (Blume) Backer,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1243,Hymenaea verrucosa Gaertn.,1,1,1.0,1.0,1.0,,,,,,,,,
+1244,Hymenocallis littoralis (Jacq.) Salisb.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1245,Hymenosporum flavum F.Muell.,1,1,1.0,1.0,,1.0,,1.0,,,,,,
+1246,Hyophorbe amaricaulis Mart.,1,1,1.0,,,,,,,,,,,
+1247,Hyophorbe verschaffeltii H.Wendl.,1,1,1.0,,1.0,1.0,,,,,,,,
+1248,Hyoscyamus niger L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1249,Hypericum androsaemum L.,1,1,1.0,,1.0,,,1.0,,,,,,
+1250,Hypericum monogynum L.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1251,Hypericum patulum Thunb.,1,1,1.0,,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1252,Hyphaene thebaica (L.) Mart.,1,1,1.0,,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0
+1253,Hypochaeris glabra L.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1254,Hypochaeris radicata L.,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+1255,Hypoestes sanguinolenta (Van Houtte) Hook.f.,1,1,,,1.0,1.0,,1.0,,,,,,
+1256,Hyptis capitata Jacq.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1257,Hyptis pectinata (L.) Poit.,1,1,1.0,,,,,1.0,,,,,,
+1258,Hyptis suaveolens (L.) Poit.,1,1,,1.0,1.0,,1.0,1.0,,,,,,
+1259,Iberis amara L.,1,1,1.0,,1.0,,,1.0,,,,,,
+1260,Iberis umbellata L.,1,1,1.0,,1.0,,,1.0,,,,,,
+1261,Ilex aquifolium L.,1,1,1.0,,1.0,1.0,,1.0,,,,,,
+1262,Ilex cornuta Lindl. & Paxton,1,1,1.0,,1.0,,,,,,,,,
+1264,Illicium cambodianum Hance,1,1,,,,,,,,,,,,
+1265,Impatiens balsamina L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1266,Impatiens repens Moon ex Wight,1,1,1.0,,,1.0,,,,,,,,
+1267,Impatiens walleriana Hook.f.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1268,Imperata cylindrica (L.) Raeusch.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1269,Indigofera arrecta A.Rich.,1,1,1.0,,1.0,,,1.0,,,,,,
+1270,Indigofera linnaei Ali,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1271,Indigofera spicata Forssk.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1272,Indigofera trita L.f.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1273,Iochroma cyaneum (Lindl.) M.L.Green,1,1,1.0,,,,,,,,,,,
+1275,Ipomoea aquatica Forssk.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1277,Ipomoea asarifolia (Desr.) Roem. & Schult.,1,1,1.0,1.0,,,,,1.0,1.0,1.0,1.0,1.0,1.0
+1279,Ipomoea cairica (L.) Sweet,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1280,Ipomoea carnea Jacq.,1,1,,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1281,Ipomoea coptica (L.) Roth ex Roem. & Schult.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1282,Ipomoea eriocarpa R.Br.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1283,Ipomoea fistulosa Mart. ex Choisy,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+1284,Ipomoea grandifolia (Dammer) O'Donell,1,1,1.0,,,,,,,,,,,
+1285,Ipomoea hederifolia L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1286,Ipomoea horsfalliae Hook.,1,1,,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1287,Ipomoea indica (Burm.) Merr.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1289,Ipomoea mauritiana Jacq.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1290,Ipomoea muricata (L.) Jacq.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1291,Ipomoea nil (L.) Roth,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1292,Ipomoea obscura (L.) Ker Gawl.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1293,Ipomoea parasitica (Kunth) G.Don,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1294,Ipomoea pes-caprae (L.) R.Br.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1295,Ipomoea pes-tigridis L.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1296,Ipomoea purga (Wender.) Hayne,1,1,1.0,,1.0,,,,,,,,,
+1297,Ipomoea purpurea (L.) Roth,1,1,,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1298,Ipomoea quamoclit L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1299,Ipomoea rubriflora O'Donell,1,1,1.0,,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1300,Ipomoea tricolor Cav.,1,1,,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1301,Ipomoea triloba L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1303,Ipomoea wolcottiana Rose,1,1,1.0,,,,,,,,,,,
+1305,Iris albicans Lange,1,1,1.0,,1.0,,,1.0,,,,,,
+1306,Iris domestica (L.) Goldblatt & Mabb.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1307,Iris japonica Thunb.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1308,Iris pallida Lam.,1,1,1.0,,1.0,,,1.0,,,,,,
+1310,Iris reticulata M.Bieb.,1,1,,,1.0,,,,,,,,,
+1311,Iris spuria L.,1,1,1.0,1.0,1.0,,,1.0,,,,,,
+1312,Iris tectorum Maxim.,1,1,1.0,,1.0,,,,,,,,,
+1313,Iris unguicularis Poir.,1,1,1.0,,,,,1.0,,,,,,
+1314,Iseilema laxum Hack.,1,1,1.0,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0
+1315,Ixora casei Hance,1,1,,,,,,1.0,,,,,,
+1317,Ixora finlaysoniana Wall. ex G.Don,1,1,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1318,Ixora javanica (Blume) DC.,1,1,1.0,,1.0,1.0,,,,,,,,
+1322,Jacobaea maritima (L.) Pelser & Meijden,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1323,Jacobinia ghiesbreghtiana (Lem.) Hemsl.,1,1,,,,,,,,,,,,
+1324,Jacquemontia ovalifolia (Choisy) Hallier f.,1,1,1.0,,,,,,,,,,,
+1328,Jacquinia armillaris Jacq.,1,1,1.0,,,,,,,,,,,
+1331,Jasminum bignoniaceum Wall. & G.Don,1,1,,1.0,,1.0,,,,,,,,
+1333,Jasminum laurifolium Roxb. ex Hornem.,1,1,,1.0,,1.0,,1.0,,,,,,
+1335,Jasminum odoratissimum L.,1,1,1.0,,1.0,,,1.0,,,,,,
+1336,Jasminum polyanthum Franch.,1,1,1.0,,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1337,Jatropha curcas L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1338,Jatropha glandulifera Roxb.,1,1,,1.0,,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1339,Jatropha gossypiifolia L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1340,Jatropha hernandiifolia Vent.,1,1,,,,,,,,,,,,
+1345,Juglans regia L.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1346,Juncus maritimus Lam.,1,1,1.0,,,,,,,,,,,
+1357,Justicia gendarussa Burm.f.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1359,Kaempferia elegans (Wall.) Baker,1,1,1.0,,1.0,1.0,,1.0,,,,,,
+1360,Kalanchoe blossfeldiana Poelln.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1362,Kalanchoe integra (Medik.) Kuntze,1,1,,1.0,,,1.0,1.0,,,,,,
+1364,Kalanchoe marmorata Baker,1,1,1.0,,,,,,,,,,,
+1365,Kalanchoe velutina Welw. ex Britten,1,1,1.0,,,,,,,,,,,
+1366,Kallstroemia pubescens (G.Don) Dandy,1,1,,,,,,1.0,,,,,,
+1367,Kerria japonica (L.) DC.,1,1,1.0,1.0,1.0,,,1.0,,,,,,
+1368,Khaya grandifoliola C.DC.,1,1,1.0,,1.0,,,,,,,,,
+1372,Kniphofia uvaria (L.) Oken,1,1,1.0,,1.0,,,1.0,,,,,,
+1373,Koeleria macrantha (Ledeb.) Schult.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1377,Kyllinga polyphylla Willd. ex Kunth,1,1,1.0,,,,1.0,1.0,,,,,,
+1380,Lafoensia vandelliana Cham. & Schltdl.,1,1,,,,,,,,,,,,
+1381,Lagascea mollis Cav.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1382,Lagenaria siceraria (Molina) Standl.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1383,Lagerstroemia duperreana Pierre ex Gagnep.,1,1,1.0,1.0,,,,,,,,,,
+1390,Laggera aurita Sch.Bip.,1,1,,1.0,,,,,,,,,,
+1391,Lagurus ovatus L.,1,1,1.0,,1.0,,,1.0,,,,,,
+1392,Lampranthus spectabilis (Haw.) N.E.Br.,1,1,1.0,,1.0,,,1.0,,,,,,
+1393,Lantana camara L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1394,Lantana canescens Kunth,1,1,1.0,,,,,,,,,,,
+1395,Lantana involucrata L.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1396,Lantana montevidensis (Spreng.) Briq.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1397,Lantana nivea Vent.,1,1,1.0,1.0,,,,,,,,,,
+1398,Lantana scabrida Aiton,1,1,,,,,,,,,,,,
+1399,Lantana splendens Medik.,1,1,,1.0,,1.0,,1.0,,,,,,1.0
+1400,Lantana trifolia L.,1,1,1.0,1.0,1.0,,,1.0,,,,,,
+1401,Lantana veronicifolia Hayek,1,1,,,,,,,,,,,,
+1402,Laportea aestuans (L.) Chew,1,1,1.0,,1.0,,,1.0,,,,,,
+1403,Latania lontaroides (Gaertn.) H.E.Moore,1,1,1.0,,1.0,1.0,,,,,,,,
+1404,Lathyrus aphaca L.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1405,Lathyrus odoratus L.,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+1406,Lathyrus sativus L.,1,1,,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1407,Launaea intybacea (Jacq.) Beauverd,1,1,1.0,1.0,,,1.0,1.0,,,,,,
+1408,Laurus nobilis L.,1,1,1.0,,1.0,1.0,,1.0,,,,,,
+1409,Lavandula angustifolia Mill.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1410,Lawsonia inermis L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1411,Leea guineense G.Don,1,1,,,,,,,,,,,,
+1412,Leersia hexandra Sw.,1,1,,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1413,Lemna perpusilla Torr.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1414,Lemna turionifera Landolt,1,1,1.0,,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1416,Leonotis leonurus (L.) R.Br.,1,1,1.0,1.0,1.0,,,1.0,,,,,,
+1417,Leonotis nepetifolia (L.) R.Br.,1,1,,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1418,Lepidium didymum L.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1419,Lepidium ruderale L.,1,1,1.0,1.0,,,,1.0,,,,,,
+1420,Lepidium sativum L.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1421,Lepidium virginicum L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1423,Leptospermum polygalifolium Salisb.,1,1,1.0,,1.0,,,,,,,,,
+1425,Leptospermum trinervium (Sm.) Joy Thomps.,1,1,1.0,,,,,,,,,,,
+1426,Leptothrium senegalense (Kunth) Clayton,1,1,,,,,,,,,,,,
+1427,Lespedeza bicolor Turcz.,1,1,1.0,,1.0,1.0,,1.0,,,,,,
+1428,Leucadendron argenteum (L.) R.Br.,1,1,1.0,,1.0,,,1.0,,,,,,
+1429,Leucaena diversifolia (Schltdl.) Benth.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,,,1.0,1.0,1.0
+1430,Leucaena leucocephala (Lam.) de Wit,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1431,Leucanthemum vulgare (Vaill.) Lam.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1432,Leucas martinicensis (Jacq.) R.Br.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1433,Leucojum aestivum L.,1,1,1.0,,1.0,,,1.0,,,,,,
+1434,Leucophyllum frutescens (Berland.) I.M.Johnst.,1,1,1.0,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0
+1437,Licuala spinosa Wurmb,1,1,1.0,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0
+1439,Lilium lancifolium Thunb.,1,1,1.0,,1.0,1.0,,1.0,,,,,,
+1440,Limnanthes douglasii R.Br.,1,1,1.0,,1.0,,,1.0,,,,,,
+1441,Limnocharis flava (L.) Buchenau,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1444,Linaria purpurea (L.) Mill.,1,1,1.0,,1.0,,,1.0,,,,,,
+1446,Linum usitatissimum L.,1,1,,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1447,Lippia alba (Mill.) N.E.Br. ex Britton & P.Wilson,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1454,Lobelia chinensis Lour.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1458,Lolium multiflorum Lam.,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+1459,Lolium perenne L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1460,Lolium temulentum L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1461,Lonchocarpus capassa Rolfe,1,1,1.0,,,,,,,,,,,
+1463,Lonchocarpus guillemineanus (Tul.) Malme,1,1,,,,,,,,,,,,
+1464,Lonchocarpus sericeus (Poir.) DC.,1,1,1.0,,1.0,,,1.0,,,,,,
+1465,Lonicera caprifolium L.,1,1,1.0,,1.0,1.0,,1.0,,,,,,
+1466,Lonicera confusa DC.,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+1467,Lonicera etrusca Santi,1,1,1.0,,,,,1.0,,,,,,
+1468,Lonicera japonica Thunb.,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+1469,Lonicera periclymenum L.,1,1,1.0,,1.0,1.0,,1.0,,,,,,
+1471,Lophospermum erubescens D.Don,1,1,1.0,,1.0,,,1.0,,,,,,
+1472,Lophospermum scandens D.Don,1,1,1.0,,1.0,,,,,,,,,
+1474,Lotus jacobaeus L.,1,1,1.0,,,,,,,,,,,
+1475,Ludwigia erecta (L.) H.Hara,1,1,1.0,,,,,1.0,,,,,,
+1476,Ludwigia hyssopifolia (G.Don) Exell,1,1,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1477,Ludwigia peruviana (L.) H.Hara,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1478,Ludwigia sedioides (Humb. & Bonpl.) H.Hara,1,1,,,,1.0,,,,,,,,
+1481,Lupinus perennis L.,1,1,1.0,,1.0,,,1.0,,,,,,
+1482,Lupinus pilosus L.,1,1,1.0,,1.0,,,1.0,,,,,,
+1483,Lupinus polyphyllus Lindl.,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+1484,Lycianthes laevis (Dunal) Bitter,1,1,1.0,1.0,,,,,1.0,1.0,1.0,1.0,1.0,1.0
+1485,Lycium barbarum L.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1486,Lycium europaeum L.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1487,Lycopus europaeus L.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1488,Lygeum spartum Loefl. ex L.,1,1,1.0,,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0
+1489,Lysiloma latisiliquum (L.) Benth.,1,1,1.0,,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1490,Lythrum salicaria L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1492,Macroptilium atropurpureum (DC.) Urb.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1493,Macroptilium lathyroides (L.) Urb.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1495,Maesopsis eminii Engl.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1497,Magnolia figo (Lour.) DC.,1,1,1.0,1.0,1.0,,,,,,,,,
+1500,Magnolia liliiflora Desr.,1,1,,1.0,1.0,,,,,,,,,
+1502,Malachra capitata (L.) L.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1508,"Malva multiflora (Cav.) Soldano, Banfi & Galasso",1,1,1.0,,,,,1.0,,,,,,
+1509,Malva neglecta Wallr.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1510,Malva parviflora L.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1511,Malva sylvestris L.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1512,Malvastrum coromandelianum (L.) Garcke,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1515,Malvaviscus penduliflorus Moc. & Sessé ex DC.,1,1,,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1517,Mandevilla boliviensis (Hook.f.) Woodson,1,1,1.0,,1.0,1.0,,,,,,,,
+1518,Mandevilla laxa (Ruiz & Pav.) Woodson,1,1,1.0,,1.0,,,1.0,,,,,,
+1519,Manettia cordifolia Mart.,1,1,,,,,,,,,,,,
+1520,Manihot anomala Pohl,1,1,,,,,,,,,,,,
+1527,Mansoa hymenaea (DC.) A.H.Gentry,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1530,Markhamia stipulata (Wall.) Seem.,1,1,,,,,,,1.0,1.0,1.0,1.0,1.0,1.0
+1531,Marsilea quadrifolia L.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1532,Martynia annua L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1535,Maurandya barclayana Lindl.,1,1,1.0,,1.0,,,1.0,,,,,,
+1536,Maurandya scandens (Cav.) Pers.,1,1,1.0,,1.0,,,1.0,,,,,,
+1537,Mecardonia procumbens (Mill.) Small,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1538,Medicago lupulina L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1539,Medicago polymorpha L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1540,Medicago sativa L.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1541,Melaleuca alternifolia (Maiden & Betche) Cheel,1,1,1.0,,1.0,,,,,,,,,
+1542,Melaleuca armillaris (Sol. ex Gaertn.) Sm.,1,1,1.0,,1.0,,,1.0,,,,,,
+1544,Melaleuca hypericifolia Sm.,1,1,1.0,,1.0,,,1.0,,,,,,
+1546,Melaleuca nesophila F.Muell.,1,1,1.0,,,,,1.0,,,,,,
+1547,Melaleuca quinquenervia (Cav.) S.T.Blake,1,1,1.0,1.0,1.0,1.0,1.0,1.0,,,,,,
+1549,Melampodium divaricatum (Rich. ex Rich.) DC.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,,1.0,1.0
+1550,Melanthera micrantha (Nutt.) W.L.Wagner & H.Rob.,1,1,1.0,,,,,,,,,,,
+1551,Melia azedarach L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1552,Melianthus major L.,1,1,1.0,1.0,1.0,,,1.0,,,,,,
+1553,Melica minuta L.,1,1,1.0,,,,,,,,,,,
+1554,Melicope denhamii (Seem.) T.G.Hartley,1,1,1.0,,,1.0,,,,,,,,
+1555,Melilotus albus Medik.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1556,Melilotus indicus (L.) All.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1557,Melinis minutiflora P.Beauv.,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+1558,Melinis repens (Willd.) Zizka,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1560,Melochia corchorifolia L.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1561,Melochia nodiflora Sw.,1,1,,1.0,,,,,1.0,1.0,1.0,1.0,1.0,1.0
+1562,Melochia pyramidata L.,1,1,1.0,,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1563,Mentha aquatica L.,1,1,1.0,,1.0,,,1.0,,,,,,
+1564,Mentha arvensis L.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1565,Mentha spicata L.,1,1,1.0,,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1566,Meriandra dianthera (Roth ex Roem. & Schult.) Briq.,1,1,,,,,,,,,,,,
+1567,Merremia aegyptia (L.) Urb.,1,1,,1.0,1.0,,1.0,1.0,,,,,,
+1568,Merremia dissecta (Jacq.) Hallier f.,1,1,1.0,1.0,1.0,,,1.0,,,,,,
+1569,Merremia gangetica Cufod.,1,1,1.0,,1.0,,,,,,,,,
+1570,Merremia peltata (L.) Merr.,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+1571,Merremia quinata (R.Br.) Ooststr.,1,1,,,,,,1.0,,,,,,
+1572,Merremia quinquefolia (L.) Hallier f.,1,1,1.0,1.0,,,,1.0,,,,,,
+1573,Merremia tuberosa (L.) Rendle,1,1,,1.0,1.0,,1.0,1.0,,,,,,
+1574,Mesembryanthemum cordifolium L.f.,1,1,1.0,,1.0,,,1.0,,,,,,
+1575,Mesembryanthemum crystallinum L.,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+1576,Micrococca mercurialis (L.) Benth.,1,1,,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1577,Micromelum falcatum (Lour.) Tanaka,1,1,,,,,,,,,,,,
+1578,Mikania cordata (Burm.f.) B.L.Rob.,1,1,1.0,,1.0,,,1.0,,,,,,
+1579,Mikania micrantha Kunth,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1580,Milicia excelsa (Welw.) C.C.Berg,1,1,1.0,,1.0,,,,,,,,,
+1584,Mimosa diplotricha Sauvalle,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1585,Mimosa distachya Cav.,1,1,1.0,,,,,,,,,,,
+1586,Mimosa invisa Colla,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,,1.0,1.0,1.0
+1587,Mimosa pigra L.,1,1,1.0,1.0,,,1.0,1.0,,,,,,
+1588,Mimosa pudica L.,1,1,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1590,Mirabilis jalapa L.,1,1,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1591,Mirabilis longiflora L.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1592,Mirabilis viscosa Cav.,1,1,1.0,,,,,1.0,,,,,,
+1593,Mitracarpus hirtus (L.) DC.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1594,Mitracarpus scaberulus Urb.,1,1,,,,,,,,,,,,
+1595,Modiola caroliniana (L.) G.Don,1,1,,,1.0,,,1.0,,,,,,
+1596,Molineria capitulata (Lour.) Herb.,1,1,1.0,1.0,1.0,1.0,,1.0,,,,,,
+1598,Monarda fistulosa L.,1,1,1.0,,1.0,1.0,,1.0,,,,,,
+1599,Monechma debile (Forssk.) Nees,1,1,,,,,,,,,,,,
+1600,Monochoria vaginalis (Burm.f.) C.Presl,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1602,Montanoa bipinnatifida (Kunth) K.Koch,1,1,1.0,,1.0,,,1.0,,,,,,
+1604,Moringa oleifera Lam.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1605,Morus alba L.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1608,Muntingia calabura L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1609,Muraltia juniperifolia DC.,1,1,,,,,,,,,,,,
+1610,Musa basjoo Siebold & Zucc. ex Iinuma,1,1,1.0,,1.0,,,1.0,,,,,,
+1616,Myosotis laxa Lehm.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1617,Myosotis scorpioides L.,1,1,1.0,,1.0,,,1.0,,,,,,
+1618,Myriophyllum aquaticum (Vell.) Verdc.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1624,Narcissus pseudonarcissus L.,1,1,1.0,,1.0,,,1.0,,,,,,
+1625,Narcissus tazetta L.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1626,Nasturtium officinale R.Br.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1631,Neomarica gracilis (Herb.) Sprague,1,1,1.0,,,1.0,,,,,,,,
+1633,Neptunia plena (L.) Benth.,1,1,1.0,,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1634,Nerine undulata (L.) Herb.,1,1,1.0,,,,,1.0,,,,,,
+1635,Nerium oleander L.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1636,Nicandra physalodes (L.) Gaertn.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1638,Nicotiana glauca Graham,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1639,Nicotiana plumbaginifolia Viv.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1641,Nicotiana tabacum L.,1,1,,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1642,Nierembergia linariifolia Graham,1,1,,,,,,,,,,,,
+1645,Noltea africana (L.) Rchb.f.,1,1,1.0,,1.0,,,1.0,,,,,,
+1646,Nopalea cochenillifera (L.) Salm-Dyck,1,1,,1.0,1.0,1.0,1.0,1.0,,,,,,
+1647,Nothosaerva brachiata (L.) Wight,1,1,,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1648,Nuphar japonica DC.,1,1,1.0,,,1.0,,1.0,,,,,,
+1650,Nymphaea alba L.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1651,Nymphaea lotus L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1652,Nymphaea mexicana Zucc.,1,1,1.0,,,,,1.0,,,,,,
+1653,Nymphaea nouchali Burm.f.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1654,Nymphaea odorata Aiton,1,1,1.0,,1.0,,,1.0,,,,,,
+1655,Nymphoides indica (L.) Kuntze,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1657,Ochna kirkii Oliv.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1658,Ochna serrulata Walp.,1,1,1.0,,,,,1.0,,,,,,
+1662,Ocimum americanum L.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1663,Ocimum basilicum L.,1,1,,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1664,Ocimum gratissimum L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1667,Oenothera biennis L.,1,1,1.0,,1.0,1.0,,1.0,,,,,,
+1668,Oenothera drummondii Hook.,1,1,1.0,,1.0,,,1.0,,,,,,
+1669,Oenothera glazioviana Micheli,1,1,,1.0,1.0,,,1.0,,,,,,
+1670,Oenothera laciniata Hill,1,1,1.0,,,,,1.0,,,,,,
+1671,Oenothera odorata Jacq.,1,1,1.0,,,,,1.0,,,,,,
+1673,Oenothera rosea L'Hér. ex Aiton,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1674,Oenothera stricta Ledeb. ex Link,1,1,1.0,1.0,,,,1.0,,,,,,
+1675,Oenothera tetraptera Cav.,1,1,,,,,,1.0,,,,,,
+1676,Oldenlandia corymbosa L.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1677,Oldenlandia ovatifolia (Cav.) DC.,1,1,,1.0,,,,,,,,,,
+1678,Oldenlandia tenelliflora (Blume) Kuntze,1,1,1.0,1.0,1.0,,,1.0,,,,,,
+1679,Olea europaea L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1681,Onopordum acanthium L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1682,Ophiopogon jaburan (Siebold) Lodd.,1,1,1.0,,1.0,1.0,,,,,,,,
+1683,Opilia amentacea Roxb.,1,1,,1.0,,,,,1.0,1.0,1.0,1.0,1.0,1.0
+1684,Opuntia cochenillifera DC.,1,1,,1.0,1.0,1.0,1.0,1.0,,,,,,
+1685,Opuntia dillenii (Ker Gawl.) Haw.,1,1,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1686,Opuntia elatior Mill.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1687,Opuntia ficus-indica (L.) Mill.,1,1,,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1688,Opuntia monacantha (Willd.) Haw.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1689,Opuntia stricta (Haw.) Haw.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1690,Origanum majorana L.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1691,Origanum vulgare L.,1,1,1.0,1.0,,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1693,Ornithogalum arabicum L.,1,1,1.0,,1.0,,,1.0,,,,,,
+1694,Ornithogalum conicum Jacq.,1,1,1.0,,1.0,,,,,,,,,
+1695,Orobanche crenata Forssk.,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+1696,Oryza barthii A.Chev.,1,1,1.0,1.0,1.0,,1.0,,,,,,,
+1697,Oryza latifolia Desv.,1,1,1.0,1.0,,,,,1.0,1.0,1.0,1.0,1.0,1.0
+1698,Oryza punctata Kotschy ex Steud.,1,1,1.0,1.0,1.0,,1.0,,1.0,1.0,1.0,1.0,1.0,1.0
+1699,Osmoxylon lineare (Merr.) Philipson,1,1,1.0,,1.0,1.0,,,,,,,,
+1700,Osteospermum ecklonis (DC.) Norl.,1,1,1.0,,1.0,,,1.0,,,,,,
+1701,Ottelia alismoides (L.) Pers.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1702,Oxalis corniculata L.,1,1,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1703,Oxalis debilis Kunth,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1704,Oxalis dehradunensis Raizada,1,1,,,,,,1.0,,,,,,
+1705,Oxalis deppei Lodd. ex Sweet,1,1,,,1.0,,,1.0,,,,,,
+1706,Oxalis latifolia Kunth,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1707,Oxalis pes-caprae L.,1,1,1.0,1.0,1.0,,,1.0,,,,,,
+1708,Oxalis purpurea L.,1,1,1.0,,1.0,,,1.0,,,,,,
+1709,Oxalis rosea Jacq.,1,1,1.0,,,,,1.0,,,,,,
+1710,Oxalis spiralis Ruiz & Pav. ex G.Don,1,1,,,,,,1.0,,,,,,
+1711,Oxalis tetraphylla Cav.,1,1,,,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1712,Oxalis triangularis A.St.-Hil.,1,1,1.0,,1.0,1.0,,,,,,,,
+1713,Oxalis variabilis Jacq.,1,1,,,,,,1.0,,,,,,
+1714,Oxalis violacea L.,1,1,1.0,,,,,1.0,,,,,,
+1715,Oxygonum sinuatum (Hochst. & Steud ex Meisn.) Dammer,1,1,,,,,,1.0,,,,,,
+1717,Pachira aquatica Aubl.,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+1718,Pachyrhizus erosus (L.) Urb.,1,1,1.0,,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1720,Pachystachys lutea Nees,1,1,1.0,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0
+1722,Pandorea jasminoides (Lindl.) K.Schum.,1,1,1.0,,1.0,1.0,,1.0,,,,,,
+1723,Panicum coloratum L.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1724,Panicum hippothrix K.Schum. ex Engl.,1,1,,1.0,,,,,1.0,1.0,1.0,1.0,1.0,1.0
+1725,Panicum maximum Jacq.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1726,Panicum turgidum Forssk.,1,1,1.0,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0
+1727,Papaver fugax Poir.,1,1,1.0,,,,,,,,,,,
+1728,Papaver macrostomum Boiss. & A.Huet,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1729,Papaver rhoeas L.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1730,Papaver somniferum L.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1732,Paraserianthes lophantha (Willd.) I.C.Nielsen,1,1,1.0,1.0,1.0,,,1.0,,,,,,
+1733,Parinari excelsa Sabine,1,1,1.0,,1.0,,,,,,,,,
+1735,Parkinsonia aculeata L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1737,Parthenium hysterophorus L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1738,Pascalia glauca Ortega,1,1,1.0,,1.0,,,1.0,,,,,,
+1739,Paspalum conjugatum P.J.Bergius,1,1,,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1740,Paspalum dilatatum Poir.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1741,Paspalum distichum L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1743,Paspalum notatum Flüggé,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1744,Paspalum plicatulum Michx.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1745,Paspalum urvillei Steud.,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+1747,Passiflora biflora Lam.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1749,Passiflora calcarata Mast.,1,1,,1.0,,,,1.0,,,,,,
+1750,Passiflora ciliata Aiton,1,1,,,,,,,,,,,,
+1751,Passiflora coccinea Aubl.,1,1,1.0,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0
+1752,Passiflora edulis Sims,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1753,Passiflora foetida L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1754,Passiflora gracilis J.Jacq. ex Link,1,1,1.0,,1.0,,,,,,,,,
+1755,Passiflora holosericea L.,1,1,,,,,,,,,,,,
+1756,Passiflora kermesina Link & Otto,1,1,1.0,,,,,,,,,,,
+1757,Passiflora laurifolia L.,1,1,1.0,,1.0,,,1.0,,,,,,
+1758,Passiflora ligularis Juss.,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+1759,Passiflora mollissima (Kunth) L.H.Bailey,1,1,1.0,1.0,1.0,1.0,,1.0,,,,,,
+1760,Passiflora morifolia Mast.,1,1,1.0,,1.0,,,1.0,,,,,,
+1762,Passiflora racemosa Brot.,1,1,1.0,,1.0,,,1.0,,,,,,
+1763,Passiflora stipulata Aubl.,1,1,,,,,,1.0,,,,,,
+1764,Passiflora suberosa L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1765,Passiflora subpeltata Ortega,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1766,Passiflora vitifolia Kunth,1,1,1.0,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0
+1767,Paulownia tomentosa Steud.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,,1.0,1.0,1.0
+1769,Pedalium murex L.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1770,Pelargonium capitatum (L.) L'Hér.,1,1,1.0,,1.0,,,1.0,,,,,,
+1771,Pelargonium cucullatum (L.) L'Hér.,1,1,1.0,,,,,,,,,,,
+1772,Pelargonium graveolens L'Hér.,1,1,1.0,1.0,1.0,1.0,,1.0,,,,,,
+1773,Pelargonium grossularioides (L.) L'Hér.,1,1,1.0,,,,,,,,,,,
+1774,Pelargonium inquinans (L.) L'Hér.,1,1,1.0,,,,,1.0,,,,,,
+1775,Pelargonium peltatum (L.) L'Hér.,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+1776,Pelargonium quercifolium (L.f.) L'Hér.,1,1,1.0,,,,,1.0,,,,,,
+1777,Pelargonium radens H.E.Moore,1,1,1.0,,,,,1.0,,,,,,
+1778,Pelargonium zonale (L.) L'Hér. ex Aiton,1,1,1.0,,1.0,,1.0,1.0,,,,,,
+1782,Pennisetum clandestinum Hochst. ex Chiov.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1783,Pennisetum glaucum (L.) R.Br.,1,1,,1.0,1.0,,,1.0,,,,,,
+1784,Pennisetum pedicellatum Trin.,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+1785,Pennisetum polystachyon Schult.,1,1,1.0,1.0,,,1.0,,,,,,,
+1786,Pennisetum purpureum Schumach.,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+1787,Penstemon azureus Benth.,1,1,1.0,,,,,,,,,,,
+1788,Penstemon campanulatus (Cav.) Willd.,1,1,1.0,,,,,,,,,,,
+1789,Penstemon rubicundus D.D.Keck,1,1,1.0,,,1.0,,,,,,,,
+1790,Pentalinon luteum (L.) B.F.Hansen & Wunderlin,1,1,1.0,1.0,,1.0,,,,,,,,
+1791,Pentapetes phoenicea L.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1793,Pentas zanzibarica (Klotzsch) Vatke,1,1,1.0,,,,,,,,,,,
+1794,Peperomia argyreia (Hook.f.) E.Morren,1,1,1.0,,1.0,,,,,,,,,
+1795,Peperomia pellucida (L.) Kunth,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1797,Pereskia bleo (Kunth) DC.,1,1,1.0,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0
+1799,Peristeria elata Hook.,1,1,1.0,,,1.0,,,,,,,,
+1800,Peristrophe salicifolia Hassk.,1,1,,,,,,,,,,,,
+1802,Persea macrantha (Nees) Kosterm.,1,1,,,,1.0,,,,,,,,
+1803,Persicaria barbata (L.) H.Hara,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1805,Persicaria hydropiper (L.) Delarbre,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1806,Petiveria alliacea L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1811,Petunia integrifolia (Hook.) Schinz & Thell.,1,1,1.0,,1.0,,,1.0,,,,,,
+1812,Phaedranassa dubia (Kunth) J.F.Macbr.,1,1,,,,,,,,,,,,
+1813,Phalaris aquatica L.,1,1,1.0,,1.0,,1.0,1.0,,,,,,
+1814,Phalaris arundinacea L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1815,Phalaris minor Retz.,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+1823,Phoenix reclinata Jacq.,1,1,1.0,,1.0,,,1.0,,,,,,
+1825,Phormium tenax J.R.Forst. & G.Forst.,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+1826,Phragmites australis (Cav.) Trin. ex Steud.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1828,Phyllanthus angustifolius (Sw.) Sw.,1,1,1.0,1.0,,,,,1.0,1.0,1.0,1.0,1.0,1.0
+1829,Phyllanthus arbuscula (Sw.) J.F.Gmel.,1,1,1.0,,,,,,,,,,,
+1830,Phyllanthus asperulatus Hutch.,1,1,,,,,,,,,,,,
+1831,Phyllanthus emblica L.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1832,Phyllanthus myrtifolius (Wight) Müll.Arg.,1,1,,1.0,,1.0,,,,,,,,
+1833,Phyllanthus tenellus Roxb.,1,1,1.0,1.0,,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1834,Phyllarthron bojeranum DC.,1,1,1.0,,1.0,,,,,,,,,
+1835,Phyllarthron comorense DC.,1,1,,,,,,,,,,,,
+1836,Phyllostachys edulis (Carrière) J.Houz.,1,1,1.0,,1.0,,,1.0,,,,,,
+1837,Physalis angulata L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1838,Physalis lagascae Roem. & Schult.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1839,Physalis peruviana L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1840,Physalis philadelphica Lam.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1841,Physalis pubescens L.,1,1,1.0,,1.0,,,1.0,,,,,,
+1842,Phytolacca dioica L.,1,1,1.0,1.0,1.0,,,1.0,,,,,,
+1843,Phytolacca octandra L.,1,1,1.0,1.0,1.0,,,1.0,,,,,,
+1844,Pilea microphylla (L.) Liebm.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1845,Pilea serpyllifolia (Poir.) Wedd.,1,1,1.0,,,,,1.0,,,,,,
+1858,Pinus radiata D.Don,1,1,1.0,,1.0,,1.0,1.0,,,,,,
+1859,Piper betle L.,1,1,,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1860,Piper divaricatum G.Mey.,1,1,1.0,,,,,,,,,,,
+1862,Pistacia terebinthus L.,1,1,1.0,,1.0,,,,,,,,,
+1863,Pistia stratiotes L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1865,Pithecellobium dulce (Roxb.) Benth.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1866,Pithecellobium unguis-cati (L.) Benth.,1,1,1.0,,1.0,,,1.0,,,,,,
+1867,Pittosporum bicolor Hook.,1,1,1.0,,1.0,,,1.0,,,,,,
+1868,Pittosporum crassifolium Banks & Sol. ex A.Cunn.,1,1,1.0,,1.0,,,1.0,,,,,,
+1869,Pittosporum tobira (Thunb.) W.T.Aiton,1,1,1.0,,1.0,1.0,,1.0,,,,,,
+1870,Pittosporum umbellatum Banks & Soland ex Gaertn.,1,1,,,,,,,,,,,,
+1871,Pittosporum undulatum Vent.,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+1872,Pittosporum viridiflorum Sims,1,1,1.0,,1.0,,,1.0,,,,,,
+1873,Plantago lanceolata L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1874,Plantago major L.,1,1,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1875,Plantago ovata Forssk.,1,1,1.0,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0
+1878,Platostoma africanum P.Beauv.,1,1,,1.0,,,,,,,,,,
+1880,Plectranthus scutellarioides (L.) R.Br.,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+1881,Pleonotoma jasminifolia (Kunth) Miers,1,1,,,,,,,,,,,,
+1883,Plumbago zeylanica L.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1886,Plumeria pudica Jacq.,1,1,1.0,1.0,,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0
+1887,Plumeria rubra L.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1888,Poa annua L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1889,Poa pratensis L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1890,Podocarpus latifolius (Thunb.) R.Br. ex Mirb.,1,1,1.0,,1.0,,,,,,,,,
+1893,Podranea ricasoliana (Tanfani) Sprague,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1895,Polyalthia longifolia (Sonn.) Thwaites,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1896,Polycarpaea corymbosa (L.) Lam.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1897,Polycarpon tetraphyllum (L.) L.,1,1,1.0,1.0,,,1.0,1.0,,,,,,
+1898,Polygala lancifolia A.St.-Hil. & Moq.,1,1,,,,,,1.0,,,,,,
+1899,Polygala myrtifolia L.,1,1,1.0,,1.0,,,1.0,,,,,,
+1900,Polygonum aviculare L.,1,1,,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1901,Polygonum maritimum L.,1,1,,,,,,1.0,,,,,,
+1902,Polypogon monspeliensis (L.) Desf.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1905,Polyscias cumingiana (C.Presl) Fern.-Vill.,1,1,1.0,,1.0,,,1.0,,,,,,
+1911,Polytrias indica (Houtt.) Veldkamp,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1912,Pomaderris apetala Labill.,1,1,,,,,,,,,,,,
+1914,Pontederia cordata L.,1,1,1.0,,1.0,,,1.0,,,,,,
+1915,Populus alba L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1919,Portulaca oleracea L.,1,1,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1920,Portulaca pilosa L.,1,1,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1921,Portulaca quadrifida L.,1,1,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1923,Potamogeton berchtoldii Fieber,1,1,1.0,1.0,,,,,1.0,1.0,1.0,1.0,1.0,1.0
+1924,Potamogeton crispus L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1925,Potamogeton pusillus L.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1926,Potamogeton trichoides Cham. & Schltdl.,1,1,,,,,,,,,,,,
+1928,Primula malacoides Franch.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1929,Primula obconica Hance,1,1,1.0,,1.0,,,1.0,,,,,,
+1930,Pritchardia pacifica Seem. & H.Wendl.,1,1,1.0,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0
+1931,Proiphys amboinensis (L.) Herb.,1,1,,,,1.0,,1.0,,,,,,
+1932,Prosopis chilensis (Molina) Stuntz,1,1,1.0,,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1933,Prosopis glandulosa Torr.,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+1934,Prosopis juliflora (Sw.) DC.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1935,Prosopis pallida (Willd.) Kunth,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+1936,Prosopis velutina Wooton,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+1938,Prunus armeniaca L.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1939,Prunus avium (L.) L.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1940,Prunus campanulata Maxim.,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+1942,Prunus laurocerasus L.,1,1,1.0,,1.0,,,1.0,,,,,,
+1943,Prunus mahaleb L.,1,1,1.0,,1.0,1.0,,1.0,,,,,,
+1946,Pseudelephantopus spicatus (Juss.) R.Br.,1,1,1.0,,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1947,Pseuderanthemum carruthersii (Seem.) Guillaumin,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1948,Pseuderanthemum cinnabarinum (Wall.) Radlk. ex Lindau,1,1,,,,,,,,,,,,
+1950,Pseudofumaria lutea (L.) Borkh.,1,1,1.0,,1.0,,,1.0,,,,,,
+1954,Psidium guajava L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1956,Psophocarpus scandens (Endl.) Verdc.,1,1,1.0,,,,,,,,,,,
+1958,Psoralea pinnata L.,1,1,1.0,,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1962,Pterocymbium tinctorium Merr.,1,1,,,,,,,1.0,1.0,1.0,1.0,1.0,1.0
+1965,Ptychosperma elegans (R.Br.) Blume,1,1,1.0,,1.0,1.0,,1.0,,,,,,
+1967,Pueraria montana (Lour.) Merr.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1968,Punica granatum L.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1969,Pupalia lappacea (L.) Juss.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1970,Pycnostachys speciosa Gürke,1,1,,,,,,,,,,,,
+1971,Pycreus pumilus (L.) Nees,1,1,,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1972,"Pyrolirion arvense (F.Dietr.) Erhardt, Götz & Seybold",1,1,,,,,,,,,,,,
+1977,Quercus baloot Griff.,1,1,1.0,1.0,,,,,1.0,1.0,1.0,1.0,1.0,1.0
+1978,Quercus coccifera L.,1,1,1.0,,1.0,,,,,,,,,
+1979,Quercus ilex L.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1980,Quercus robur L.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1981,Quillaja saponaria Poir.,1,1,1.0,,1.0,,,,,,,,,
+1982,Ranunculus aquatilis L.,1,1,1.0,1.0,,,,1.0,,,,,,
+1983,Raphanus raphanistrum L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1984,Raphionacme hirsuta (E.Mey.) R.A.Dyer,1,1,1.0,,,,,,,,,,,
+1985,Rauvolfia tetraphylla L.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1989,Reseda luteola L.,1,1,1.0,,1.0,,,1.0,,,,,,
+1991,Reynoutria sachalinensis (F.Schmidt) Nakai,1,1,1.0,,1.0,,,1.0,,,,,,
+1992,Rhamnus cathartica L.,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+1993,Rhamnus persica P.Lawson,1,1,,,1.0,,,1.0,,,,,,
+1995,Rheum rhaponticum L.,1,1,1.0,,1.0,,,1.0,,,,,,
+1996,Rhodanthe chlorocephala (Turcz.) Paul G.Wilson,1,1,1.0,,,,,1.0,,,,,,
+1997,Rhodanthe manglesii Lindl.,1,1,1.0,,1.0,,,,,,,,,
+2002,Rhynchosia minima (L.) DC.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2003,Richardia brasiliensis Gomes,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2004,Richardia scabra L.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2005,Ricinus communis L.,1,1,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2006,Rivina humilis L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2007,Robinia pseudoacacia L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2008,Romneya coulteri Harv.,1,1,1.0,,,,,1.0,,,,,,
+2010,Rorippa dubia (Pers.) H.Hara,1,1,,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2011,Rorippa islandica (Oeder) Borbás,1,1,1.0,1.0,,,,1.0,,,,,,
+2013,Rosa canina L.,1,1,1.0,,1.0,,,1.0,,,,,,
+2014,Rosa cathayensis (Rehder & E.H.Wilson) L.H.Bailey,1,1,,,,,,,,,,,,
+2016,Rosa chinensis Jacq.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2017,Rosa cymosa Tratt.,1,1,1.0,,,,,,,,,,,
+2018,Rosa laevigata Michx.,1,1,1.0,,1.0,,,1.0,,,,,,
+2019,Rosa moschata Mill.,1,1,,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2020,Rosa multiflora Sims,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2021,Rosa sempervirens L.,1,1,1.0,,,,,1.0,,,,,,
+2022,Rosa setigera Michx.,1,1,1.0,,1.0,,,1.0,,,,,,
+2023,Rotala densiflora (Roth) Koehne,1,1,,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2024,Rotala indica (Willd.) Koehne,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2028,Rubus buergeri Miq.,1,1,1.0,1.0,1.0,,,1.0,,,,,,
+2029,Rubus moluccanus L.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2030,Rubus ulmifolius Schott,1,1,1.0,1.0,1.0,,,1.0,,,,,,
+2031,Rudbeckia maxima Nutt.,1,1,1.0,,1.0,,,,,,,,,
+2032,Ruellia elegans Poir.,1,1,,,,1.0,,,,,,,,
+2033,Ruellia simplex C.Wright,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2034,Ruellia tuberosa L.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2035,Ruellia tweediana Griseb.,1,1,,1.0,,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0
+2036,Rumex acetosella L.,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+2037,Rumex aquaticus L.,1,1,1.0,1.0,1.0,,,1.0,,,,,,
+2038,Rumex conglomeratus Murray,1,1,1.0,,,,,1.0,,,,,,
+2039,Rumex crispus L.,1,1,1.0,,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2040,Rumex obtusifolius L.,1,1,1.0,,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2041,Rumex paulsenianus Rech.f.,1,1,,,,,,,1.0,1.0,1.0,1.0,1.0,1.0
+2044,Russelia floribunda Kunth,1,1,,,,,,,,,,,,
+2050,Sabal minor (Jacq.) Pers.,1,1,1.0,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0
+2053,Saccharum spontaneum L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2054,Sagina procumbens L.,1,1,1.0,1.0,1.0,,,1.0,,,,,,
+2055,Sagina saginoides (L.) H.Karst.,1,1,,1.0,,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2056,Sagittaria latifolia Willd.,1,1,1.0,,1.0,,1.0,1.0,,,,,,
+2057,Sagittaria sagittifolia L.,1,1,1.0,1.0,,,,1.0,,,,,,
+2058,Salix alba L.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2059,Salix babylonica L.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2060,Salix cinerea L.,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+2062,Salvia elegans Vahl,1,1,1.0,,1.0,,,,,,,,,
+2064,Salvia glechomifolia Kunth,1,1,1.0,,,,,,,,,,,
+2065,Salvia involucrata Cav.,1,1,1.0,1.0,,,,1.0,,,,,,
+2067,Salvia melissodora Lag.,1,1,1.0,,1.0,,,1.0,,,,,,
+2069,Salvia patens Cav.,1,1,1.0,,1.0,,,,,,,,,
+2070,Salvia plebeia R.Br.,1,1,1.0,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0
+2071,Salvia sclarea L.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2073,Salvia uliginosa Benth.,1,1,1.0,,,,,1.0,,,,,,
+2074,Salvia verbenaca L.,1,1,1.0,,,,,1.0,,,,,,
+2075,Salvinia adnata Desv.,1,1,,1.0,,,1.0,1.0,,,,,,
+2076,Salvinia natans (L.) All.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,,,,,,
+2077,Sambucus nigra L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2079,Sanchezia parvibracteata Sprague & Hutch.,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+2080,Sandoricum koetjape (Burm.f.) Merr.,1,1,1.0,1.0,1.0,1.0,,1.0,,,,,,
+2083,Sansevieria hyacinthoides (L.) Druce,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2085,Sansevieria zeylanica (L.) Willd.,1,1,,,,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2086,Santolina chamaecyparissus L.,1,1,,1.0,1.0,,,1.0,,,,,,
+2088,Sapindus saponaria L.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2089,Saponaria officinalis L.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2093,Satureja hortensis L.,1,1,1.0,,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2094,Saxifraga stolonifera Curtis,1,1,1.0,1.0,1.0,1.0,,1.0,,,,,,
+2096,Scadoxus puniceus (L.) Friis & Nordal,1,1,1.0,,1.0,,,,,,,,,
+2097,Scaevola taccada (Gaertn.) Roxb.,1,1,1.0,1.0,,,1.0,1.0,,,,,,
+2098,Scandix stellata Banks & Sol.,1,1,1.0,,,,,,,,,,,
+2099,Schaueria calicotricha (Link & Otto) Nees,1,1,,,,,,,,,,,,
+2101,Schefflera arboricola (Hayata) Merr.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2102,Schefflera elegantissima (Veitch ex Mast.) Lowry & Frodin,1,1,1.0,,1.0,1.0,,,,,,,,
+2105,Schizanthus pinnatus Ruiz & Pav.,1,1,1.0,,1.0,,,,,,,,,
+2107,Schotia brachypetala Sond.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2108,Schouwia purpurea (Forssk.) Schweinf.,1,1,,,,,,,,,,,,
+2109,Scleranthus annuus L.,1,1,1.0,,,,,1.0,,,,,,
+2110,Sclerocarpus africanus Jacq. ex Murray,1,1,,,,,,1.0,,,,,,
+2111,Scoparia dulcis L.,1,1,,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2112,Scorzonera hispanica L.,1,1,1.0,,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2113,Scrophularia peregrina L.,1,1,,,,,,1.0,,,,,,
+2114,Searsia lancea (L.f.) F.A.Barkley,1,1,1.0,,1.0,,,1.0,,,,,,
+2115,Searsia tomentosa (L.) F.A.Barkley,1,1,,,1.0,,,,,,,,,
+2117,Sedum acre L.,1,1,1.0,,1.0,,,1.0,,,,,,
+2119,Sedum mexicanum Britton,1,1,1.0,,1.0,,,1.0,,,,,,
+2120,Sedum sarmentosum Bunge,1,1,1.0,,1.0,,,1.0,,,,,,
+2121,Seemannia sylvatica (Kunth) Baill.,1,1,1.0,,1.0,,,1.0,,,,,,
+2123,Selenicereus testudo (Karw. ex Zucc.) Buxb.,1,1,1.0,,,,,,,,,,,
+2124,Senecio articulatus (L.f.) Sch.Bip.,1,1,1.0,,1.0,,,,,,,,,
+2126,Senecio sempervivus Sch.Bip.,1,1,,,,,,,,,,,,
+2127,Senecio vestitus Sweet ex Steud.,1,1,,,,,,1.0,,,,,,
+2128,Senecio vulgaris L.,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+2129,Senegalia mellifera (Benth.) Seigler & Ebinger,1,1,1.0,,1.0,,,,,,,,,
+2130,Senna alata (L.) Roxb.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2133,Senna bicapsularis (L.) Roxb.,1,1,1.0,1.0,1.0,,,1.0,,,,,,
+2135,Senna didymobotrya (Fresen.) H.S.Irwin & Barneby,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2136,Senna fruticosa (Mill.) H.S.Irwin & Barneby,1,1,1.0,,,,,1.0,,,,,,
+2137,Senna hirsuta (L.) H.S.Irwin & Barneby,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2138,Senna insularis (Britton & Rose) H.S.Irwin & Ba,1,1,,,,,,,,,,,,
+2139,Senna multiglandulosa (Jacq.) H.S.Irwin & Barneby,1,1,1.0,,1.0,,,1.0,,,,,,
+2141,Senna obtusifolia (L.) H.S.Irwin & Barneby,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2142,Senna occidentalis (L.) Link,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2144,Senna planitiicola (Domin) Randell,1,1,1.0,,,,,1.0,,,,,,
+2145,Senna polyphylla (Jacq.) H.S.Irwin & Barneby,1,1,1.0,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0
+2146,Senna septemtrionalis (Viv.) H.S.Irwin & Barneby,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2148,Senna sophera (L.) Roxb.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2149,Senna spectabilis (DC.) H.S.Irwin & Barneby,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2153,Senna tora (L.) Roxb.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2154,Senna uniflora (Mill.) H.S.Irwin & Barneby,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2157,Sesamum radiatum Schumach. & Thonn.,1,1,1.0,,1.0,,,1.0,,,,,,
+2158,Sesbania bispinosa (Jacq.) W.Wight,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2159,Sesbania cinerascens Baker,1,1,1.0,,,,,,,,,,,
+2161,Sesbania sesban (L.) Merr.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2162,Sesbania speciosa Taub.,1,1,1.0,,1.0,,,,,,,,,
+2163,Sesuvium portulacastrum (L.) L.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2165,Setaria palmifolia (J.Koenig) Stapf,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2166,Setaria parviflora (Poir.) M.Kerguelen,1,1,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2167,Setaria poiretiana (Schult.) Kunth,1,1,1.0,,,,,1.0,,,,,,
+2168,Setaria sphacelata (Schumach.) Stapf & C.E.Hubb. ex Moss,1,1,1.0,1.0,,,,1.0,,,,,,
+2169,Setaria verticillata (L.) P.Beauv.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2170,Sida acuta Burm.f.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2171,Sida cordata (Burm.f.) Borss.Waalk.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2172,Sida cordifolia L.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2173,Sida linifolia Juss. ex Cav.,1,1,1.0,,1.0,,1.0,1.0,,,,,,
+2174,Sida rhombifolia L.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2175,Sida spinosa L.,1,1,1.0,,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2176,Sidastrum micranthum (A.St.-Hil.) Fryxell,1,1,1.0,,,,,1.0,,,,,,
+2177,Sigesbeckia orientalis L.,1,1,,,,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2178,Silene armeria L.,1,1,1.0,,1.0,,,1.0,,,,,,
+2180,Silene conoidea L.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2181,Silene coronaria (Desr.) Clairv. ex Rchb.,1,1,1.0,,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2182,Silene gallica L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2183,Silene latifolia Poir.,1,1,1.0,,1.0,,1.0,1.0,,,,,,
+2184,Silene noctiflora L.,1,1,1.0,,,,,1.0,,,,,,
+2185,Silene vulgaris (Moench) Garcke,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2186,Silybum marianum (L.) Gaertn.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2189,Sinapis arvensis L.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2190,Sinningia cardinalis (Lehm.) H.E.Moore,1,1,,,,,,,,,,,,
+2191,Sinningia douglasii (Lindl.) Chautems,1,1,,,,,,,,,,,,
+2192,Sinningia speciosa (Lodd.) Hiern,1,1,1.0,,1.0,1.0,,,,,,,,
+2193,Sinningia tubiflora (Hook.) Fritsch,1,1,,,,,,,,,,,,
+2194,Sisymbrium loeselii L.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2195,Sisymbrium officinale (L.) Scop.,1,1,1.0,,1.0,,,1.0,,,,,,
+2196,Sisymbrium volgense M.Bieb. ex E.Fourn.,1,1,1.0,,,,,1.0,,,,,,
+2197,Sisyrinchium palmifolium L.,1,1,1.0,,,,,1.0,,,,,,
+2198,Sisyrinchium rosulatum E.P.Bicknell,1,1,1.0,,,,,1.0,,,,,,
+2199,Sixalix atropurpurea (L.) Greuter & Burdet,1,1,1.0,,1.0,,,,,,,,,
+2200,Smithiantha zebrina (Regel) Kuntze,1,1,,,,,,,,,,,,
+2201,Solandra grandiflora Sw.,1,1,1.0,,,,,,,,,,,
+2203,Solandra maxima (Sessé & Moc.) P.S.Green,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2204,Solanum aethiopicum L.,1,1,,,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2205,Solanum americanum Mill.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2206,Solanum anguivi Lam.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2207,Solanum asperolanatum Ruiz & Pav.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2208,Solanum aureitomentosum Bitter,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2209,Solanum barbisetum Nees,1,1,,1.0,,,,,1.0,1.0,1.0,1.0,1.0,1.0
+2211,Solanum bonariense L.,1,1,1.0,,1.0,,,1.0,,,,,,
+2212,Solanum carolinense L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2213,Solanum dulcamara L.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2214,Solanum elaeagnifolium Cav.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2215,Solanum erianthum D.Don,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2216,Solanum flaccidum Vell.,1,1,,,,,,,,,,,,
+2217,Solanum glaucophyllum Desf.,1,1,1.0,1.0,1.0,,,1.0,,,,,,
+2219,Solanum laxum Spreng.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2221,Solanum mammosum L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2222,Solanum marginatum L.f.,1,1,1.0,1.0,1.0,,,1.0,,,,,,
+2223,Solanum mauritianum Scop.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2225,Solanum myriacanthum Dunal,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2226,Solanum nigrum L.,1,1,1.0,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0
+2227,Solanum pseudocapsicum L.,1,1,,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2228,Solanum seaforthianum Andrews,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2229,Solanum sisymbriifolium Lam.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2230,Solanum torvum Sw.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2231,Solanum triquetrum Cav.,1,1,1.0,,,,,,,,,,,
+2232,Solanum tuberosum L.,1,1,,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2233,Solanum viarum Dunal,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2236,Solidago canadensis L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2237,Solidago chilensis Meyen,1,1,1.0,1.0,,,,1.0,,,,,,
+2238,Solidago gigantea Aiton,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+2239,Solidago nemoralis Aiton,1,1,1.0,1.0,1.0,1.0,1.0,,,,,,,
+2240,Soliva anthemifolia (Juss.) Sweet,1,1,1.0,1.0,,,,1.0,,,,,,
+2241,Sonchus arvensis L.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2242,Sonchus asper (L.) Hill,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2243,Sonchus oleraceus (L.) L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2244,Sonchus wightianus DC.,1,1,,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2245,Sophora davidii (Franch.) Pavol.,1,1,1.0,,1.0,,,,,,,,,
+2246,Sophora secundiflora (Ortega) DC.,1,1,1.0,,1.0,,,,,,,,,
+2247,Sorbus domestica L.,1,1,1.0,,1.0,,,1.0,,,,,,
+2248,Sorghum arundinaceum (Desv.) Stapf,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2249,Sorghum bicolor (L.) Moench,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2250,Sorghum halepense (L.) Pers.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2251,Sorghum purpureosericeum (A.Rich.) Schweinf. & Asch.,1,1,1.0,1.0,,,,,1.0,1.0,1.0,1.0,1.0,1.0
+2252,Sparganium erectum L.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2253,Spartina alterniflora Loisel.,1,1,1.0,1.0,,,1.0,1.0,,,,,,
+2256,Spergula arvensis L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2257,Spermacoce alata Aubl.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2258,Spermacoce articularis L.f.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2259,Spermacoce pusilla Wall.,1,1,,1.0,,,,,1.0,1.0,1.0,1.0,1.0,1.0
+2260,Spermacoce remota Lam.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2261,Spermacoce verticillata L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2262,Sphaeranthus africanus L.,1,1,,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2263,Sphaeranthus senegalensis DC.,1,1,,1.0,,,,,1.0,1.0,1.0,1.0,1.0,1.0
+2264,Sphagneticola calendulacea (L.) Pruski,1,1,1.0,1.0,,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2265,Sphagneticola trilobata (L.) Pruski,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2266,Spigelia anthelmia L.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2268,Spiraea cantoniensis Lour.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2269,Spiraea japonica L.f.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2270,Spiraea nipponica Maxim.,1,1,1.0,,1.0,,,1.0,,,,,,
+2273,Sporobolus africanus (Poir.) Robyns & Tournay,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+2274,Sporobolus diandrus (Retz.) P.Beauv.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2275,Sprekelia formosissima (L.) Herb.,1,1,,,,,,,,,,,,
+2276,Stachytarpheta cayennensis (Rich.) Vahl,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2277,Stachytarpheta jamaicensis (L.) Vahl,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2278,Stachytarpheta mutabilis (Jacq.) Vahl,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2279,Stachytarpheta urticifolia (Salisb.) Sims,1,1,1.0,1.0,1.0,1.0,1.0,1.0,,,,,,
+2280,Stapelia gigantea N.E.Br.,1,1,1.0,,1.0,,,1.0,,,,,,
+2281,Stapelia grandiflora Masson,1,1,1.0,,1.0,,,,,,,,,
+2283,Stellaria media (L.) Vill.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2284,Stemodia verticillata (Mill.) Hassl.,1,1,,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2285,Stenocarpus salignus R.Br.,1,1,1.0,,,,,1.0,,,,,,
+2286,Stenotaphrum secundatum (Walter) Kuntze,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+2288,Steriphoma paradoxum (Jacq.) Endl.,1,1,,,,,,,,,,,,
+2289,Stewartia pseudocamellia Maxim.,1,1,1.0,,1.0,,,,,,,,,
+2290,Stigmaphyllon ciliatum (Lam.) A.Juss.,1,1,1.0,,1.0,,,1.0,,,,,,
+2291,Stigmaphyllon emarginatum (Cav.) A.Juss.,1,1,1.0,,,,,,,,,,,
+2292,Stipagrostis hirtigluma (Steud. ex Trin. & Rupr.) De Winter,1,1,,1.0,,,,1.0,,,,,,
+2293,Stipagrostis plumosa Munro ex T.Anderson,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2294,Stokesia laevis (Hill) Greene,1,1,1.0,,1.0,1.0,,,,,,,,
+2295,Strelitzia reginae Banks,1,1,1.0,,1.0,,,1.0,,,,,,
+2296,Streptosolen jamesonii (Benth.) Miers,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,,1.0,1.0,1.0
+2297,Striga gesnerioides (Willd.) Vatke,1,1,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2298,Strobilanthes lanata Nees,1,1,,,,,,,,,,,,
+2299,Strophanthus gratus (Wall. & Hook.) Baill.,1,1,1.0,,1.0,1.0,,,,,,,,
+2301,Struchium sparganophorum (L.) Kuntze,1,1,1.0,1.0,,,,1.0,,,,,,
+2303,Stuckenia filiformis (Pers.) Börner,1,1,1.0,1.0,,,,,1.0,1.0,1.0,1.0,1.0,1.0
+2305,Stuckenia pectinata (L.) Börner,1,1,1.0,1.0,,,,,1.0,1.0,1.0,1.0,1.0,1.0
+2306,Stylosanthes fruticosa (Retz.) Alston,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2307,Stylosanthes guianensis (Aubl.) Sw.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2308,Stylosanthes hamata (L.) Taub.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2309,Stylosanthes humilis Kunth,1,1,1.0,,1.0,,,1.0,,,,,,
+2312,Swietenia mahagoni (L.) Jacq.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2313,Syagrus romanzoffiana (Cham.) Glassman,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2314,Symphyotrichum cordifolium (L.) G.L.Nesom,1,1,1.0,,1.0,,,1.0,,,,,,
+2315,Symphyotrichum laeve (L.) Á.Löve & D.Löve,1,1,1.0,,,1.0,,1.0,,,,,,
+2316,Symphytum officinale L.,1,1,1.0,,1.0,,,1.0,,,,,,
+2318,Synedrella nodiflora (L.) Gaertn.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2321,Syzygium jambos (L.) Alston,1,1,,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2329,Tabernaemontana amygdalifolia Jacq.,1,1,1.0,,,,,,1.0,1.0,1.0,1.0,1.0,1.0
+2330,Tabernaemontana citrifolia L.,1,1,1.0,,,,,,,,,,,
+2331,Tagetes erecta L.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2332,Tagetes lucida Cav.,1,1,1.0,,1.0,,,,,,,,,
+2333,Tagetes minuta L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2335,Talinum fruticosum (L.) Juss.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2336,Talinum paniculatum (Jacq.) Gaertn.,1,1,1.0,,1.0,1.0,,1.0,,,,,,
+2338,Tamarindus indica L.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2339,Tanacetum cinerariifolium (Trevir.) Sch.Bip.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2340,Tanacetum parthenium (L.) Sch.Bip.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2341,Taraxacum campylodes G.E.Haglund,1,1,,,,,1.0,1.0,,,,,,
+2342,"Tarlmounia elliptica (DC.) H.Rob., S.C.Keeley, Skvarla & R.Chan",1,1,1.0,,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2343,Taxillus tomentosus Tiegh.,1,1,,1.0,,,,,,,,,,
+2346,Tecoma capensis (Thunb.) Lindl.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2348,Tecoma stans Griseb.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2349,Tephrosia purpurea (L.) Pers.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2351,Teramnus labialis (L.f.) Spreng.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2357,Tetradenia riparia (Hochst.) Codd,1,1,1.0,1.0,1.0,,,1.0,,,,,,
+2358,Tetragonia tetragonioides (Pall.) Kuntze,1,1,,1.0,,,1.0,1.0,,,,,,
+2360,Teucrium fruticans L.,1,1,1.0,,1.0,,,,,,,,,
+2361,Thalia geniculata L.,1,1,1.0,,,1.0,,1.0,,,,,,
+2363,Thrinax parviflora Sw.,1,1,1.0,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0
+2365,Thunbergia alata Bojer ex Sims,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2366,Thunbergia erecta (Benth.) T.Anderson,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2367,Thymophylla tenuifolia (Cass.) Rydb.,1,1,,1.0,,,,,,,,,,
+2368,Thymophylla tenuiloba (DC.) Small,1,1,1.0,,,,,1.0,,,,,,
+2369,Thymus serpyllum L.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2373,Tibouchina urvilleana (DC.) Cogn.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,,,,,,
+2375,Tithonia diversifolia (Hemsl.) A.Gray,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2376,Tithonia rotundifolia (Mill.) S.F.Blake,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2377,Tococa platyphylla Benth.,1,1,,,,,,,,,,,,
+2378,Torenia fournieri Linden ex E.Fourn.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2379,Torilis japonica (Houtt.) DC.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2383,Tradescantia fluminensis Vell.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,,,,,,
+2386,Tradescantia zebrina Bosse,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2387,Tragopogon porrifolius L.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2388,Triadica sebifera (L.) Small,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2389,Tribulus cistoides L.,1,1,1.0,1.0,,,1.0,1.0,,,,,,
+2390,Tribulus pentandrus Forssk.,1,1,1.0,,,,,1.0,,,,,,
+2391,Tribulus terrestris L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2392,Tridax procumbens (L.) L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2393,Trifolium alexandrinum L.,1,1,,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2394,Trifolium cernuum Brot.,1,1,1.0,,,,,1.0,,,,,,
+2395,Trifolium dubium Sibth.,1,1,1.0,,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2396,Trifolium fragiferum L.,1,1,1.0,,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2397,Trifolium hybridum L.,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+2398,Trifolium incarnatum L.,1,1,1.0,,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2399,Trifolium pratense L.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2400,Trifolium repens L.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2401,Trifolium resupinatum L.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2402,Trifolium subterraneum L.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2403,Trifolium tomentosum L.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2406,Triplaris americana L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,,,,,,
+2407,Tripsacum laxum Nash,1,1,1.0,,,,,1.0,,,,,,
+2409,Triumfetta rhomboidea Jacq.,1,1,,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2411,Tropaeolum minus L.,1,1,1.0,,1.0,,,,,,,,,
+2412,Tropaeolum pentaphyllum Lam.,1,1,,,,,,1.0,,,,,,
+2413,Tropaeolum peregrinum L.,1,1,1.0,,1.0,,,,,,,,,
+2414,Turbina corymbosa (L.) Raf.,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+2415,Turnera subulata Sm.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2416,Turnera ulmifolia L.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2417,Typha angustifolia L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2418,Typha domingensis Pers.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2419,Ulex europaeus L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2420,Umbilicus rupestris (Salisb.) Dandy,1,1,1.0,,1.0,,,1.0,,,,,,
+2421,Urena lobata L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2422,Urochloa mosambicensis (Hack.) Dandy,1,1,1.0,,1.0,,,1.0,,,,,,
+2423,Urochloa panicoides P.Beauv.,1,1,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2424,Urochondra setulosa (Trin.) C.E.Hubb.,1,1,,,,,,1.0,,,,,,
+2425,Utricularia aurea Lour.,1,1,,1.0,,,,,1.0,1.0,1.0,1.0,1.0,1.0
+2426,Vaccaria hispanica (Mill.) Rauschert,1,1,1.0,,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2427,Vachellia caven (Molina) Seigler & Ebinger,1,1,1.0,,1.0,,,,,,,,,
+2428,Vachellia karroo (Hayne) Banfi & Galasso,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+2429,Vachellia tortilis (Forssk.) Galasso & Banfi,1,1,1.0,,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0
+2430,Vallisneria spiralis L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2431,Vangueria madagascariensis J.F.Gmel.,1,1,1.0,,1.0,,,1.0,,,,,,
+2433,Verbascum arcturus L.,1,1,,,,,,,,,,,,
+2434,Verbascum thapsus L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2435,Verbascum virgatum Stokes,1,1,1.0,,1.0,,,1.0,,,,,,
+2437,Verbena bonariensis L.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2438,Verbena officinalis L.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2439,Verbena rigida Spreng.,1,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2440,Verbesina encelioides (Cav.) Benth. & Hook.f. ex A.Gray,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2443,Vernicia montana Lour.,1,1,1.0,,1.0,,,1.0,1.0,1.0,,1.0,1.0,1.0
+2444,Vernonia arborescens Pers.,1,1,1.0,1.0,,,,,,,,,,
+2445,Veronica anagallis-aquatica L.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2446,Veronica persica Poir.,1,1,,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2447,Veronica polita Fr.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2448,Veronica speciosa R.Cunn. ex A.Cunn.,1,1,,,,,,1.0,,,,,,
+2449,Veronica wyomingensis (A.Nelson) M.M.Mart.Ort. & Albach,1,1,1.0,,,,,,1.0,1.0,1.0,1.0,1.0,1.0
+2451,Vicia hirsuta (L.) Gray,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2452,Vicia sativa L.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2453,Vicia villosa Roth,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+2456,Vigna adenantha (G.Mey.) Marechal & al.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2457,Vigna hosei (Craib) Backer,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2458,Vigna trilobata (L.) Verdc.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2459,Vigna umbellata (Thunb.) Ohwi & H.Ohashi,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2461,Vinca major L.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2462,Viola odorata L.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2463,Viola thomsonii Oudem.,1,1,1.0,,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2464,Viola tricolor L.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2465,Virgilia oroboides (Bergius) Salter,1,1,1.0,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0
+2466,Vitex agnus-castus L.,1,1,1.0,1.0,1.0,,,1.0,,,,,,
+2467,Vitex megapotamica (Spreng.) Moldenke,1,1,1.0,,,,,,,,,,,
+2468,Vitex negundo L.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2469,Vitex parviflora A.Juss.,1,1,1.0,,1.0,,,1.0,,,,,,
+2471,Vitis vinifera L.,1,1,1.0,1.0,,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2472,Vittadinia australis A.Rich.,1,1,1.0,,1.0,,,,,,,,,
+2473,Vittadinia cuneata DC.,1,1,,,,,,1.0,,,,,,
+2476,Volkameria aculeata L.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2477,Volkameria glabra (E.Mey.) Mabb. & Y.W.Yuan,1,1,1.0,,1.0,,,,,,,,,
+2478,Volkameria heterophylla Poir.,1,1,,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2479,Vulpia bromoides (L.) Gray,1,1,1.0,1.0,,,1.0,1.0,,,,,,
+2480,Waltheria indica L.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2482,Washingtonia robusta H.Wendl.,1,1,1.0,,1.0,,,1.0,,,,,,
+2483,Watsonia borbonica (Pourr.) Goldblatt,1,1,1.0,,1.0,,,1.0,,,,,,
+2484,Weigela florida (Bunge) A.DC.,1,1,1.0,,1.0,,,1.0,,,,,,
+2485,Wigandia urens (Ruiz & Pav.) Kunth,1,1,1.0,1.0,,,,1.0,,,,,,
+2486,Wissadula contracta (Link) R.E.Fr.,1,1,,,,,,1.0,,,,,,
+2487,Wissadula periplocifolia C.Presl,1,1,,,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2488,Wisteria sinensis (Sims) Sweet,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2489,Withania somnifera (L.) Dunal,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2490,Wolffia columbiana H.Karst.,1,1,1.0,,,,,,,,,,,
+2492,Xanthium spinosum L.,1,1,1.0,1.0,1.0,,1.0,1.0,,,,,,
+2493,Xanthium strumarium L.,1,1,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2494,Xerochrysum bracteatum (Vent.) Tzvelev,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2495,Youngia japonica (L.) DC.,1,1,1.0,,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2497,Zamia furfuracea L.f. ex Aiton,1,1,1.0,,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0
+2498,Zannichellia palustris L.,1,1,,1.0,,,,,1.0,1.0,1.0,1.0,1.0,1.0
+2499,Zantedeschia aethiopica (L.) Spreng.,1,1,1.0,,1.0,1.0,,1.0,,,,,,
+2502,Zea mexicana (Schrad.) Kuntze,1,1,1.0,,,,,1.0,,,,,,
+2504,Zephyranthes carinata Herb.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2507,Zephyranthes rosea Lindl.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2508,Zinnia angustifolia Kunth,1,1,1.0,,,,,,,,,,,
+2509,Zinnia elegans L.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2510,Zinnia peruviana (L.) L.,1,1,1.0,1.0,1.0,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2512,Ziziphus jujuba Mill.,1,1,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2513,Zornia gibbosa Span.,1,1,1.0,1.0,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+2514,Zoysia japonica Steud.,1,1,1.0,,1.0,,,,,,,,,

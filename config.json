@@ -1,0 +1,7 @@
+{
+  "guardrail_threshold": 0.64,
+  "high_threshold": 0.74,
+  "medium_threshold": 0.69,
+  "mean_pool_weight": 0.0,
+  "margin_min": 0.01
+}

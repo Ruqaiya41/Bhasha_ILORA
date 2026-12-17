@@ -1,0 +1,78 @@
+{
+  "statuses": {
+    "deva": {"Invasive": "आक्रामक", "Naturalized": "प्राकृतिक", "Casual Alien": "आकस्मिक विदेशी", "Cryptogenic": "क्रिप्टोजेनिक", "Native": "स्वदेशी"},
+    "tamil": {"Invasive": "ஆக்கிரமிப்பு", "Naturalized": "இயல்பாக்கப்பட்ட", "Casual Alien": "தற்காலிக அயல்", "Cryptogenic": "மறைநிலை", "Native": "உள்நாட்டு"},
+    "telugu": {"Invasive": "ఆక్రమణ", "Naturalized": "సహజీకరణం", "Casual Alien": "తాత్కాలిక పరాయి", "Cryptogenic": "క్రిప్టోజెనిక్", "Native": "దేశీయ"},
+    "kannada": {"Invasive": "ಆಕ್ರಮಣಕಾರಿ", "Naturalized": "ನೈಸರ್ಗಿಕ", "Casual Alien": "ತಾತ್ಕಾಲಿಕ", "Cryptogenic": "ಕ್ರಿಪ್ಟೋಜೆನಿಕ್", "Native": "ಸ್ಥಳೀಯ"},
+    "bengali": {"Invasive": "আগ্রাসী", "Naturalized": "প্রাকৃতিকীকৃত", "Casual Alien": "আকস্মিক বিদেশী", "Cryptogenic": "ক্রিপ্টোজেনিক", "Native": "দেশীয়"},
+    "malayalam": {"Invasive": "അധിനിവേശ", "Naturalized": "പ്രകൃതിദത്തമായ", "Casual Alien": "താൽക്കാലിക", "Cryptogenic": "ക്രിപ്റ്റോജെനിക്", "Native": "തദ്ദേശീയ"},
+    "gujarati": {"Invasive": "આક્રમક", "Naturalized": "પ્રાકૃતિક", "Casual Alien": "આકસ્મિક વિદેશી", "Cryptogenic": "ક્રિપ્ટોજેનિક", "Native": "દેશી"},
+    "gurmukhi": {"Invasive": "ਹਮਲਾਵਰ", "Naturalized": "ਕੁਦਰਤੀ", "Casual Alien": "ਅਸਥਾਈ", "Cryptogenic": "ਕ੍ਰਿਪਟੋਜੈਨਿਕ", "Native": "ਦੇਸੀ"}
+  },
+  "labels": {
+    "deva": {
+      "scope": "सक्रिय क्षेत्र", "status": "स्थिति", "matching": "मिलान वाली ILORA प्रजातियाँ",
+      "vernacular": "स्थानीय नाम", "distribution": "भारत में वितरण", "habitats": "आवास / पारिस्थितिक क्षेत्र",
+      "native_range": "मूल क्षेत्र", "uses": "आर्थिक / सामुदायिक उपयोग", "warning": "सुरक्षा चेतावनी",
+      "intro": "परिचय मार्ग", "why_match": "यह मिलान क्यों", "data_gaps": "ILORA में डेटा अंतर",
+      "similar": "समान प्रजातियाँ", "reported_yes": "चयनित राज्य में दर्ज: हाँ",
+      "out_of_scope_title": "दायरे से बाहर / अपर्याप्त मिलान", "mgmt_title": "सत्यापित डेटा दायरा सूचना"
+    },
+    "tamil": {
+      "scope": "செயலில் உள்ள பகுதி", "status": "நிலை", "matching": "பொருந்தும் ILORA இனங்கள்",
+      "vernacular": "உள்ளூர் பெயர்கள்", "distribution": "இந்தியாவில் பரவல்", "habitats": "வாழ்விடம் / சூழலியல்",
+      "native_range": "பூர்வீகப் பகுதி", "uses": "பொருளாதார / சமூகப் பயன்கள்", "warning": "பாதுகாப்பு எச்சரிக்கை",
+      "intro": "அறிமுக வழி", "why_match": "பொருத்தக் காரணம்", "data_gaps": "ILORA தரவு இடைவெளிகள்",
+      "similar": "ஒத்த தாவர இனங்கள்", "reported_yes": "தேர்ந்தெடுத்த மாநிலத்தில் பதிவு: ஆம்",
+      "out_of_scope_title": "வரம்பிற்கு வெளியே / போதிய பொருத்தம் இல்லை", "mgmt_title": "சரிபார்க்கப்பட்ட தரவு வரம்பு அறிவிப்பு"
+    },
+    "telugu": {
+      "scope": "పరిధి", "status": "స్థితి", "matching": "సరిపోలిన ILORA జాతులు",
+      "vernacular": "స్థానిక పేర్లు", "distribution": "భారతదేశంలో విస్తరణ", "habitats": "ఆవాసం / పర్యావరణ ప్రాంతాలు",
+      "native_range": "మూల ప్రాంతం", "uses": "ఆర్థిక / సామాజిక ఉపయోగాలు", "warning": "భద్రతా హెచ్చరిక",
+      "intro": "పరిచయ మార్గం", "why_match": "ఈ సరిపోలిక కారణం", "data_gaps": "ILORA డేటా ఖాళీలు",
+      "similar": "సారూప్య జాతులు", "reported_yes": "ఎంచుకున్న రాష్ట్రంలో నమోదు: అవును",
+      "out_of_scope_title": "పరిధి వెలుపల / తగినంత సరిపోలిక లేదు", "mgmt_title": "ధృవీకరించబడిన డేటా పరిధి గమనిక"
+    },
+    "kannada": {
+      "scope": "ಸಕ್ರಿಯ ವ್ಯಾಪ್ತಿ", "status": "ಸ್ಥಿತಿ", "matching": "ಹೊಂದಾಣಿಕೆಯ ILORA ಪ್ರಭೇದಗಳು",
+      "vernacular": "ಸ್ಥಳೀಯ ಹೆಸರುಗಳು", "distribution": "ಭಾರತದಲ್ಲಿ ಹರಡುವಿಕೆ", "habitats": "ಆವಾಸಸ್ಥಾನ / ಪರಿಸರ ವಲಯ",
+      "native_range": "ಮೂಲ ಪ್ರದೇಶ", "uses": "ಆರ್ಥಿಕ / ಸಮುದಾಯ ಬಳಕೆಗಳು", "warning": "ಸುರಕ್ಷತಾ ಎಚ್ಚರಿಕೆ",
+      "intro": "ಪರಿಚಯ ಮಾರ್ಗ", "why_match": "ಹೊಂದಾಣಿಕೆಗೆ ಕಾರಣ", "data_gaps": "ILORA ಡೇಟಾ ಕೊರತೆಗಳು",
+      "similar": "ಸಮಾನ ಪ್ರಭೇದಗಳು", "reported_yes": "ಆಯ್ಕೆಮಾಡಿದ ರಾಜ್ಯದಲ್ಲಿ ದಾಖಲಾಗಿದೆ: ಹೌದು",
+      "out_of_scope_title": "ವ್ಯಾಪ್ತಿಯ ಹೊರಗಿದೆ / ಸಾಕಷ್ಟು ಹೊಂದಾಣಿಕೆ ಇಲ್ಲ", "mgmt_title": "ಪರಿಶೀಲಿಸಿದ ಡೇటా ವ್ಯಾಪ್ತಿ ಸೂಚನೆ"
+    },
+    "bengali": {
+      "scope": "সক্রিয় এলাকা", "status": "অবস্থা", "matching": "সামঞ্জস্যপূর্ণ ILORA প্রজাতি",
+      "vernacular": "স্থানীয় নাম", "distribution": "ভারতে বিস্তার", "habitats": "আবাসস্থল / বাস্তুতন্ত্র",
+      "native_range": "আদি নিবাস", "uses": "অর্থনৈতিক / সামাজিক ব্যবহার", "warning": "সতর্কতা",
+      "intro": "প্রবেশ পথ", "why_match": "মিলের কারণ", "data_gaps": "ILORA তথ্যের সীমাবদ্ধতা",
+      "similar": "অনুরূপ প্রজাতি", "reported_yes": "নির্বাচিত রাজ্যে নথিভুক্ত: হ্যাঁ",
+      "out_of_scope_title": "সীমার বাইরে / পর্যাপ্ত মিল পাওয়া যায়নি", "mgmt_title": "যাচাইকৃত তথ্য সীমা বিজ্ঞপ্তি"
+    },
+    "malayalam": {
+      "scope": "സജീവ പരിധി", "status": "നില", "matching": "യോജിക്കുന്ന ILORA ഇനങ്ങൾ",
+      "vernacular": "പ്രാദേശിക പേരുകൾ", "distribution": "ഇന്ത്യയിലെ വ്യാപനം", "habitats": "ആവാസവ്യവസ്ഥ",
+      "native_range": "ഉത്ഭവ പ്രദേശം", "uses": "സാമ്പത്തിക ഉപയോഗങ്ങൾ", "warning": "സുരക്ഷാ മുന്നറിയിപ്പ്",
+      "intro": "വ്യാപന മാർഗ്ഗം", "why_match": "പൊരുത്ത കാരണം", "data_gaps": "ILORA ഡാറ്റാ വിടവുകൾ",
+      "similar": "സമാന ഇനങ്ങൾ", "reported_yes": "തിരഞ്ഞെടുത്ത സംസ്ഥാനത്ത് രേഖപ്പെടുത്തിയത്: അതെ",
+      "out_of_scope_title": "പരിധിക്ക് പുറത്ത് / മതിയായ പൊരുത്തമില്ല", "mgmt_title": "പരിശോധിച്ച ഡാറ്റ പരിധി അറിയിപ്പ്"
+    },
+    "gujarati": {
+      "scope": "સક્રિય વિસ્તાર", "status": "સ્થિતિ", "matching": "મેળ ખાતી ILORA પ્રજાતિઓ",
+      "vernacular": "સ્થાનિક નામો", "distribution": "ભારતમાં ફેલાવો", "habitats": "વસવાટ / ઇકો-પ્રદેશો",
+      "native_range": "મૂળ પ્રદેશ", "uses": "આર્થિક / સામુદાયિક ઉપયોગો", "warning": "સુરક્ષા ચેતવણી",
+      "intro": "પરિચય માર્ગ", "why_match": "મેળનું કારણ", "data_gaps": "ILORA ડેટા મર્યાદા",
+      "similar": "સમાન પ્રજાતિઓ", "reported_yes": "પસંદ કરેલ રાજ્યમાં નોંધાયેલ: હા",
+      "out_of_scope_title": "મર્યાદાની બહાર / પૂરતો મેળ નથી", "mgmt_title": "ચકાસાયેલ ડેટા મર્યાદા સૂચના"
+    },
+    "gurmukhi": {
+      "scope": "ਸਰਗਰਮ ਖੇਤਰ", "status": "ਸਥਿਤੀ", "matching": "ਮੇਲ ਖਾਂਦੀਆਂ ILORA ਪ੍ਰਜਾਤੀਆਂ",
+      "vernacular": "ਸਥਾਨਕ ਨਾਮ", "distribution": "ਭਾਰਤ ਵਿੱਚ ਫੈਲਾਅ", "habitats": "ਨਿਵਾਸ / ਵਾਤਾਵਰਣ ਖੇਤਰ",
+      "native_range": "ਮੂਲ ਖੇਤਰ", "uses": "ਆਰਥਿਕ / ਭਾਈਚਾਰਕ ਵਰਤੋਂ", "warning": "ਸੁਰੱਖਿਆ ਚੇਤਾਵਨੀ",
+      "intro": "ਪ੍ਰਵੇਸ਼ ਮਾਰਗ", "why_match": "ਮੇਲ ਦਾ ਕਾਰਨ", "data_gaps": "ILORA ਡੇਟਾ ਸੀਮਾਵਾਂ",
+      "similar": "ਸਮਾਨ ਪ੍ਰਜਾਤੀਆਂ", "reported_yes": "ਚੁਣੇ ਰਾਜ ਵਿੱਚ ਦਰਜ: ਹਾਂ",
+      "out_of_scope_title": "ਦਾਇਰੇ ਤੋਂ ਬਾਹਰ / ਢੁਕਵਾਂ ਮੇਲ ਨਹੀਂ", "mgmt_title": "ਪ੍ਰਮਾਣਿਤ ਡੇਟਾ ਦਾਇਰਾ ਸੂਚਨਾ"
+    }
+  }
+}
