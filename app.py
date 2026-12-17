@@ -487,6 +487,9 @@ def build_ui(retriever: IloraRetriever | None = None) -> gr.Blocks:
             "---\n"
             "**Data Attribution:** ILORA (Indian Alien Flora Information) · Pant, V. et al. (2021), "
             "*Ecological Solutions and Evidence*, 2(2), e12105 · "
+            "**Related research:** J. Prajapati, A. Mukherjee, A. R. Bhowmick and A. K. Banerjee, "
+            "\"Biogeography and residence time influence the climatic niche shift of invasive plants in India,\" "
+            "*Oikos*, e11611, 2026. [doi:10.1002/oik.11611](https://doi.org/10.1002/oik.11611)\n\n"
             "[iloradb.wixsite.com/alienflora/data](https://iloradb.wixsite.com/alienflora/data)\n\n"
             "**Model Disclosure:** `param2-embedding` is the sole AI model used in this application."
         )

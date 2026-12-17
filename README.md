@@ -9,7 +9,15 @@
 ---
 
 ## 1. Pitch & Who It Helps
-
+Invasive alien species are a pressing concern in India, and their identification, distribution and management require reliable, accessible information. 
+India's Updated National Biodiversity Strategy and Action Plan 2024-2030 includes the management of invasive alien species among its national biodiversity targets [1]. 
+The Wild Life (Protection) Act, as amended in 2022, allows the Central Government, by notification, to regulate or prohibit the import, trade, possession or proliferation of 
+invasive alien species that pose a threat to wild life or habitat in India (Section 62A) [2]. 
+Biological invasions cost the Indian economy an estimated US$127.3 billion based on observed and high-reliability records, rising to US$182.6 billion 
+when potential and low-reliability estimates are included, over 1960-2020 [3].
+[1] Ministry of Environment, Forest and Climate Change, Government of India, "India's Updated National Biodiversity Strategy and Action Plan 2024-2030," 2024
+[2] Government of India, The Wild Life (Protection) Act, 1972, as amended by the Wild Life (Protection) Amendment Act, 2022, Sections 2(16A) and 62A.<br>
+[3] Bang, A., Cuthbert, R.N., Haubrock, P.J. et al. Massive economic costs of biological invasions despite widespread knowledge gaps: a dual setback for India. Biol Invasions 24, 2017–2039 (2022). https://doi.org/10.1007/s10530-022-02780-z</sub>
 **Bhasha-ILORA** lets **forest range officers, Biodiversity Management Committees (BMCs), farmers, and ecological researchers** search **1,747 Indian vascular plant records** from the ILORA database in **English and Indian languages**. Users query by local/common name, habitat, state, or economic use and receive structured species cards copied from ILORA records, with data-gap notes and a `High` / `Medium` / `Low` confidence label.
 
 > **Confidence labels are rough guides, not probabilities.** On the test split they do not rank accuracy reliably (Section 6.2). Verify any identification with a local expert.
@@ -52,16 +60,31 @@ To create a temporary public demo link, set the environment variable `BHASHA_SHA
 
 ## 3. Architecture
 
-```mermaid
-flowchart LR
-    Q["User Query (Indic / English)"] --> San["Sanitize & Cap (500 chars) + Intent Regex"]
-    San --> API["Param 2 Embedding API (param2-embedding, 1 call/query)"]
-    API --> FAISS["FAISS IndexFlatIP (1,747 vectors, one per species)"]
-    FAISS --> Pool["Cosine Ranking + Explicit State/Status Filters"]
-    Pool --> Conf["Confidence Label & Guardrail Gate"]
-    Conf -- "Score < Threshold" --> Ref["Out-of-Scope Refusal"]
-    Conf -- "Score >= Threshold" --> Cards["Localized ILORA Cards + Similar Species + CSV/MD Export"]
+```text
+User query (Indian language or English)
+        |
+        v
+Clean text (max 500 characters) + detect state / status words
+        |
+        v
+Param 2 Embedding API  (1 call per new query)
+        |
+        v
+FAISS cosine search over 1,747 species vectors
+        |
+        v
+State / status filters
+        |
+        v
+Out-of-scope check (score below 0.64?)
+   |                              |
+  yes                             no
+   v                              v
+Polite refusal        Species cards + confidence label
+                      + similar species + CSV / Markdown download
 ```
+
+---
 
 ---
 
