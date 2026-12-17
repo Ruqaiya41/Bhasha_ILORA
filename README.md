@@ -15,14 +15,17 @@ The Wild Life (Protection) Act, as amended in 2022, allows the Central Governmen
 invasive alien species that pose a threat to wild life or habitat in India (Section 62A) [2]. 
 Biological invasions cost the Indian economy an estimated US$127.3 billion based on observed and high-reliability records, rising to US$182.6 billion 
 when potential and low-reliability estimates are included, over 1960-2020 [3].
-[1] Ministry of Environment, Forest and Climate Change, Government of India, "India's Updated National Biodiversity Strategy and Action Plan 2024-2030," 2024
-[2] Government of India, The Wild Life (Protection) Act, 1972, as amended by the Wild Life (Protection) Amendment Act, 2022, Sections 2(16A) and 62A.<br>
-[3] Bang, A., Cuthbert, R.N., Haubrock, P.J. et al. Massive economic costs of biological invasions despite widespread knowledge gaps: a dual setback for India. Biol Invasions 24, 2017–2039 (2022). https://doi.org/10.1007/s10530-022-02780-z</sub>
+<br>
 **Bhasha-ILORA** lets **forest range officers, Biodiversity Management Committees (BMCs), farmers, and ecological researchers** search **1,747 Indian vascular plant records** from the ILORA database in **English and Indian languages**. Users query by local/common name, habitat, state, or economic use and receive structured species cards copied from ILORA records, with data-gap notes and a `High` / `Medium` / `Low` confidence label.
 
 > **Confidence labels are rough guides, not probabilities.** On the test split they do not rank accuracy reliably (Section 6.2). Verify any identification with a local expert.
 
 *(Note: ILORA has no leaf/flower morphology; this tool cannot identify a plant from appearance.)*
+
+
+<sub>[1] Ministry of Environment, Forest and Climate Change, Government of India, "India's Updated National Biodiversity Strategy and Action Plan 2024-2030," 2024. <br>
+[2] Government of India, The Wild Life (Protection) Act, 1972, as amended by the Wild Life (Protection) Amendment Act, 2022, Sections 2(16A) and 62A.<br>
+[3] Bang, A., Cuthbert, R.N., Haubrock, P.J. et al. Massive economic costs of biological invasions despite widespread knowledge gaps: a dual setback for India. Biol Invasions 24, 2017–2039 (2022). https://doi.org/10.1007/s10530-022-02780-z</sub>
 
 ---
 
